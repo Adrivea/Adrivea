@@ -270,6 +270,7 @@ Estudia las carpetas de esta capacitación (insumos y reglas de la MOE) y créam
 | Archivo | Qué es |
 |---|---|
 | `PLAN_sesiones_2_y_3.md` | Este plan |
+| `guion-sesion-2.md` | Guion de la sesión 2, alineado con su presentación: https://claude.ai/artifact/NqoAvTsHTZak7JpQ51u4Gv |
 | `correo-previo-participantes.md` | El correo que se envía antes de la sesión 2 |
 | `guia-claude-code-opcional.md` | Guía de Claude Code para quien quiera instalarlo |
 | `insumos/` | Documentos ficticios (correos, proyecto de ley, base, reportes, informe, caso) |
