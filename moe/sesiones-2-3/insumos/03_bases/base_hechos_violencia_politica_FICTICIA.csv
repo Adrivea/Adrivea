@@ -1,0 +1,39 @@
+id,fecha,municipio,codigo_divipola,tipo_hecho,tipo_victima,victima_seudonimo,fuente
+H-001,2026-09-05,Municipio C,99003,Amenaza,Candidato,VICTIMA_27,Denuncia directa
+H-002,2026-10-12,Municipio A,99001,Amenaza,Concejal,VICTIMA_07,Prensa local
+H-003,2026-09-14,Municipio A,99001,Amenaza,Candidata,VICTIMA_03,Denuncia directa
+H-004,15/09/2026,Municipio D,99004,Amenaza,Candidata,VICTIMA_21,Denuncia directa
+H-005,2026-10-02,Municipio E,99005,Secuestro,Funcionario electoral,VICTIMA_02,Prensa local
+H-006,2026-08-18,Municipio A,99001,Desplazamiento,Funcionario electoral,VICTIMA_05,Denuncia directa
+H-007,2026-09-19,Municipio A,99001,Secuestro,Candidata,VICTIMA_04,Denuncia directa
+H-008,2026-08-21,Municipio E,9901,Desplazamiento,Candidato,VICTIMA_18,Denuncia directa
+H-009,2026-08-19,Municipio A,99001,Secuestro,Candidata,VICTIMA_16,Denuncia directa
+H-010,2026-09-14,Municipio E,99005,Estigmatización,Concejal,VICTIMA_30,Red de observadores
+H-011,2026-08-10,municipio a,99003,Atentado,Candidata,VICTIMA_03,Denuncia directa
+H-012,2026-09-17,Municipio C,99003,Desplazamiento,Funcionario electoral,VICTIMA_10,Denuncia directa
+H-013,2026-08-18,Municipio A,99001,Desplazamiento,Funcionario electoral,VICTIMA_05,Denuncia directa
+H-014,2026-09-16,Municipio B,99002,Amenaza,Candidato,VICTIMA_25,Denuncia directa
+H-015,2026-09-26,Municipio E,99005,Desplazamiento,Líder social,VICTIMA_20,Red de observadores
+H-016,2026-09-26,Municipio E,99005,Amenaza,Candidato,VICTIMA_09,Red de observadores
+H-017,2026-10-02,Municipio A,99001,Desplazamiento,Concejal,VICTIMA_22,Red de observadores
+H-018,2026-09-23,Municipio C,99003,Desplazamiento,Candidato,VICTIMA_15,Red de observadores
+H-019,2026-08-20,Municipio B,99002,amenaza ,Candidato,VICTIMA_07,Red de observadores
+H-020,2026-08-24,Municipio B,99002,Estigmatización,Funcionario electoral,VICTIMA_30,Red de observadores
+H-021,2026-09-06,Municipio A,99001,Estigmatización,Concejal,VICTIMA_09,Prensa local
+H-022,,Municipio D,99004,Desplazamiento,Funcionario electoral,VICTIMA_12,Denuncia directa
+H-023,2026-08-08,Municipio D,99004,Amenaza,Candidata,VICTIMA_05,Prensa local
+H-024,2026-09-01,Municipio B,99002,Secuestro,Candidata,VICTIMA_09,Red de observadores
+H-025,2026-09-05,Municipio A,99001,Secuestro,Líder social,VICTIMA_20,Denuncia directa
+H-026,2026-10-05,Municipio Z,99999,Secuestro,Concejal,VICTIMA_21,Denuncia directa
+H-027,2026-10-15,Municipio A,99001,Secuestro,Funcionario electoral,VICTIMA_13,Red de observadores
+H-028,2026-09-04,Municipio D,99004,Estigmatización,Candidato,VICTIMA_07,Prensa local
+H-029,2026-08-15,Municipio B,99002,Amenaza,Líder social,VICTIMA_20,Prensa local
+H-030,2026-10-01,Municipio A,99001,Atentado,Concejal,VICTIMA_04,Red de observadores
+H-031,2026-08-01,Municipio E,99005,Atentado,,VICTIMA_13,Prensa local
+H-032,2026-10-12,Municipio C,99003,Desplazamiento,Funcionario electoral,VICTIMA_04,Prensa local
+H-033,2026-09-15,Municipio D,99004,Estigmatización,Líder social,VICTIMA_03,Prensa local
+H-034,2026-09-06,Municipio A,99001,Estigmatización,Concejal,VICTIMA_09,Prensa local
+H-035,2026-08-17,Municipio B,99002,Atentado,Concejal,VICTIMA_12,Prensa local
+H-036,2026-10-01,Municipio E,99005,Desplazamiento,Candidato,VICTIMA_23,Red de observadores
+H-037,2026-08-12,Municipio E,99005,Desplazamiento,Candidata,VICTIMA_18,Denuncia directa
+H-038,2026-10-11,Municipio E,99005,Atentado,Concejal,VICTIMA_26,Prensa local
