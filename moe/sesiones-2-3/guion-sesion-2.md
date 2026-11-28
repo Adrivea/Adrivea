@@ -1,24 +1,26 @@
 # MOE · Sesión 2 · Guion · «Hoy se construye»
 
 **Lunes 30 de noviembre · 9:00 a 11:00 (2 horas) · Capacitadora: Adriana Vergara · IA Legal Studio**
-**Presentación:** https://claude.ai/artifact/NqoAvTsHTZak7JpQ51u4Gv (21 diapositivas; estas mismas notas están como notas del orador)
+**Presentación:** https://claude.ai/artifact/NqoAvTsHTZak7JpQ51u4Gv (15 diapositivas organizadas en seis recetas; estas mismas notas están como notas del orador)
 **Plan completo y preparación:** `PLAN_sesiones_2_y_3.md` · **Insumos ficticios:** `insumos/` · **Casa:** `casa-moe/`
 
 **Cómo leer este guion**
-- `[PANTALLA]` y las líneas con › son lo que se ve en la diapositiva, incluidos los prompts que vas a escribir.
+- `[PANTALLA]` y las líneas con › son lo que se ve en la diapositiva: los pasos numerados y los prompts para copiar.
+- Los participantes tienen el mismo paso a paso en `recetario-sesion-2.md`.
 - **Lo que dices** es lo que hablas. *(Cursiva entre paréntesis)* es lo que haces.
 - Cada diapositiva trae la hora y los minutos; todo suma 120.
 - Cada demostración tiene plan B: el resultado ya corrido en `MOE_Trabajo/` de tu equipo.
 
 **Antes de entrar**
 - Correo con la etiqueta «MOE-demo» (los cinco correos ficticios) y carpeta «MOE-demo» en OneDrive con los insumos.
+- Un proyecto «Investigador MOE» ya creado en ChatGPT y Codex abierto en la carpeta MOE-practica (plan B de las recetas 1 y 4).
 - Cowork con conectores activos y `casa-moe` instalada; las nueve skills subidas en claude.ai por si Cowork falla.
 - Caso del Municipio A corrido de punta a punta en `MOE_Trabajo/caso-municipio-a/` (tráiler y plan B).
 - Los prompts de hoy listos para pegar en el chat de la reunión (están todos en este guion).
 
 ---
 
-## ARRANQUE · 9:00 – 9:05
+## ARRANQUE · 9:00 – 9:06
 
 ### Diapositiva 1 · Hoy se construye: del chat a la casa de la MOE · 9:00 (1 min)
 
@@ -42,100 +44,83 @@
 > Correos, proyecto de ley, base y caso son inventados. Ningún dato real de la MOE toca la máquina.  
 > 2 · Cuenta de trabajo  
 > La frontera de la semana pasada: nada de la MOE en cuentas personales.  
-> 3 · Claude abierto  
-> Lo que yo haga, ustedes lo repiten con los prompts que dejo en el chat.  
+> 3 · Paso a paso  
+> Cada receta dice qué abrir, dónde hacer clic y qué copiar. Lo tienen en el recetario.  
 
-**Lo que dices:** Tres reglas para hoy. Uno: todo lo que vamos a usar es ficticio; los correos, el proyecto de ley, la base de datos y el caso son inventados, así que podemos conectar, subir y probar sin miedo. Dos: la frontera de la semana pasada sigue vigente; nada de la MOE en cuentas personales. Tres: tengan Claude abierto. Cada cosa que yo haga, les dejo el prompt en el chat y ustedes la repiten.
+**Lo que dices:** Tres reglas para hoy. Uno: todo lo que vamos a usar es ficticio; los correos, el proyecto de ley, la base de datos y el caso son inventados, así que podemos conectar, subir y probar sin miedo. Dos: la frontera de la semana pasada sigue vigente; nada de la MOE en cuentas personales. Tres: hoy trabajamos por recetas. Cada una les dice qué abrir, dónde hacer clic y qué copiar, y la tienen completa en el recetario que les mandé. Tengan abiertos ChatGPT y Claude.
 
-### Diapositiva 3 · Seis cosas que vamos a construir · 9:02 (1 min)
-
-`[PANTALLA]`
-
-> Hoy · 2 horas · 9:00 a 11:00  
-> Seis cosas que vamos a construir  
-> Hora | Qué construimos  
-> 9:05 | 1 · Claude conectado al correo y a OneDrive  
-> 9:12 | Lanzamos una investigación profunda que trabaja sola  
-> 9:15 | 2 · El agente investigador  
-> 9:35 | 3 · Del chat a la skill  
-> 9:55 | 4 · Redactor, artefacto y auditor  
-> 10:20 | 5 · La casa de la MOE en Cowork: GitHub, plugin y flujo completo  
-> 10:40 | 6 · Una tarea programada que trabaja cada mañana  
-> 10:45 | Recogemos la investigación profunda · Cierre  
-
-**Lo que dices:** Este es el mapa: seis cosas que vamos a construir, una detrás de la otra, y cada una se apoya en la anterior. Al final, todas juntas forman la casa de la MOE.
-
-### Diapositiva 4 · Un caso entró a las 8:00. A las 8:20 estaba así. · 9:03 (2 min)
+### Diapositiva 3 · Lo que vamos a construir, pieza por pieza · 9:02 (2 min)
 
 `[PANTALLA]`
 
-> El tráiler  
-> Un caso entró a las 8:00. A las 8:20 estaba así.  
-> 01 · Investigación  
-> Ficha con fuentes oficiales abiertas y enlazadas.  
-> 02 · Borrador  
-> Alerta de una página, neutral, cada dato con fuente.  
-> 03 · Auditoría  
-> Semáforo de cada afirmación antes de publicar.  
-> 04 · Entregables  
-> Word y ficha visual, marcados BORRADOR.  
-> A las 11 van a saber exactamente cómo se hizo, y se lo van a llevar instalado.  
-> *Pie:* Caso hipotético: el audio del Municipio A  
+> El mapa de hoy  
+> Lo que vamos a construir, pieza por pieza  
+> Receta | Qué construimos | Qué es | Dónde | Para qué en la MOE  
+> 1 | El investigador | Agente | ChatGPT | Fichas con fuentes oficiales  
+> 2 | investigador-moe | Skill | Claude | El mismo método, guardado  
+> 3 | Redactor y auditor | Skills y artefacto | Claude | Una alerta auditada en Word  
+> 4 | El depurador de bases | Script | Codex | Limpiar la base de hechos con un comando  
+> 5 | La casa casa-moe | Plugin | Claude Code | Juntar todo en un solo lugar  
+> 6 | Los pendientes de cada mañana | Tarea programada | Cowork | Que la casa trabaje sola  
+> El miércoles: monitor legislativo, tablero de datos, un informe de punta a punta y la habitación de cada área.  
 
-**Lo que dices:** *(Abre Cowork y muestra la carpeta MOE_Trabajo/caso-municipio-a ya llena.)* Miren esto. Un caso hipotético entró a las 8 de la mañana: un audio que circula en el Municipio A atribuido a una candidata, que su campaña dice que fue hecho con IA. A las 8:20 la casa lo había investigado con fuentes oficiales, había redactado una alerta neutral, la había auditado afirmación por afirmación y la había dejado en Word, todo en borrador para que una persona revise. A las 11 ustedes van a saber exactamente cómo se hizo. Arrancamos.
+**Lo que dices:** Este es el mapa de hoy. Seis recetas, y cada una construye una pieza distinta en una herramienta distinta: un agente en ChatGPT, una skill en Claude, el redactor y el auditor en Claude, un script en Codex, la casa como plugin en Claude Code y una tarea programada en Cowork. Cada pieza se apoya en la anterior. Al final, todas juntas son la casa de la MOE. El miércoles seguimos con el monitor legislativo, un tablero de datos, un informe de punta a punta y la habitación de cada área.
+
+### Diapositiva 4 · Cinco piezas, una casa · 9:04 (2 min)
+
+`[PANTALLA]`
+
+> El vocabulario de hoy · 2 minutos  
+> Cinco piezas, una casa  
+> Agente  
+> Instrucciones fijas más herramientas: recibe un encargo y lo hace con método.  
+> Skill  
+> El método de un agente guardado en un archivo. La IA lo usa sola cuando reconoce la tarea.  
+> Script  
+> Un programa corto que hace siempre lo mismo, sin errores de copiar y pegar.  
+> Plugin  
+> La casa: varias skills, sus reglas y sus scripts, que el equipo instala y usa igual.  
+> Tarea programada  
+> Un agente que corre solo, a la hora que usted le diga.  
+> Siempre  
+> Una persona revisa y decide. Nada se publica ni se envía solo.  
+
+**Lo que dices:** Cinco palabras y nada más de teoría. Un agente es un encargo con instrucciones fijas y herramientas. Una skill es ese método guardado en un archivo, que la IA usa sola cuando reconoce la tarea. Un script es un programa corto que hace siempre lo mismo. Un plugin es la casa: varias skills con sus reglas y sus scripts, que todo el equipo instala igual. Y una tarea programada es un agente que corre solo a la hora que uno le dice. Y siempre, siempre, una persona revisa y decide.
 
 
 ---
 
-## 1 · CLAUDE CONECTADO Y LA INVESTIGACIÓN PROFUNDA · 9:05 – 9:15
+## RECETA 1 · CHATGPT · AGENTE INVESTIGADOR · 9:06 – 9:24
 
-### Diapositiva 5 · Los pendientes de la semana, en una tabla · 9:05 (7 min)
-
-`[PANTALLA]`
-
-> 1 · Claude conectado · 7 minutos  
-> Los pendientes de la semana, en una tabla  
-> «Revisa los correos con la etiqueta MOE-demo de esta semana y los documentos de la carpeta MOE-demo de OneDrive. Arma una tabla: pendiente | quién lo pide | plazo | tipo (jurídico, prensa, observación, aliados, legislativo) | riesgo | siguiente paso. Marca en rojo lo que vence antes del miércoles. No respondas ni reenvíes ningún correo.»  
-> Ojo 1  
-> La IA ve todo lo que usted ve: conecten solo una etiqueta y una carpeta.  
-> Ojo 2  
-> Con cuenta de trabajo, nunca con la personal.  
-
-**Lo que dices:** *(Muestra en Configuración, Conectores, que el correo y OneDrive están conectados: treinta segundos.)* Ahora escribo este prompt. *(Pégalo y espera.)* Miren: cinco pendientes, con el concepto jurídico y la alerta del audio en rojo porque vencen antes del miércoles, y el correo del aliado marcado como confidencial. Dos cosas de la semana pasada: la IA ve todo lo que yo veo, por eso conecté solo una etiqueta y una carpeta; y esto se hace con una cuenta de trabajo, nunca con la personal. Plan B: si el conector falla, subo los cinco correos ficticios al chat y pido la misma tabla.
-
-### Diapositiva 6 · Lanzamos una investigación profunda y la dejamos trabajando · 9:12 (3 min)
+### Diapositiva 5 · El investigador en un proyecto de ChatGPT · 9:06 (8 min)
 
 `[PANTALLA]`
 
-> Mientras tanto · 3 minutos  
-> Lanzamos una investigación profunda y la dejamos trabajando  
-> «Investigación profunda: marco normativo y jurisprudencial colombiano sobre contenidos manipulados o generados con inteligencia artificial en la propaganda electoral, y sobre la responsabilidad de campañas y plataformas. Solo fuentes oficiales (Senado, SUIN-Juriscol, Corte Constitucional, Consejo de Estado, CNE, Registraduría). Entrega una matriz: fuente | qué dice (cita) | enlace | fecha | estado. Incluye vacíos y fuentes que vayan en contra.»  
-> La recogemos a las 10:45.  
+> Receta 1 · ChatGPT · Agente · 8 minutos  
+> El investigador en un proyecto de ChatGPT  
+> 1  
+> Abran chatgpt.com con la cuenta de trabajo.  
+> 2  
+> Menú de la izquierda › Proyectos › Nuevo proyecto. Nómbrenlo «Investigador MOE».  
+> 3  
+> Configuración del proyecto › Instrucciones : peguen el texto de la derecha.  
+> 4  
+> Chat nuevo dentro del proyecto, con búsqueda web activa.  
+> 5  
+> Escriban: «¿Qué normas o decisiones oficiales regulan la propaganda electoral en redes sociales y los contenidos manipulados?»  
+> 6  
+> Abran dos enlaces de la ficha: si no abre, no se usa.  
+> Copien en Instrucciones  
+> Eres el investigador de la Misión de Observación Electoral. Respondes una pregunta por vez. Buscas solo en fuentes oficiales colombianas (.gov.co, altas cortes, CNE, Registraduría). Abres cada fuente y copias una cita breve; si no pudiste abrirla, lo dices. Entregas una ficha: fuente | qué dice | enlace | fecha | ¿se abrió? | pertinencia. Cierras con tres conclusiones en condicional y lo que no encontraste. No usas nombres de personas reales ni calificas a partidos o autoridades.  
 
-**Lo que dices:** *(En otra pestaña, activa Investigación y pega el prompt.)* Esto tarda: por eso lo lanzo ahora y lo recogemos al final. Así se trabaja con agentes: uno lanza la tarea y sigue con lo suyo, como cuando uno le deja un encargo a alguien del equipo.
+**Lo que dices:** Receta 1. Vamos a crear nuestro primer agente, y lo hacemos en ChatGPT. Paso 1: abran chatgpt.com con la cuenta de trabajo. Paso 2: en el menú de la izquierda, Proyectos, Nuevo proyecto, y lo llaman «Investigador MOE». Paso 3: en la configuración del proyecto, Instrucciones, pegan el texto que les dejé en el chat. Esas instrucciones son el agente: misión, fuentes, reglas, formato y control. Paso 4: chat nuevo dentro del proyecto, con búsqueda web activa. Paso 5: la pregunta de prueba. Paso 6: abran dos enlaces de la ficha. Si no abre, no se usa. Fíjense que ya no tienen que pegar las instrucciones en cada chat: viven en el proyecto. *(Hazlo en pantalla al mismo tiempo que lo explicas.)*
 
-
----
-
-## 2 · EL AGENTE INVESTIGADOR · 9:15 – 9:35
-
-### Diapositiva 7 · Un investigador escrito a mano · 9:15 (8 min)
-
-`[PANTALLA]`
-
-> 2 · El agente investigador · 8 minutos  
-> Un investigador escrito a mano  
-> «Actúa como investigador de la Misión de Observación Electoral. Pregunta: ¿qué normas, decisiones o guías oficiales colombianas regulan la propaganda electoral en redes sociales y los contenidos manipulados? Reglas: busca solo en fuentes oficiales (.gov.co, Senado, SUIN-Juriscol, Corte Constitucional, Consejo de Estado, CNE, Registraduría). Máximo 8 fuentes. Abre cada una y copia una cita textual breve. Si no pudiste abrirla, dilo. Entrega una ficha: fuente | qué dice | enlace | fecha | ¿se abrió? | pertinencia. Cierra con tres conclusiones en condicional y lo que no encontraste. No uses nombres de personas reales.»  
-> Las piezas del agente: misión · fuentes · reglas · pasos · salida · control humano  
-
-**Lo que dices:** *(Chat nuevo, con búsqueda web activa. Pega el prompt.)* Escribo el investigador a mano para que vean qué tiene adentro. Mientras corre, que son dos a cuatro minutos, les señalo las piezas del agente de la semana pasada: la misión, las fuentes, las reglas, los pasos, la salida y el control humano. *(Cuando termine, abre dos enlaces de la ficha frente a ellos.)* Si no lo puedo abrir, no lo puedo usar. Plan B: la ficha ya corrida en la carpeta del caso.
-
-### Diapositiva 8 · Cada área, su ficha de investigación · 9:23 (12 min)
+### Diapositiva 6 · Mismo agente, la pregunta de su área · 9:14 (10 min)
 
 `[PANTALLA]`
 
-> Ahora ustedes · 12 minutos  
-> Cada área, su ficha de investigación  
+> Receta 1 · Ahora ustedes · 10 minutos  
+> Mismo agente, la pregunta de su área  
 > Legal  
 > ¿Qué dice la Ley 1581 de 2012 sobre los datos sensibles de opinión política?  
 > Calidad de elecciones  
@@ -146,200 +131,214 @@
 > ¿Qué reglas oficiales hay sobre la publicación de encuestas electorales?  
 > Monitoreo legislativo  
 > ¿En qué va el trámite de proyectos sobre inteligencia artificial en el Congreso?  
-> *Pie:* Usen el mismo prompt y cambien solo la pregunta · Abran dos enlaces  
+> *Pie:* Guarden su ficha: la usamos en la receta 3  
 
-**Lo que dices:** Ahora ustedes. Copien el prompt del investigador que les dejé en el chat y cambien solo la pregunta por la de su área. Cuando les salga la ficha, abran dos enlaces y cuéntenme en el chat si de verdad dicen lo que la ficha dice. Tienen diez minutos; en los dos últimos, una o dos áreas me cuentan qué encontraron.
-
-
----
-
-## 3 · DEL CHAT A LA SKILL · 9:35 – 9:55
-
-### Diapositiva 9 · Que el método quede guardado · 9:35 (6 min)
-
-`[PANTALLA]`
-
-> 3 · Del chat a la skill · 6 minutos  
-> Que el método quede guardado  
-> «Convierte lo que acabamos de hacer en una skill llamada investigador-moe: misión, cuándo usarla, fuentes permitidas, pasos, formato de la ficha, reglas de neutralidad y de datos sensibles. Escríbela en español y entrégamela lista para descargar.»  
-> Paso 1  
-> Claude escribe la skill y la entrega como archivo.  
-> Paso 2  
-> Configuración › Capacidades › Skills › subir el archivo.  
-> Paso 3  
-> Chat nuevo: la pedimos sin pegar instrucciones.  
-
-**Lo que dices:** *(En el mismo chat del investigador, pega el prompt.)* Ahora viene lo que cambia todo. Le pido a Claude que convierta lo que acabamos de hacer en una skill: un paso del proceso, escrito, que aplica igual cada vez. Me la entrega como archivo, la descargo, voy a Configuración, Capacidades, Skills, y la subo. Plan B: si la creación en vivo se enreda, subo directamente el archivo moe-investigador del kit.
-
-### Diapositiva 10 · Del prompt a la habilidad · 9:41 (14 min)
-
-`[PANTALLA]`
-
-> 3 · Del chat a la skill · Probémosla  
-> Del prompt a la habilidad  
-> «Investiga qué dice la normativa colombiana sobre la publicación de encuestas electorales.»  
-> Ya no busco el chat donde me quedó bien. El método quedó guardado y cualquier persona del equipo lo usa igual.  
-> Ahora ustedes · 8 minutos  
-> Suban moe-investigador.zip (del kit) en su Claude y prueben con la pregunta de su área en un chat nuevo.  
-
-**Lo que dices:** *(Chat nuevo. Pega el prompt.)* Miren: no le pegué ninguna instrucción. Claude reconoce la tarea y usa la skill sola: busca en fuentes oficiales, arma la ficha, cierra en condicional. Esto es lo que les decía: ya no busco el chat donde me quedó bien. El método quedó guardado y lo usa cualquier persona del equipo igual. Del prompt a la habilidad. Ahora ustedes: suban el archivo moe-investigador del kit y pruébenlo con la pregunta de su área.
+**Lo que dices:** Ahora ustedes: en su proyecto «Investigador MOE», un chat nuevo con la pregunta de su área. Abran dos enlaces y cuéntenme en el chat si de verdad dicen lo que la ficha dice. Guarden la ficha: la vamos a usar en la receta 3.
 
 
 ---
 
-## 4 · REDACTOR, ARTEFACTO Y AUDITOR · 9:55 – 10:20
+## RECETA 2 · CLAUDE · SKILL · 9:24 – 9:40
 
-### Diapositiva 11 · De la ficha a la alerta · 9:55 (7 min)
-
-`[PANTALLA]`
-
-> 4 · Redactor y artefacto · 7 minutos  
-> De la ficha a la alerta  
-> «Con la ficha de investigación y el caso adjunto, redacta una alerta pública de una página para la MOE: título neutro, hechos con fuente, qué dice la normativa y su estado, recomendación en condicional a la autoridad competente. No afirmes si el audio es auténtico o falso. Créala como artefacto.»  
-> Adjunto: 06_casos/caso_hipotetico_audio_municipio_A.md  
-
-**Lo que dices:** *(Adjunta el caso hipotético y pega el prompt.)* Ahora el redactor. Con la ficha y el caso, le pido una alerta de una página con la estructura de la MOE: título neutro, hechos con fuente, qué dice la norma y su estado, y una recomendación en condicional. Y una regla de oro: que no diga si el audio es auténtico o falso, porque eso no lo sabemos. Lo pido como artefacto para verlo como documento. Plan B: la alerta ya corrida.
-
-### Diapositiva 12 · auditor · 10:02 (8 min)
+### Diapositiva 7 · Del agente a la skill: el método queda guardado · 9:24 (16 min)
 
 `[PANTALLA]`
 
-> 4 · El auditor · 8 minutos · Antes de publicar, el semáforo  
-> [VIDEO] Video: un agente revisa un borrador de boletín afirmación por afirmación y le pone semáforo: verificada, para revisar, sin fuente y opinión.  
-> «Ahora audita la alerta con el método del Verificador MOE: afirmación por afirmación, tipo, fuente, semáforo, problema y redacción sugerida.» · Luego: «Corrige la alerta con las redacciones sugeridas y entrégamela en Word con la marca BORRADOR.»  
-> *Pie:* El Verificador de la sesión 1, ahora como habitación de la casa  
+> Receta 2 · Claude · Skill · 16 minutos  
+> Del agente a la skill: el método queda guardado  
+> 1  
+> Abran claude.ai o Claude de escritorio con la cuenta de trabajo.  
+> 2  
+> Configuración › Capacidades : activen la creación de archivos y las Skills.  
+> 3  
+> Chat nuevo: peguen el prompt de la derecha.  
+> 4  
+> Descarguen el archivo.zip que entrega Claude.  
+> 5  
+> Configuración › Capacidades › Skills › Subir y elijan el.zip.  
+> 6  
+> Chat nuevo: escriban solo su pregunta. La skill se activa sola.  
+> Copien en el chat  
+> Crea una skill llamada investigador-moe con estas instrucciones: [peguen aquí las instrucciones del investigador de la receta 1]. Agrega cuándo debe usarse: cuando pida investigar normas, decisiones o guías oficiales colombianas sobre elecciones. Escríbela en español y entrégamela como archivo.zip listo para subir.  
+> Lo que debe pasar  
+> En el chat nuevo, sin pegar instrucciones, Claude dice que usa investigador-moe y devuelve la ficha.  
+> Plan B: suban moe-investigador.zip del kit.  
 
-**Lo que dices:** *(Deja correr el video mientras explicas.)* Esto es lo que va a hacer el auditor: el mismo Verificador MOE de la semana pasada. *(Vuelve al chat de la alerta y pega el primer prompt.)* Afirmación por afirmación, con su semáforo. *(Cuando salga, pega el segundo.)* Y ahora que corrija con las redacciones sugeridas y me lo entregue en Word, marcado como borrador. Plan B: el semáforo ya corrido.
+**Lo que dices:** Receta 2. Lo que hicimos en ChatGPT vive en un proyecto. Ahora vamos a convertirlo en una skill en Claude: el método guardado en un archivo que Claude usa solo cuando reconoce la tarea, en cualquier chat. Paso 1: abran Claude con la cuenta de trabajo. Paso 2: Configuración, Capacidades, activen la creación de archivos y las Skills. Paso 3: chat nuevo y peguen el prompt, con las instrucciones de la receta 1 donde dice. Paso 4: descarguen el zip. Paso 5: Configuración, Capacidades, Skills, Subir. Paso 6: chat nuevo, solo la pregunta. Miren: Claude dice que está usando investigador-moe. Ya no busco el chat donde me quedó bien: del prompt a la habilidad. Si algo se enreda, suban el archivo moe-investigador del kit.
 
-### Diapositiva 13 · Uno investiga, otro redacta, otro audita. Entre uno y otro, una persona que autoriza. · 10:10 (10 min)
+
+---
+
+## RECETA 3 · CLAUDE · REDACTOR Y AUDITOR · 9:40 – 10:00
+
+### Diapositiva 8 · Redactor y auditor: de la ficha a la alerta · 9:40 (10 min)
 
 `[PANTALLA]`
 
-> 4 · Lo que acaba de pasar  
+> Receta 3 · Claude · Skills y artefacto · 10 minutos  
+> Redactor y auditor: de la ficha a la alerta  
+> 1  
+> Configuración › Capacidades › Skills › Subir : moe-redactor.zip y moe-auditor.zip (del kit).  
+> 2  
+> Chat nuevo: adjunten 06_casos/caso_hipotetico_audio_municipio_A.md y su ficha de la receta 1.  
+> 3  
+> Peguen el prompt 1. La alerta sale como artefacto.  
+> 4  
+> Lean la alerta: ¿dice si el audio es falso? No debería.  
+> Prompt 1 · Redactar  
+> Con la ficha de investigación y el caso adjunto, redacta una alerta pública de una página para la MOE: título neutro, hechos con fuente, qué dice la normativa y su estado, recomendación en condicional a la autoridad competente. No afirmes si el audio es auténtico o falso. Créala como artefacto.  
+
+**Lo que dices:** Receta 3. Ya tenemos investigador. Ahora dos habitaciones más: el redactor y el auditor. Paso 1: suban las skills moe-redactor y moe-auditor del kit. Paso 2: chat nuevo y adjunten el caso hipotético del Municipio A y su ficha. Paso 3: el prompt 1, que pide la alerta como artefacto para verla como documento. Paso 4: léanla. Regla de oro: que no diga si el audio es auténtico o falso, porque eso no lo sabemos.
+
+### Diapositiva 9 · Auditar, corregir y entregar en Word · 9:50 (10 min)
+
+`[PANTALLA]`
+
+> Receta 3 · Continuación · 10 minutos  
+> Auditar, corregir y entregar en Word  
+> 5  
+> Peguen el prompt 2: el semáforo de cada afirmación.  
+> 6  
+> Revisen los rojos y amarillos: ¿tiene razón el auditor?  
+> 7  
+> Peguen el prompt 3 y descarguen el Word.  
+> 8  
+> Repitan con la pieza de su área: boletín, concepto breve o respuesta a prensa.  
+> Prompt 2 · Auditar  
+> Ahora audita la alerta con el método del Verificador MOE: afirmación por afirmación, tipo, fuente, semáforo, problema y redacción sugerida.  
+> Prompt 3 · Entregar  
+> Corrige la alerta con las redacciones sugeridas y entrégamela en Word con la marca BORRADOR.  
 > Uno investiga, otro redacta, otro audita. Entre uno y otro, una persona que autoriza.  
-> Ahora ustedes · 10 minutos  
-> Con su ficha, pidan la pieza de su área (boletín, concepto breve o respuesta a prensa) y pásenla por el auditor.  
 
-**Lo que dices:** Fíjense en lo que acaba de pasar: tres agentes, tres trabajos distintos. Uno investiga, otro redacta, otro audita. Y entre uno y otro, una persona que lee y autoriza. Ahora ustedes: con la ficha que hicieron, pidan la pieza de su área, un boletín, un concepto breve o una respuesta a prensa, y pásenla por el auditor. Diez minutos.
+**Lo que dices:** Paso 5: el prompt 2, y el auditor le pone semáforo a cada afirmación, como el Verificador de la sesión 1. Paso 6: revisen si tiene razón. Paso 7: el prompt 3, y descarguen el Word marcado como borrador. Paso 8: repitan con la pieza de su área. Fíjense: tres agentes, tres trabajos distintos, y entre uno y otro una persona que autoriza.
 
 
 ---
 
-## 5 · LA CASA EN COWORK · 10:20 – 10:40
+## RECETA 4 · CODEX · SCRIPT · 10:00 – 10:15
 
-### Diapositiva 14 · El gato con superpoderes: ahí guardo mi cerebro · 10:20 (3 min)
-
-`[PANTALLA]`
-
-> 5 · La casa de la MOE · 3 minutos  
-> El gato con superpoderes: ahí guardo mi cerebro  
-> GitHub  
-> No guardo expedientes: guardo las reglas y las habilidades. Cada cambio queda registrado: quién, qué y cuándo.  
-> La casa casa-moe  
-> Un playbook (semáforo, fuentes, neutralidad, control humano) y nueve habitaciones.  
-> Habitaciones: puerta del flujo · investigador · investigación profunda · redactor · auditor · entregables · pendientes del día · monitor legislativo · depurador de bases  
-
-**Lo que dices:** *(Muestra el repositorio en GitHub.)* El día que escuché la palabra GitHub dije: ¿y eso qué es, un gato con superpoderes? Pues ahí no guardo expedientes: ahí guardo mi cerebro. Las reglas de la casa y las habilidades. Y cada cambio queda registrado: quién lo hizo y cuándo, como una memoria notarial. Esta es la casa de la MOE: un playbook con las reglas que vimos la semana pasada, y nueve habitaciones.
-
-### Diapositiva 15 · Con Claude Code, sin programar una línea · 10:23 (3 min)
+### Diapositiva 10 · Un script que depura la base de hechos · 10:00 (15 min)
 
 `[PANTALLA]`
 
-> 5 · Cómo se construyó · 3 minutos  
-> Con Claude Code, sin programar una línea  
-> «Estudia las carpetas de esta capacitación (insumos y reglas de la MOE) y créame un plugin llamado casa-moe con un playbook de reglas (semáforo de datos, fuentes oficiales, neutralidad, control humano y trazabilidad), un archivo de plantillas y una skill por habitación: investigador, investigación profunda, redactor, auditor, entregables, pendientes del día, monitor legislativo, depurador de bases y una puerta que recorra el flujo con autorización en cada paso. Agrega dos agentes: investigador-oficial y auditor-independiente. Muéstrame el plano antes de construir y valida el plugin al terminar.»  
-> Ustedes no tienen que instalarlo: la casa ya está lista para usar en Cowork.  
+> Receta 4 · Codex · Script · 15 minutos  
+> Un script que depura la base de hechos  
+> 1  
+> Abran Codex (app de escritorio o extensión del editor) con la cuenta de ChatGPT.  
+> 2  
+> Abran la carpeta MOE-practica (la de los insumos ficticios).  
+> 3  
+> Peguen el prompt de la derecha.  
+> 4  
+> Lean lo que propone hacer y apruébenlo.  
+> 5  
+> Abran la carpeta salida : base limpia, informe y el script.  
+> 6  
+> ¿Encontró los 9 errores plantados?  
+> Copien en Codex  
+> En insumos/03_bases hay una base de hechos y un diccionario de municipios, todo ficticio. Escribe un script en Python, scripts/depurar_base.py, que encuentre duplicados, deje las fechas en formato AAAA-MM-DD, corrija mayúsculas y espacios, verifique cada código DIVIPOLA contra el diccionario y marque campos vacíos. No inventes datos faltantes: márcalos para revisión humana. Córrelo y deja base_limpia.csv e informe_cambios.md en insumos/03_bases/salida. Explícame en tres líneas cómo volver a correrlo.  
+> Queda un script: la próxima base se depura con un solo comando.  
 
-**Lo que dices:** *(Abre Claude Code en la carpeta de la casa.)* ¿Cómo se construyó? Con Claude Code, que es Claude trabajando dentro de mis carpetas. Ya sé que dice code: tranquilos, no se programa ni una línea. Este fue el prompt. Fíjense en la frase «muéstrame el plano antes de construir»: ningún maestro de obra serio pega un ladrillo sin que uno firme el plano. Ustedes no tienen que instalar Claude Code; les mandé una guía opcional para quien quiera. La casa ya está lista para usarla en Cowork.
-
-### Diapositiva 16 · El flujo completo, con autorización en cada paso · 10:26 (14 min)
-
-`[PANTALLA]`
-
-> 5 · La casa en Cowork · 14 minutos  
-> El flujo completo, con autorización en cada paso  
-> «Corre el flujo de la casa con el caso hipotético del Municipio A.»  
-> 1 · Investigar  
-> Ficha con fuentes oficiales  
-> 2 · Redactar  
-> Alerta de una página  
-> 3 · Auditar  
-> Semáforo y correcciones  
-> 4 · Entregar  
-> Word y ficha visual  
-> La caja blanca: el proceso escrito, las mismas reglas para todos y registro de quién autorizó.  
-
-**Lo que dices:** *(En Cowork, con el plugin instalado y la carpeta de insumos abierta, pega el prompt.)* Ahora la casa entera. La puerta me hace una entrevista corta, luego investiga, redacta, audita y entrega, y en cada paso me pregunta si autorizo. Yo autorizo en voz alta. Esto es la caja blanca de la semana pasada: el proceso escrito, las mismas reglas para todos, cada dato con fuente y un registro de quién autorizó cada paso. Plan B: si se demora, autorizo el primer paso en vivo y les muestro el resto en la carpeta ya corrida.
+**Lo que dices:** Receta 4, y aquí cambiamos de herramienta: Codex, el agente de OpenAI que trabaja sobre archivos. Paso 1: abran Codex con la cuenta de ChatGPT. Paso 2: abran la carpeta de práctica. Paso 3: el prompt. Paso 4: Codex les dice qué va a hacer; léanlo y apruébenlo. Paso 5: abran la carpeta salida: la base limpia, el informe de cambios y el script. Paso 6: comparemos con la clave: había nueve errores plantados. La diferencia con un chat: aquí queda un script. La próxima base se depura con un solo comando, sin volver a explicar nada. Quien no tenga Codex, siga en pantalla; la misma tarea la hace Claude con la skill moe-depurador-bases del kit.
 
 
 ---
 
-## 6 · LA TAREA PROGRAMADA · 10:40 – 10:45
+## RECETA 5 · CLAUDE CODE · PLUGIN · 10:15 – 10:30
 
-### Diapositiva 17 · Lo que se hace diez veces, se automatiza · 10:40 (2 min)
+### Diapositiva 11 · Juntar todo en una casa: el plugin casa-moe · 10:15 (15 min)
 
 `[PANTALLA]`
 
-> 6 · La casa trabajando sola  
+> Receta 5 · Claude Code · Plugin · 15 minutos  
+> Juntar todo en una casa: el plugin casa-moe  
+> 1  
+> Abran Claude de escritorio › pestaña Code.  
+> 2  
+> Elijan la carpeta MOE-practica : ahí están las skills y el script de Codex.  
+> 3  
+> Peguen el prompt de la derecha.  
+> 4  
+> Revisen el plano que propone y autorícenlo.  
+> 5  
+> Escriban: «Valida el plugin».  
+> 6  
+> Escriban: «Sube la casa a un repositorio privado de GitHub con un README para el equipo».  
+> Copien en Claude Code  
+> Con las skills investigador-moe, moe-redactor y moe-auditor y el script scripts/depurar_base.py, créame un plugin llamado casa-moe: un playbook con las reglas de la MOE (semáforo de datos, fuentes oficiales, neutralidad, revisión humana y trazabilidad), una skill por habitación, una habitación moe-depurador-bases que use el script, y una puerta moe-flujo que recorra investigar, redactar, auditar y entregar, pidiendo autorización en cada paso. Muéstrame el plano antes de construir.  
+> Una carpeta casa-moe validada y guardada en GitHub. Ya hecha: casa-moe-plugin.zip del kit.  
+
+**Lo que dices:** Receta 5. Ya tenemos un agente, tres skills y un script regados en tres herramientas. Ahora los juntamos en una casa con Claude Code, que es Claude trabajando dentro de mis carpetas. Ya sé que dice code: no se programa ni una línea. Esta receta la hago yo en pantalla; quien tenga Claude Code puede seguirla. Paso 1 y 2: Claude de escritorio, pestaña Code, carpeta de práctica. Paso 3: el prompt. Paso 4: me muestra el plano; ningún maestro de obra serio pega un ladrillo sin que uno firme el plano. Paso 5: que lo valide. Paso 6: que lo suba a GitHub, el gato con superpoderes, donde guardo mi cerebro y cada cambio queda registrado. Si no les da el tiempo, la casa ya hecha está en el kit.
+
+
+---
+
+## RECETA 6 · COWORK · FLUJO Y TAREA PROGRAMADA · 10:30 – 10:50
+
+### Diapositiva 12 · Lo que se hace diez veces, se automatiza · 10:30 (1 min)
+
+`[PANTALLA]`
+
+> Receta 6 · Lo que vamos a lograr  
 > Lo que se hace diez veces, se automatiza  
 > [VIDEO] Video: doce reportes de observadores avanzan por cinco estaciones (llega el reporte, se seudonimiza, se clasifica y verifica, control humano, alerta o informe) y la bandeja queda en cero.  
 > *Pie:* Ejemplo ficticio · El control humano nunca se quita  
 
-**Lo que dices:** *(Deja correr el video.)* Lo que uno hace dos veces vale la pena diseñarlo, y lo que hace diez veces vale la pena automatizarlo. Imagínense el día de elecciones: llegan los reportes, se seudonimizan, se clasifican y verifican, pasan por el control humano, que nunca se quita, y salen la alerta o el informe. Y lo más sencillo de automatizar es lo del día a día.
+**Lo que dices:** *(Deja correr el video.)* Lo que uno hace dos veces vale la pena diseñarlo, y lo que hace diez veces vale la pena automatizarlo. Esto es lo que vamos a lograr con la última receta: la casa corriendo un flujo completo, con el control humano que nunca se quita, y una tarea que trabaja sola cada mañana.
 
-### Diapositiva 18 · Mañana a las 7:00, antes del café · 10:42 (3 min)
+### Diapositiva 13 · La casa trabajando sola · 10:31 (19 min)
 
 `[PANTALLA]`
 
-> 6 · Tarea programada · 3 minutos  
-> Mañana a las 7:00, antes del café  
-> «Todos los días hábiles a las 7:00 a. m., corre moe-pendientes-del-dia sobre la etiqueta MOE-demo del correo y la carpeta MOE-demo de OneDrive, y deja la tabla en MOE_Trabajo/pendientes.»  
-> La casa revisa el correo y les deja los pendientes jurídicos del día. Nunca responde ni reenvía nada.  
+> Receta 6 · Cowork · Flujo y tarea programada · 19 minutos  
+> La casa trabajando sola  
+> 1  
+> Abran Claude de escritorio › Cowork.  
+> 2  
+> Instalen la casa en Plugins : desde GitHub o desde casa-moe-plugin.zip.  
+> 3  
+> Configuración › Conectores : correo y OneDrive, solo la etiqueta y la carpeta de práctica.  
+> 4  
+> Seleccionen la carpeta MOE-practica y peguen el prompt 1.  
+> 5  
+> Autoricen cada paso: investigar, redactar, auditar, entregar.  
+> 6  
+> Peguen el prompt 2 para programar la tarea.  
+> Prompt 1 · El flujo  
+> Corre el flujo de la casa con el caso hipotético del Municipio A.  
+> Prompt 2 · Programar  
+> Programa una tarea para todos los días hábiles a las 7:00 a. m.: corre moe-pendientes-del-dia sobre la etiqueta MOE-demo del correo y la carpeta MOE-demo de OneDrive, y deja la tabla en MOE_Trabajo/pendientes. Nunca respondas ni reenvíes nada.  
+> Mañana a las 7:00, antes del café, los pendientes jurídicos del día ya están listos.  
 
-**Lo que dices:** *(En Cowork, crea la tarea programada con este prompt.)* Mañana a las 7, antes del café, la casa ya revisó el correo y la carpeta y les dejó la tabla de pendientes jurídicos del día. Y fíjense en la regla: nunca responde, reenvía, borra ni mueve nada. Solo prepara. Eso es la era agéntica.
+**Lo que dices:** Última receta. Paso 1: Claude de escritorio, Cowork. Paso 2: instalen la casa, desde GitHub o desde el zip del kit. Paso 3: conecten el correo y OneDrive, pero solo la etiqueta y la carpeta de práctica: la IA ve lo que ustedes ven. Paso 4: seleccionen la carpeta y peguen el prompt 1. Paso 5: la casa hace la entrevista, investiga, redacta, audita y entrega, y en cada paso les pregunta si autorizan. Esto es la caja blanca: el proceso escrito, las mismas reglas para todos y el registro de quién autorizó. Paso 6: el prompt 2, y queda programada la revisión de cada mañana. Nunca responde ni reenvía nada: solo prepara. Eso es la era agéntica. Plan B: si el flujo se demora, autorizo el primer paso en vivo y les muestro el resto ya corrido.
 
 
 ---
 
-## RECOGER Y CERRAR · 10:45 – 11:00
+## CIERRE · 10:50 – 11:00
 
-### Diapositiva 19 · ¿Qué hacemos con la investigación profunda? · 10:45 (7 min)
-
-`[PANTALLA]`
-
-> Recogemos · 7 minutos  
-> ¿Qué hacemos con la investigación profunda?  
-> 1 · Abrirla  
-> La matriz que lanzamos a las 9:12.  
-> 2 · Abrir dos fuentes  
-> ¿Dicen lo que la matriz dice que dicen?  
-> 3 · Pasarla por el auditor  
-> Antes de usar nada, semáforo.  
-
-**Lo que dices:** *(Abre la pestaña de las 9:12.)* Mientras construíamos todo lo demás, esto trabajó solo. Miren la matriz. Abramos dos fuentes y verifiquemos que digan lo que la matriz dice que dicen. ¿Y qué haríamos con esto antes de usarlo? Pasarlo por el auditor. Siempre.
-
-### Diapositiva 20 · No se van con apuntes. Se van con la casa. · 10:52 (4 min)
+### Diapositiva 14 · Seis piezas, cinco herramientas, una casa · 10:50 (5 min)
 
 `[PANTALLA]`
 
-> Lo que se llevan hoy  
-> No se van con apuntes. Se van con la casa.  
-> 1  
-> El investigador  
-> Instalado como skill en su Claude.  
-> 2  
-> Las nueve habitaciones  
-> En el kit, listas para subir.  
-> 3  
-> Su pieza auditada  
-> Boletín, concepto o respuesta, con semáforo.  
-> 4  
-> Los prompts  
-> Todos los de hoy, en el chat y en el kit.  
+> Lo que construimos hoy  
+> Seis piezas, cinco herramientas, una casa  
+> ChatGPT · Agente  
+> El investigador en un proyecto.  
+> Claude · Skill  
+> investigador-moe, que se activa sola.  
+> Claude · Skills y artefacto  
+> Redactor y auditor: la alerta en Word.  
+> Codex · Script  
+> El depurador de bases, con un comando.  
+> Claude Code · Plugin  
+> casa-moe, guardada en GitHub.  
+> Cowork · Tarea programada  
+> Los pendientes de cada mañana.  
 
-**Lo que dices:** Recapitulemos. Se llevan el investigador instalado como skill en su Claude, las nueve habitaciones de la casa en el kit, listas para subir, la pieza de su área ya auditada y todos los prompts de hoy.
+**Lo que dices:** Recapitulemos con el mismo mapa del principio. Un agente en ChatGPT, una skill en Claude, el redactor y el auditor con su artefacto, un script en Codex, la casa como plugin en Claude Code y una tarea programada en Cowork. Seis piezas, cinco herramientas, una casa. Y todo el paso a paso lo tienen en el recetario.
 
-### Diapositiva 21 · ¿Qué habitación le falta a la casa de la MOE? · 10:56 (4 min)
+### Diapositiva 15 · ¿Qué habitación le falta a la casa de la MOE? · 10:55 (5 min)
 
 `[PANTALLA]`
 

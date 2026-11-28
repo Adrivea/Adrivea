@@ -2,11 +2,11 @@
 
 Hola a todos:
 
-Les escuchamos: el lunes no hay teoría. Las dos horas son de manos a la obra, en vivo y en Claude. Vamos a construir juntos, paso a paso, la «casa» de la MOE: un agente investigador, su skill, un redactor, un auditor y un flujo completo que corre solo, más una tarea que les revisa los pendientes cada mañana.
+Les escuchamos: el lunes no hay teoría. Las dos horas son de manos a la obra, en vivo y en Claude. Vamos a trabajar por recetas, paso a paso, en ChatGPT, Claude, Codex, Claude Code y Cowork: un agente investigador, su skill, un redactor y un auditor, un script que depura bases de datos, la «casa» de la MOE como plugin y una tarea que les revisa los pendientes cada mañana.
 
 **Para aprovechar la sesión, antes del lunes (10 minutos):**
 
-1. **Entren a Claude con la cuenta de trabajo** que les asignó la MOE. Si usan una cuenta personal, recuerden la regla de la sesión pasada: nada de información de la MOE ahí.
+1. **Entren a ChatGPT y a Claude con la cuenta de trabajo** que les asignó la MOE. Si usan una cuenta personal, recuerden la regla de la sesión pasada: nada de información de la MOE ahí.
 2. **Instalen Claude de escritorio** (claude.ai/download). Ahí vive Cowork, que vamos a usar al final.
 3. **En Configuración › Capacidades**, activen la creación de archivos y las Skills, si su cuenta lo permite.
 4. **En Configuración › Privacidad**, revisen que sus conversaciones no se usen para entrenar el modelo (lo vimos la semana pasada).
@@ -15,6 +15,10 @@ Les escuchamos: el lunes no hay teoría. Las dos horas son de manos a la obra, e
    - `skills-casa-moe.zip`: las habitaciones de la casa, listas para subir a su Claude durante la sesión.
 
 **Importante:** algunas funciones (Cowork, investigación, skills, tareas programadas) dependen del plan de cada cuenta. Si alguna no les aparece, no se preocupen: van a poder seguir todo en pantalla y repetirlo con los prompts del kit.
+
+**Si su cuenta de ChatGPT incluye Codex**, instálenlo (app de escritorio o extensión del editor). Si no, sigan esa receta en pantalla.
+
+**Va adjunto el recetario** con el paso a paso de las seis recetas.
 
 **Opcional, para quien quiera ir más lejos:** adjuntamos una guía corta para instalar Claude Code, la herramienta con la que se construyen estas casas. No es necesaria para la sesión.
 
