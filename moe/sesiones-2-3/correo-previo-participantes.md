@@ -2,7 +2,7 @@
 
 Hola a todos:
 
-Les escuchamos: el lunes no hay teoría. Las dos horas son de manos a la obra, en vivo y en Claude. Vamos a trabajar por recetas, paso a paso, en ChatGPT, Claude, Codex, Claude Code y Cowork: un agente investigador, su skill, un redactor y un auditor, un script que depura bases de datos, la «casa» de la MOE como plugin y una tarea que les revisa los pendientes cada mañana.
+Les escuchamos: el lunes no hay teoría. Las dos horas son de manos a la obra, en vivo y en Claude. Vamos a trabajar por recetas, paso a paso: primero en Claude (chat, Cowork y Claude Code) y después en Codex y ChatGPT: un agente investigador, su skill, un redactor y un auditor, un script que depura bases de datos, la «casa» de la MOE como plugin y una tarea que les revisa los pendientes cada mañana.
 
 **Para aprovechar la sesión, antes del lunes (10 minutos):**
 
@@ -18,7 +18,7 @@ Les escuchamos: el lunes no hay teoría. Las dos horas son de manos a la obra, e
 
 **Si su cuenta de ChatGPT incluye Codex**, instálenlo (app de escritorio o extensión del editor). Si no, sigan esa receta en pantalla.
 
-**Va adjunto el recetario** con el paso a paso de las seis recetas.
+**Va adjunto el recetario** con el paso a paso de las nueve recetas.
 
 **Opcional, para quien quiera ir más lejos:** adjuntamos una guía corta para instalar Claude Code, la herramienta con la que se construyen estas casas. No es necesaria para la sesión.
 

@@ -43,18 +43,21 @@ En dos sesiones, la MOE ve nacer su casa: de un chat a un agente, del agente a u
 
 ## 4. Sesión 2 · Lunes 30 · «Hoy se construye» (por recetas)
 
-La sesión se organiza en seis recetas. Cada una dice qué abrir, dónde hacer clic y qué copiar, y termina convertida en una pieza de la casa. El detalle completo está en `guion-sesion-2.md` (para ti) y `recetario-sesion-2.md` (para los participantes), los dos sacados de la presentación https://claude.ai/artifact/NqoAvTsHTZak7JpQ51u4Gv.
+Nueve recetas. Cada una dice qué abrir, dónde hacer clic y qué copiar, y termina convertida en una pieza de la casa. Primero el mundo Claude (chat, Cowork y Claude Code), después Codex y ChatGPT, y NotebookLM si da el tiempo. El detalle está en `guion-sesion-2.md` (para ti) y `recetario-sesion-2.md` (para los participantes), los dos sacados de la presentación https://claude.ai/artifact/NqoAvTsHTZak7JpQ51u4Gv.
 
-| Hora | Receta | Herramienta | Qué se construye |
+| Hora | Receta | Mundo | Qué se construye |
 |---|---|---|---|
 | 9:00 | Arranque | — | Reglas, mapa de lo que vamos a construir y las cinco piezas |
-| 9:06 | 1 | ChatGPT | El investigador como agente, en un proyecto con instrucciones |
-| 9:24 | 2 | Claude | investigador-moe: del agente a la skill |
-| 9:40 | 3 | Claude | Redactor y auditor: la alerta como artefacto, auditada y en Word |
-| 10:00 | 4 | Codex | Un script que depura la base de hechos |
-| 10:15 | 5 | Claude Code | La casa casa-moe como plugin, guardada en GitHub |
-| 10:30 | 6 | Cowork | El flujo completo y la tarea programada de cada mañana |
-| 10:50 | Cierre | — | Lo que construimos y la tarea para el miércoles |
+| 9:06 | 1 | Claude | El investigador como agente, en un proyecto con instrucciones |
+| 9:20 | 2 | Claude | investigador-moe: del agente a la skill |
+| 9:32 | 3 | Claude | Redactor y auditor: la alerta como artefacto, auditada y en Word |
+| 9:50 | 4 | Cowork | La casa del kit corriendo el flujo y la tarea programada de cada mañana |
+| 10:05 | 5 | Claude Code | Un script que depura la base de hechos |
+| 10:15 | 6 | Claude Code | Su propia casa como plugin, guardada en GitHub |
+| 10:30 | 7 | Codex | Un tablero de la base de hechos |
+| 10:40 | 8 | ChatGPT | El mismo investigador, para comparar los dos mundos |
+| 10:50 | 9 | NotebookLM | El cuaderno cerrado, si da el tiempo (si no, de tarea) |
+| 10:52 | Cierre | — | Lo que construimos y la tarea para el miércoles |
 
 ## 5. Sesión 3 · Miércoles 2 · «La casa trabaja»
 
