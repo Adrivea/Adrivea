@@ -1,7 +1,7 @@
 # MOE · Sesión 2 · Guion · «Hoy se construye»
 
 **Lunes 30 de noviembre · 9:00 a 11:00 (2 horas) · Capacitadora: Adriana Vergara · IA Legal Studio**
-**Presentación:** https://claude.ai/artifact/NqoAvTsHTZak7JpQ51u4Gv (20 diapositivas visibles organizadas en nueve recetas, más la técnica de la voz: Claude, Cowork y Claude Code primero; luego Codex, ChatGPT y NotebookLM; estas mismas notas están como notas del orador)
+**Presentación:** https://claude.ai/artifact/NqoAvTsHTZak7JpQ51u4Gv (22 diapositivas visibles organizadas en nueve recetas, más la técnica de la voz y el radar de noticias: Claude, Cowork y Claude Code primero; luego Codex, ChatGPT y NotebookLM; estas mismas notas están como notas del orador)
 **Plan completo y preparación:** `PLAN_sesiones_2_y_3.md` · **Insumos ficticios:** `insumos/` · **Casa:** `casa-moe/`
 
 **Cómo leer este guion**
@@ -60,6 +60,7 @@
 > 2 | Claude | investigador-moe | Skill  
 > 3 | Claude | Redactor y auditor: la alerta en Word | Skills y artefacto  
 > 4 | Cowork | Las habitaciones corriendo y los pendientes de cada mañana | Skills y tarea programada  
+> Extra | Cowork | El radar de noticias diario | Tarea programada  
 > 5 | Claude Code | El depurador de bases | Script  
 > 6 | Claude Code | La idea: las skills empaquetadas en una casa | Plugin  
 > 7 | Codex | Un tablero de la base de hechos | Artefacto con código  
@@ -204,7 +205,7 @@
 
 ---
 
-## MUNDO CLAUDE · RECETA 4 · COWORK · 9:52 – 10:07
+## MUNDO CLAUDE · RECETA 4 Y RADAR DE NOTICIAS · COWORK · 9:52 – 10:11
 
 ### Diapositiva 10 · Lo que se hace diez veces, se automatiza · 9:52 (1 min)
 
@@ -259,12 +260,42 @@
 
 **Lo que dices:** Y ahora, lo que hace que esto se sienta de verdad como tener un equipo. Paso 1: el prompt de la tarea programada. Fíjense en lo que pide: todos los días hábiles a las 7 revisa la etiqueta y la carpeta, arma la tabla de pendientes, deja borradores de respuesta para lo urgente, y me manda una alerta solo a mí. Paso 2: para no esperar a mañana, la corremos ya. Paso 3: abran la carpeta Borradores del correo: ahí están las respuestas, listas para revisar, pero sin enviar. Paso 4: miren la bandeja: llegó la alerta. Mañana a las 7, antes del café, esto ya está hecho. La casa prepara; ustedes revisan y envían. Eso es la era agéntica.
 
+### Diapositiva 13 · El radar de noticias de la MOE · 10:07 (2 min)
+
+`[PANTALLA]`
+
+> Receta extra · Cowork · Tarea programada · 2 minutos  
+> El radar de noticias de la MOE  
+> 1  
+> Abran Claude de escritorio › Cowork.  
+> 2  
+> Configuración › Conectores : revisen que el correo esté conectado.  
+> 3  
+> Peguen el prompt de la siguiente diapositiva.  
+> 4  
+> Para probarlo ya, escriban: «Corre ahora el radar de noticias MOE».  
+> Lo que hace cada mañana  
+> Busca las noticias de las últimas 24 horas sobre violencia política, desinformación, reformas electorales, CNE y Registraduría, financiación de campañas, calendario 2027 y alertas de la Defensoría.  
+> Abre cada enlace, quita repetidas, marca la relevancia para la MOE y les manda el boletín al correo a las 6:30 a. m.  
+
+**Lo que dices:** Y un regalo antes de pasar a Claude Code: el radar de noticias. Es otra tarea programada, pero esta vez no revisa su correo, sino los medios. Cada mañana a las 6:30 busca las noticias de las últimas 24 horas sobre los temas de la MOE: violencia política, desinformación, reformas electorales, decisiones del CNE y la Registraduría, financiación de campañas, el calendario de 2027 y las alertas de la Defensoría. Abre cada enlace, quita las repetidas, les marca qué tan relevante es para la MOE y les manda el boletín al correo. Pasos: Cowork, revisar que el correo esté conectado, pegar el prompt de la siguiente diapositiva y, para probarlo ya, pedirle que lo corra ahora.
+
+### Diapositiva 14 · Radar de noticias MOE · 10:09 (2 min)
+
+`[PANTALLA]`
+
+> Receta extra · El prompt completo · Copien y peguen en Cowork  
+> Radar de noticias MOE  
+> Programa una tarea para todos los días a las 6:30 a. m., hora de Colombia, llamada «Radar de noticias MOE». MISIÓN: eres el radar de noticias de la Misión de Observación Electoral; cada mañana buscas en la web las noticias de las últimas 24 horas sobre los temas de la MOE y me envías un boletín por correo. TEMAS: violencia política contra candidatos, dirigentes, líderes sociales y funcionarios electorales; desinformación y contenidos hechos con IA; proyectos de ley y reformas electorales en el Congreso; decisiones del CNE y la Registraduría; financiación de campañas y delitos electorales; calendario e inscripción de cédulas para las elecciones territoriales de 2027; alertas tempranas de la Defensoría y pronunciamientos de la Procuraduría. FUENTES: medios nacionales y regionales, verificadores (Colombiacheck, La Silla Vacía Detector) y fuentes oficiales; nada de blogs anónimos ni cuentas sin respaldo. REGLAS: abre cada enlace; si no abre o tiene más de 24 horas, no lo incluyas; no inventes noticias, cifras ni citas; si no hay nada de un tema, escribe «Sin novedades»; una noticia repetida va una sola vez; resume con neutralidad, sin calificar a personas, partidos ni autoridades. CORREO: asunto «Radar MOE» con la fecha de hoy; un resumen de tres líneas; una sección por tema con titular, medio, fecha, enlace, resumen de dos líneas y relevancia (alta, media o baja); al final, una tabla con las de relevancia alta. ENVÍO: solo a mí, a nadie más, y guarda una copia en la carpeta MOE_Trabajo/radar.  
+
+**Lo que dices:** Este es el prompt completo; se los dejo en el chat. Fíjense en cómo está organizado, igual que el investigador: misión, temas, fuentes, reglas, formato del correo y envío. Si alguien lo quiere solo para su área, le basta con cambiar la lista de temas. Y la regla de siempre: solo me lo manda a mí, a nadie más.
+
 
 ---
 
-## MUNDO CLAUDE · RECETAS 5 Y 6 · CLAUDE CODE · 10:07 – 10:28
+## MUNDO CLAUDE · RECETAS 5 Y 6 · CLAUDE CODE · 10:11 – 10:32
 
-### Diapositiva 13 · Un script que depura la base de hechos · 10:07 (9 min)
+### Diapositiva 15 · Un script que depura la base de hechos · 10:11 (9 min)
 
 `[PANTALLA]`
 
@@ -288,7 +319,7 @@
 
 **Lo que dices:** Receta 5, y entramos a Claude Code, que es Claude trabajando dentro de sus carpetas. Ya sé que dice code: no se programa ni una línea; Claude escribe el programa y ustedes autorizan. Paso 1 y 2: Claude de escritorio, pestaña Code, y la carpeta de práctica. Paso 3: el prompt. Paso 4: Claude les dice qué va a hacer; léanlo y autoricen. Paso 5: abran la carpeta salida: la base limpia, el informe de cambios y el script. Paso 6: comparemos con la clave: había nueve errores plantados. La diferencia con un chat: aquí queda un script. La próxima base se depura con un solo comando, sin volver a explicar nada. Quien no tenga Claude Code, siga en pantalla.
 
-### Diapositiva 14 · Las skills también se empaquetan en un plugin · 10:16 (12 min)
+### Diapositiva 16 · Las skills también se empaquetan en un plugin · 10:20 (12 min)
 
 `[PANTALLA]`
 
@@ -311,13 +342,13 @@
 
 ---
 
-## RECETA 7 · CODEX · 10:28 – 10:36
+## RECETA 7 · CODEX · 10:32 – 10:38
 
-### Diapositiva 15 · Un tablero de la base de hechos · 10:28 (8 min)
+### Diapositiva 17 · Un tablero de la base de hechos · 10:32 (6 min)
 
 `[PANTALLA]`
 
-> Receta 7 · Codex · Artefacto con código · 8 minutos  
+> Receta 7 · Codex · Artefacto con código · 6 minutos  
 > Un tablero de la base de hechos  
 > 1  
 > Abran Codex (app de escritorio o extensión del editor) con la cuenta de ChatGPT.  
@@ -340,9 +371,9 @@
 
 ---
 
-## RECETA 8 · CHATGPT · 10:36 – 10:48
+## RECETA 8 · CHATGPT · 10:38 – 10:50
 
-### Diapositiva 16 · El mismo investigador, en otro mundo · 10:36 (6 min)
+### Diapositiva 18 · El mismo investigador, en otro mundo · 10:38 (6 min)
 
 `[PANTALLA]`
 
@@ -363,7 +394,7 @@
 
 **Lo que dices:** Receta 8: ChatGPT. Vamos a hacer el mismo investigador de la receta 1, con las mismas instrucciones, pero en el mundo de OpenAI. Paso 1 y 2: chatgpt.com, Proyectos, Nuevo proyecto. Paso 3: las mismas instrucciones, que les dejo completas en el chat. Paso 4: la misma pregunta. Paso 5: descarguen el Excel y el Word que entrega ChatGPT.
 
-### Diapositiva 17 · Comparemos los dos mundos · 10:42 (6 min)
+### Diapositiva 19 · Comparemos los dos mundos · 10:44 (6 min)
 
 `[PANTALLA]`
 
@@ -384,13 +415,13 @@
 
 ---
 
-## RECETA 9 · NOTEBOOKLM (SI DA EL TIEMPO) Y CIERRE · 10:48 – 11:00
+## RECETA 9 · NOTEBOOKLM (SI DA EL TIEMPO) Y CIERRE · 10:50 – 11:00
 
-### Diapositiva 18 · El cuaderno cerrado de la MOE · 10:48 (3 min)
+### Diapositiva 20 · El cuaderno cerrado de la MOE · 10:50 (1 min)
 
 `[PANTALLA]`
 
-> Receta 9 · NotebookLM · 3 minutos · Si da el tiempo, o de tarea  
+> Receta 9 · NotebookLM · Si da el tiempo, o de tarea  
 > El cuaderno cerrado de la MOE  
 > 1  
 > Abran notebooklm.google.com con la cuenta de la MOE.  
@@ -405,7 +436,7 @@
 
 **Lo que dices:** Si nos da el tiempo, la última receta: NotebookLM, que ya conocen. La idea es cerrar el círculo: las fuentes que encontró el investigador se cargan en un cuaderno cerrado, y ahí se les pregunta solo a ellas. Si no da el tiempo, queda de tarea: está completa en el recetario.
 
-### Diapositiva 19 · Nueve piezas, cinco mundos, una casa · 10:51 (4 min)
+### Diapositiva 21 · Nueve piezas, cinco mundos, una casa · 10:51 (4 min)
 
 `[PANTALLA]`
 
@@ -432,7 +463,7 @@
 
 **Lo que dices:** Recapitulemos con el mismo mapa del principio. En Claude: un agente, una skill, el redactor y el auditor. En Cowork: la casa corriendo y una tarea programada. En Claude Code: un script y su propia casa en GitHub. En Codex: un tablero. En ChatGPT: el mismo investigador para comparar. Y NotebookLM, de tarea si no alcanzó. Todo el paso a paso lo tienen en el recetario.
 
-### Diapositiva 20 · ¿Qué habitación le falta a la casa de la MOE? · 10:55 (5 min)
+### Diapositiva 22 · ¿Qué habitación le falta a la casa de la MOE? · 10:55 (5 min)
 
 `[PANTALLA]`
 

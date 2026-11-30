@@ -23,6 +23,7 @@ Nueve recetas y una técnica, cinco mundos, una casa: primero Claude (chat, Cowo
 | 2 | Claude | investigador-moe | Skill |
 | 3 | Claude | Redactor y auditor: la alerta en Word | Skills y artefacto |
 | 4 | Cowork | Las habitaciones corriendo y los pendientes de cada mañana | Skills y tarea programada |
+| Extra | Cowork | El radar de noticias diario | Tarea programada |
 | 5 | Claude Code | El depurador de bases | Script |
 | 6 | Claude Code | La idea: las skills empaquetadas en una casa | Plugin |
 | 7 | Codex | Un tablero de la base de hechos | Artefacto con código |
@@ -189,6 +190,25 @@ Programa una tarea para todos los días hábiles a las 7:00 a. m. con la habilid
 La casa prepara; ustedes revisan y envían.
 
 
+## El radar de noticias de la MOE
+
+*Receta extra · Cowork · Tarea programada · 2 minutos*
+
+**Paso a paso**
+
+
+**Lo que hace cada mañana**
+
+Busca las noticias de las últimas 24 horas sobre violencia política, desinformación, reformas electorales, CNE y Registraduría, financiación de campañas, calendario 2027 y alertas de la Defensoría.
+
+Abre cada enlace, quita repetidas, marca la relevancia para la MOE y les manda el boletín al correo a las 6:30 a. m.
+
+
+## Radar de noticias MOE
+
+*Receta extra · El prompt completo · Copien y peguen en Cowork*
+
+
 ## Un script que depura la base de hechos
 
 *Receta 5 · Claude Code · Script · 9 minutos*
@@ -233,7 +253,7 @@ Paso A: el chat se volvió skill. Paso B: las skills se pueden volver una casa q
 
 ## Un tablero de la base de hechos
 
-*Receta 7 · Codex · Artefacto con código · 8 minutos*
+*Receta 7 · Codex · Artefacto con código · 6 minutos*
 
 **Paso a paso**
 
@@ -293,7 +313,7 @@ El mismo agente en dos mundos: lo que importa es el método, no la herramienta.
 
 ## El cuaderno cerrado de la MOE
 
-*Receta 9 · NotebookLM · 3 minutos · Si da el tiempo, o de tarea*
+*Receta 9 · NotebookLM · Si da el tiempo, o de tarea*
 
 **Paso a paso**
 
