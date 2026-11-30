@@ -1,7 +1,7 @@
 # MOE · Sesión 2 · Guion · «Hoy se construye»
 
 **Lunes 30 de noviembre · 9:00 a 11:00 (2 horas) · Capacitadora: Adriana Vergara · IA Legal Studio**
-**Presentación:** https://claude.ai/artifact/NqoAvTsHTZak7JpQ51u4Gv (22 diapositivas visibles organizadas en nueve recetas, más la técnica de la voz y el radar de noticias: Claude, Cowork y Claude Code primero; luego Codex, ChatGPT y NotebookLM; estas mismas notas están como notas del orador)
+**Presentación:** https://claude.ai/artifact/NqoAvTsHTZak7JpQ51u4Gv (23 diapositivas visibles organizadas en diez recetas, de la técnica de la voz como receta 1 al cuaderno de NotebookLM, más el radar de noticias: Claude, Cowork y Claude Code primero; luego Codex, ChatGPT y NotebookLM; estas mismas notas están como notas del orador)
 **Plan completo y preparación:** `PLAN_sesiones_2_y_3.md` · **Insumos ficticios:** `insumos/` · **Casa:** `casa-moe/`
 
 **Cómo leer este guion**
@@ -56,16 +56,17 @@
 > El mapa de hoy  
 > Lo que vamos a construir, mundo por mundo  
 > Receta | Mundo | Qué construimos | Qué es  
-> 1 | Claude | El investigador, en un proyecto | Agente  
-> 2 | Claude | investigador-moe | Skill  
-> 3 | Claude | Redactor y auditor: la alerta en Word | Skills y artefacto  
-> 4 | Cowork | Las habitaciones corriendo y los pendientes de cada mañana | Skills y tarea programada  
+> 1 | Claude | El caso contado por voz | Técnica  
+> 2 | Claude | El investigador, en un proyecto | Agente  
+> 3 | Claude | investigador-moe | Skill  
+> 4 | Claude | Redactor y auditor: la alerta en Word | Skills y artefacto  
+> 5 | Cowork | Las habitaciones corriendo y los pendientes de cada mañana | Skills y tarea programada  
 > Extra | Cowork | El radar de noticias diario | Tarea programada  
-> 5 | Claude Code | El depurador de bases | Script  
-> 6 | Claude Code | La idea: las skills empaquetadas en una casa | Plugin  
-> 7 | Codex | Un tablero de la base de hechos | Artefacto con código  
-> 8 | ChatGPT | El mismo investigador, en otro mundo | Agente  
-> 9 | NotebookLM | El cuaderno cerrado (si da el tiempo) | Fuente cerrada  
+> 6 | Claude Code | El depurador de bases | Script  
+> 7 | Claude Code | La idea: las skills empaquetadas en una casa | Plugin  
+> 8 | Codex | Un tablero de la base de hechos | Artefacto con código  
+> 9 | ChatGPT | El mismo investigador, en otro mundo | Agente  
+> 10 | NotebookLM | El cuaderno cerrado (si da el tiempo) | Fuente cerrada  
 
 **Lo que dices:** Este es el mapa de hoy, mundo por mundo. Empezamos en Claude: el investigador en un proyecto, su skill, y el redactor y el auditor. Seguimos en Cowork, con la casa corriendo sola y una tarea programada. Cerramos el mundo Claude con Claude Code: un script y su propia casa, guardada en GitHub. Después vamos a Codex, con un tablero, y a ChatGPT, con el mismo investigador para comparar. Y si da el tiempo, NotebookLM. Cada pieza se apoya en la anterior.
 
@@ -93,13 +94,46 @@
 
 ---
 
-## MUNDO CLAUDE · RECETAS 1 A 3 · 9:06 – 9:52
+## MUNDO CLAUDE · RECETAS 1 A 4 · 9:06 – 9:52
 
-### Diapositiva 5 · El investigador y su ficha en tres formatos · 9:06 (9 min)
+### Diapositiva 5 · Prendan el micrófono y cuéntenle el caso · 9:06 (6 min)
 
 `[PANTALLA]`
 
-> Receta 1 · Claude · Agente · 7 minutos  
+> Receta 1 · Claude · La técnica mejor guardada · 6 minutos  
+> Prendan el micrófono y cuéntenle el caso  
+> 1  
+> Abran Claude (celular o escritorio) con la cuenta de trabajo. Chat nuevo.  
+> 2  
+> Peguen el texto de la derecha y envíenlo.  
+> 3  
+> Toquen el micrófono y cuenten el caso de la siguiente diapositiva como se lo contarían a un colega.  
+> 4  
+> Respondan por voz cada pregunta que les haga.  
+> 5  
+> Abran la tabla del caso y las instrucciones del asistente.  
+> Copien en el chat  
+> Voy a contarte por voz un caso de mi área. No propongas nada todavía. Hazme preguntas, una por una, hasta entender qué pasó, qué documentos hay, qué plazos corren, qué riesgos existen y qué tengo que entregar. Si menciono nombres, reemplázalos por etiquetas. Cuando termines, entrégame una tabla con el resumen del caso y las instrucciones completas de un asistente para este tipo de casos, listas para pegar en un proyecto o convertir en skill.  
+> Los analistas escribimos mal los prompts, pero contamos muy bien los casos.  
+
+**Lo que dices:** Receta 1, y arrancamos con el secreto mejor guardado. Los abogados y los analistas escribimos mal los prompts, pero hablamos muy bien. Entonces no escriban: hablen. Paso 1: abran Claude, en el celular o en el escritorio, con la cuenta de trabajo, y un chat nuevo. Paso 2: peguen este texto. Paso 3: prendan el micrófono y cuéntenle el caso de la siguiente diapositiva como se lo contarían a un colega en un café, con los enredos y todo. Paso 4: Claude les va a hacer preguntas una por una, como un buen asociado; respondan por voz. Paso 5: al final les entrega dos cosas: la tabla del caso y las instrucciones de un asistente para este tipo de casos, que más adelante vamos a pegar en un proyecto y volver skill. *(Hazlo en vivo con el micrófono.)*
+
+### Diapositiva 6 · El audio del Municipio A · 9:12 (3 min)
+
+`[PANTALLA]`
+
+> Receta 1 · El caso para contar en voz alta (ficticio) · 3 minutos  
+> El audio del Municipio A  
+> Soy analista de la regional de la MOE. El sábado por la noche empezó a circular por grupos de WhatsApp del Municipio A un audio de 40 segundos en el que, supuestamente, la candidata a la alcaldía CANDIDATA_02 les ofrece mercados a unos líderes comunales a cambio de votos. El domingo ya lo habían compartido varios concejales y un medio local lo publicó sin verificar. La campaña de la candidata dice que el audio es falso y que lo hicieron con inteligencia artificial; la campaña contraria dice que es auténtico y pide que la Fiscalía investigue. Dos observadores de nuestra red reportaron que el tema ya es conversación en las filas de los puestos de votación. La Registraduría no se ha pronunciado.  
+> Mi coordinadora necesita saber antes del miércoles qué dice la normativa sobre propaganda electoral y contenidos manipulados, si la MOE debería emitir una alerta pública, cómo redactarla sin tomar partido y qué riesgos tiene pronunciarnos o quedarnos callados. Tengo el enlace al audio, capturas de pantalla de los grupos, la nota del medio local y los dos reportes de los observadores.  
+
+**Lo que dices:** Este es el caso que les voy a contar en voz alta, y ustedes también pueden contarlo con sus palabras. Fíjense en que tiene todo lo que tiene un caso real: quién soy, qué pasó y cuándo, quién dice qué, qué hay de evidencia, qué no sabemos y qué necesito entregar y para cuándo. Cuéntenlo con calma, sin leerlo palabra por palabra, y dejen que Claude les pregunte lo que falta. Todo es ficticio: la candidata, el municipio y los observadores son etiquetas.
+
+### Diapositiva 7 · El investigador y su ficha en tres formatos · 9:15 (9 min)
+
+`[PANTALLA]`
+
+> Receta 2 · Claude · Agente · 7 minutos  
 > El investigador y su ficha en tres formatos  
 > 1  
 > Abran Claude con la cuenta de trabajo. Configuración › Capacidades : activen la creación de archivos.  
@@ -114,39 +148,16 @@
 > Copien en Instrucciones  
 > Eres el investigador de la Misión de Observación Electoral (MOE). MISIÓN: responder una pregunta por vez con fuentes oficiales colombianas. FUENTES: solo.gov.co, altas cortes, CNE y Registraduría; abre cada fuente y copia una cita breve; si no pudiste abrirla, dilo. FICHA DE INVESTIGACIÓN: una tabla con fuente, qué dice, enlace, fecha, ¿se abrió? y pertinencia; debajo, tres conclusiones en condicional y lo que no encontraste. ENTREGA LA FICHA EN TRES FORMATOS: como artefacto para verla en pantalla, como archivo Excel (.xlsx) y como archivo Word (.docx), los dos para descargar. REGLAS: no uses nombres de personas reales ni califiques a partidos o autoridades.  
 
-**Lo que dices:** Receta 1, y empezamos en el mundo Claude. Vamos a crear nuestro primer agente: el investigador. Paso 1: abran Claude con la cuenta de trabajo y, en Configuración, Capacidades, activen la creación de archivos, porque vamos a pedir Excel y Word. Paso 2: Proyectos, Crear proyecto, «Investigador MOE». Paso 3: en Instrucciones pegan el texto que les dejé en el chat. Fíjense cómo está organizado: misión, fuentes, cómo es la ficha, en qué formatos se entrega y las reglas. Eso es el agente. Paso 4: chat nuevo con búsqueda web y la pregunta. Paso 5: miren lo que sale: la ficha como artefacto, que se ve en pantalla, y además un Excel y un Word para descargar. Ábranlos. Ya no tienen que pegar las instrucciones en cada chat: viven en el proyecto.
+**Lo que dices:** Receta 2. Con la técnica de la voz ya vimos cómo sacar un buen encargo; ahora vamos a crear nuestro primer agente: el investigador. Paso 1: abran Claude con la cuenta de trabajo y, en Configuración, Capacidades, activen la creación de archivos, porque vamos a pedir Excel y Word. Paso 2: Proyectos, Crear proyecto, «Investigador MOE». Paso 3: en Instrucciones pegan el texto que les dejé en el chat. Fíjense cómo está organizado: misión, fuentes, cómo es la ficha, en qué formatos se entrega y las reglas. Eso es el agente. Paso 4: chat nuevo con búsqueda web y la pregunta. Paso 5: miren lo que sale: la ficha como artefacto, que se ve en pantalla, y además un Excel y un Word para descargar. Ábranlos. Ya no tienen que pegar las instrucciones en cada chat: viven en el proyecto.
 
-### Diapositiva 6 · Prendan el micrófono y cuéntenle el caso · 9:15 (9 min)
-
-`[PANTALLA]`
-
-> La técnica mejor guardada · 7 minutos  
-> Prendan el micrófono y cuéntenle el caso  
-> 1  
-> Abran Claude (celular o escritorio). Chat nuevo.  
-> 2  
-> Peguen el texto de la derecha y envíenlo.  
-> 3  
-> Toquen el micrófono y cuenten el caso como se lo contarían a un colega.  
-> 4  
-> Respondan por voz cada pregunta.  
-> 5  
-> Abran la tabla del caso y las instrucciones del asistente.  
-> Copien en el chat  
-> Voy a contarte por voz un caso de mi área. No propongas nada todavía. Hazme preguntas, una por una, hasta entender qué pasó, qué documentos hay, qué plazos corren, qué riesgos existen y qué tengo que entregar. Si menciono nombres, reemplázalos por etiquetas. Cuando termines, entrégame una tabla con el resumen del caso y las instrucciones completas de un asistente para este tipo de casos, listas para pegar en un proyecto o convertir en skill.  
-> El caso para contar (ficticio)  
-> En el Municipio A circula un audio de la candidata CANDIDATA_02 ofreciendo mercados por votos. Su campaña dice que es IA. La regional pregunta si la MOE se pronuncia.  
-
-**Lo que dices:** Y ahora les voy a contar el secreto mejor guardado. Los abogados y los analistas escribimos mal los prompts, pero hablamos muy bien. Entonces no escriban: hablen. Abran Claude, peguen este texto y prendan el micrófono. Cuéntenle el caso como se lo contarían a un colega en un café, con los enredos y todo. Claude les va a hacer preguntas una por una, como un buen asociado. Al final les entrega dos cosas: la tabla del caso y las instrucciones de un asistente para este tipo de casos, que pueden pegar en un proyecto o volver skill. Practiquen con el caso ficticio del audio. *(Hazlo en vivo con el micrófono.)*
-
-### Diapositiva 7 · Cualquier chat que funcione se vuelve skill · 9:24 (12 min)
+### Diapositiva 8 · Cualquier chat que funcione se vuelve skill · 9:24 (12 min)
 
 `[PANTALLA]`
 
-> Receta 2 · Claude · Paso A: del chat a la skill · 10 minutos  
+> Receta 3 · Claude · Paso A: del chat a la skill · 10 minutos  
 > Cualquier chat que funcione se vuelve skill  
 > 1  
-> Vuelvan al chat del proyecto «Investigador MOE» (receta 1).  
+> Vuelvan al chat del proyecto «Investigador MOE» (receta 2).  
 > 2  
 > Configuración › Capacidades : activen las Skills.  
 > 3  
@@ -159,18 +170,18 @@
 > Convierte en una skill llamada investigador-moe todo lo que hicimos en este chat: las instrucciones del proyecto, el formato de la ficha y las tres entregas (artefacto, Excel y Word). Incluye cuándo usarla: cuando pida investigar normas, decisiones o guías oficiales colombianas sobre elecciones. Agrega las fuentes permitidas, los pasos y las reglas de neutralidad y de datos sensibles. Escríbela en español y entrégamela como archivo.zip listo para subir.  
 > El mismo prompt sirve para cualquier chat que les funcione: solo cambien el nombre de la skill.  
 
-**Lo que dices:** Receta 2, y aquí está el primer paso de lo que más me importa que se lleven. Paso A: cualquier chat que les funcione se puede volver una skill. Vuelvan al chat del proyecto de la receta 1. Activen las Skills. Peguen el prompt: le pide a Claude que convierta todo lo que hicimos, las instrucciones, la ficha y los tres formatos, en una skill. Descarguen el zip y súbanlo en Configuración, Capacidades, Skills. Ahora abran un chat nuevo, fuera del proyecto, y escriban solo la pregunta. Claude dice que está usando investigador-moe. Ya no busco el chat donde me quedó bien: del prompt a la habilidad. Y este mismo prompt sirve para cualquier chat: el de la voz, el de un concepto, el que sea. Plan B: subir moe-investigador del kit.
+**Lo que dices:** Receta 3, y aquí está el primer paso de lo que más me importa que se lleven. Paso A: cualquier chat que les funcione se puede volver una skill. Vuelvan al chat del proyecto de la receta 2. Activen las Skills. Peguen el prompt: le pide a Claude que convierta todo lo que hicimos, las instrucciones, la ficha y los tres formatos, en una skill. Descarguen el zip y súbanlo en Configuración, Capacidades, Skills. Ahora abran un chat nuevo, fuera del proyecto, y escriban solo la pregunta. Claude dice que está usando investigador-moe. Ya no busco el chat donde me quedó bien: del prompt a la habilidad. Y este mismo prompt sirve para cualquier chat: el de la voz, el de un concepto, el que sea. Plan B: subir moe-investigador del kit.
 
-### Diapositiva 8 · Redactor y auditor: de la ficha a la alerta · 9:36 (8 min)
+### Diapositiva 9 · Redactor y auditor: de la ficha a la alerta · 9:36 (8 min)
 
 `[PANTALLA]`
 
-> Receta 3 · Claude · Skills y artefacto · 8 minutos  
+> Receta 4 · Claude · Skills y artefacto · 8 minutos  
 > Redactor y auditor: de la ficha a la alerta  
 > 1  
 > Configuración › Capacidades › Skills › Subir : moe-redactor.zip y moe-auditor.zip (del kit).  
 > 2  
-> Chat nuevo: adjunten 06_casos/caso_hipotetico_audio_municipio_A.md y su ficha de la receta 1.  
+> Chat nuevo: adjunten 06_casos/caso_hipotetico_audio_municipio_A.md y su ficha de la receta 2.  
 > 3  
 > Peguen el prompt 1. La alerta sale como artefacto.  
 > 4  
@@ -178,13 +189,13 @@
 > Prompt 1 · Redactar  
 > Con la ficha de investigación y el caso adjunto, redacta una alerta pública de una página para la MOE: título neutro, hechos con fuente, qué dice la normativa y su estado, recomendación en condicional a la autoridad competente. No afirmes si el audio es auténtico o falso. Créala como artefacto.  
 
-**Lo que dices:** Receta 3. Ya tenemos investigador. Ahora dos habitaciones más: el redactor y el auditor. Paso 1: suban las skills moe-redactor y moe-auditor del kit. Paso 2: chat nuevo y adjunten el caso hipotético del Municipio A y su ficha. Paso 3: el prompt 1, que pide la alerta como artefacto para verla como documento. Paso 4: léanla. Regla de oro: que no diga si el audio es auténtico o falso, porque eso no lo sabemos.
+**Lo que dices:** Receta 4. Ya tenemos investigador. Ahora dos habitaciones más: el redactor y el auditor. Paso 1: suban las skills moe-redactor y moe-auditor del kit. Paso 2: chat nuevo y adjunten el caso hipotético del Municipio A y su ficha. Paso 3: el prompt 1, que pide la alerta como artefacto para verla como documento. Paso 4: léanla. Regla de oro: que no diga si el audio es auténtico o falso, porque eso no lo sabemos.
 
-### Diapositiva 9 · Auditar, corregir y entregar en Word · 9:44 (8 min)
+### Diapositiva 10 · Auditar, corregir y entregar en Word · 9:44 (8 min)
 
 `[PANTALLA]`
 
-> Receta 3 · Continuación · 8 minutos  
+> Receta 4 · Continuación · 8 minutos  
 > Auditar, corregir y entregar en Word  
 > 5  
 > Peguen el prompt 2: el semáforo de cada afirmación.  
@@ -205,24 +216,24 @@
 
 ---
 
-## MUNDO CLAUDE · RECETA 4 Y RADAR DE NOTICIAS · COWORK · 9:52 – 10:11
+## MUNDO CLAUDE · RECETA 5 Y RADAR DE NOTICIAS · COWORK · 9:52 – 10:11
 
-### Diapositiva 10 · Lo que se hace diez veces, se automatiza · 9:52 (1 min)
+### Diapositiva 11 · Lo que se hace diez veces, se automatiza · 9:52 (1 min)
 
 `[PANTALLA]`
 
-> Receta 4 · Lo que vamos a lograr  
+> Receta 5 · Lo que vamos a lograr  
 > Lo que se hace diez veces, se automatiza  
 > [VIDEO] Video: doce reportes de observadores avanzan por cinco estaciones (llega el reporte, se seudonimiza, se clasifica y verifica, control humano, alerta o informe) y la bandeja queda en cero.  
 > *Pie:* Ejemplo ficticio · El control humano nunca se quita  
 
-**Lo que dices:** *(Deja correr el video.)* Lo que uno hace dos veces vale la pena diseñarlo, y lo que hace diez veces vale la pena automatizarlo. Esto es lo que vamos a lograr con la receta 4, en Cowork: la casa corriendo un flujo completo, con el control humano que nunca se quita, y una tarea que trabaja sola cada mañana.
+**Lo que dices:** *(Deja correr el video.)* Lo que uno hace dos veces vale la pena diseñarlo, y lo que hace diez veces vale la pena automatizarlo. Esto es lo que vamos a lograr con la receta 5, en Cowork: la casa corriendo un flujo completo, con el control humano que nunca se quita, y una tarea que trabaja sola cada mañana.
 
-### Diapositiva 11 · Suban las habitaciones y pónganlas a trabajar · 9:53 (7 min)
+### Diapositiva 12 · Suban las habitaciones y pónganlas a trabajar · 9:53 (7 min)
 
 `[PANTALLA]`
 
-> Receta 4 · Cowork · Skills · 7 minutos  
+> Receta 5 · Cowork · Skills · 7 minutos  
 > Suban las habitaciones y pónganlas a trabajar  
 > 1  
 > Configuración › Capacidades › Skills › Subir : suban del kit moe-flujo, moe-redactor, moe-auditor, moe-entregable y moe-pendientes-del-dia.  
@@ -238,13 +249,13 @@
 > Usa la skill moe-flujo con el caso hipotético del Municipio A que está en la carpeta 06_casos.  
 > Quedan en MOE_Trabajo/caso-municipio-a la ficha, la alerta, el semáforo y el Word, todo en BORRADOR.  
 
-**Lo que dices:** Receta 4, todavía en el mundo Claude, pero ahora en Cowork, donde Claude trabaja sobre sus carpetas y sus herramientas. Paso 1: suban las demás habitaciones del kit, igual que subieron el investigador: Configuración, Capacidades, Skills, Subir. Paso 2: Claude de escritorio, Cowork. Paso 3: conecten el correo y OneDrive, solo la etiqueta y la carpeta de práctica: la IA ve lo que ustedes ven. Paso 4: el prompt. Paso 5: la puerta del flujo usa una habitación detrás de otra: investiga, redacta, audita y entrega, y en cada paso les pregunta si autorizan. Esto es la caja blanca: el proceso escrito, las mismas reglas para todos y el registro de quién autorizó. Plan B: si se demora, autorizo el primer paso en vivo y muestro el resto ya corrido.
+**Lo que dices:** Receta 5, todavía en el mundo Claude, pero ahora en Cowork, donde Claude trabaja sobre sus carpetas y sus herramientas. Paso 1: suban las demás habitaciones del kit, igual que subieron el investigador: Configuración, Capacidades, Skills, Subir. Paso 2: Claude de escritorio, Cowork. Paso 3: conecten el correo y OneDrive, solo la etiqueta y la carpeta de práctica: la IA ve lo que ustedes ven. Paso 4: el prompt. Paso 5: la puerta del flujo usa una habitación detrás de otra: investiga, redacta, audita y entrega, y en cada paso les pregunta si autorizan. Esto es la caja blanca: el proceso escrito, las mismas reglas para todos y el registro de quién autorizó. Plan B: si se demora, autorizo el primer paso en vivo y muestro el resto ya corrido.
 
-### Diapositiva 12 · Borradores listos y una alerta cada mañana · 10:00 (7 min)
+### Diapositiva 13 · Borradores listos y una alerta cada mañana · 10:00 (7 min)
 
 `[PANTALLA]`
 
-> Receta 4 · Cowork · Tarea programada · 7 minutos  
+> Receta 5 · Cowork · Tarea programada · 7 minutos  
 > Borradores listos y una alerta cada mañana  
 > 1  
 > En Cowork, con las skills subidas, peguen el prompt.  
@@ -260,7 +271,7 @@
 
 **Lo que dices:** Y ahora, lo que hace que esto se sienta de verdad como tener un equipo. Paso 1: el prompt de la tarea programada. Fíjense en lo que pide: todos los días hábiles a las 7 revisa la etiqueta y la carpeta, arma la tabla de pendientes, deja borradores de respuesta para lo urgente, y me manda una alerta solo a mí. Paso 2: para no esperar a mañana, la corremos ya. Paso 3: abran la carpeta Borradores del correo: ahí están las respuestas, listas para revisar, pero sin enviar. Paso 4: miren la bandeja: llegó la alerta. Mañana a las 7, antes del café, esto ya está hecho. La casa prepara; ustedes revisan y envían. Eso es la era agéntica.
 
-### Diapositiva 13 · El radar de noticias de la MOE · 10:07 (2 min)
+### Diapositiva 14 · El radar de noticias de la MOE · 10:07 (2 min)
 
 `[PANTALLA]`
 
@@ -280,7 +291,7 @@
 
 **Lo que dices:** Y un regalo antes de pasar a Claude Code: el radar de noticias. Es otra tarea programada, pero esta vez no revisa su correo, sino los medios. Cada mañana a las 6:30 busca las noticias de las últimas 24 horas sobre los temas de la MOE: violencia política, desinformación, reformas electorales, decisiones del CNE y la Registraduría, financiación de campañas, el calendario de 2027 y las alertas de la Defensoría. Abre cada enlace, quita las repetidas, les marca qué tan relevante es para la MOE y les manda el boletín al correo. Pasos: Cowork, revisar que el correo esté conectado, pegar el prompt de la siguiente diapositiva y, para probarlo ya, pedirle que lo corra ahora.
 
-### Diapositiva 14 · Radar de noticias MOE · 10:09 (2 min)
+### Diapositiva 15 · Radar de noticias MOE · 10:09 (2 min)
 
 `[PANTALLA]`
 
@@ -293,13 +304,13 @@
 
 ---
 
-## MUNDO CLAUDE · RECETAS 5 Y 6 · CLAUDE CODE · 10:11 – 10:32
+## MUNDO CLAUDE · RECETAS 6 Y 7 · CLAUDE CODE · 10:11 – 10:32
 
-### Diapositiva 15 · Un script que depura la base de hechos · 10:11 (9 min)
+### Diapositiva 16 · Un script que depura la base de hechos · 10:11 (9 min)
 
 `[PANTALLA]`
 
-> Receta 5 · Claude Code · Script · 9 minutos  
+> Receta 6 · Claude Code · Script · 9 minutos  
 > Un script que depura la base de hechos  
 > 1  
 > Abran Claude de escritorio › pestaña Code.  
@@ -317,13 +328,13 @@
 > En insumos/03_bases hay una base de hechos y un diccionario de municipios, todo ficticio. Escribe un script en Python, scripts/depurar_base.py, que encuentre duplicados, deje las fechas en formato AAAA-MM-DD, corrija mayúsculas y espacios, verifique cada código DIVIPOLA contra el diccionario y marque campos vacíos. No inventes datos faltantes: márcalos para revisión humana. Córrelo y deja base_limpia.csv e informe_cambios.md en insumos/03_bases/salida. Explícame en tres líneas cómo volver a correrlo.  
 > Queda un script: la próxima base se depura con un solo comando.  
 
-**Lo que dices:** Receta 5, y entramos a Claude Code, que es Claude trabajando dentro de sus carpetas. Ya sé que dice code: no se programa ni una línea; Claude escribe el programa y ustedes autorizan. Paso 1 y 2: Claude de escritorio, pestaña Code, y la carpeta de práctica. Paso 3: el prompt. Paso 4: Claude les dice qué va a hacer; léanlo y autoricen. Paso 5: abran la carpeta salida: la base limpia, el informe de cambios y el script. Paso 6: comparemos con la clave: había nueve errores plantados. La diferencia con un chat: aquí queda un script. La próxima base se depura con un solo comando, sin volver a explicar nada. Quien no tenga Claude Code, siga en pantalla.
+**Lo que dices:** Receta 6, y entramos a Claude Code, que es Claude trabajando dentro de sus carpetas. Ya sé que dice code: no se programa ni una línea; Claude escribe el programa y ustedes autorizan. Paso 1 y 2: Claude de escritorio, pestaña Code, y la carpeta de práctica. Paso 3: el prompt. Paso 4: Claude les dice qué va a hacer; léanlo y autoricen. Paso 5: abran la carpeta salida: la base limpia, el informe de cambios y el script. Paso 6: comparemos con la clave: había nueve errores plantados. La diferencia con un chat: aquí queda un script. La próxima base se depura con un solo comando, sin volver a explicar nada. Quien no tenga Claude Code, siga en pantalla.
 
-### Diapositiva 16 · Las skills también se empaquetan en un plugin · 10:20 (12 min)
+### Diapositiva 17 · Las skills también se empaquetan en un plugin · 10:20 (12 min)
 
 `[PANTALLA]`
 
-> Receta 6 · Claude Code · Paso B: la idea del plugin · 12 minutos  
+> Receta 7 · Claude Code · Paso B: la idea del plugin · 12 minutos  
 > Las skills también se empaquetan en un plugin  
 > 1  
 > En Claude Code, carpeta MOE-practica, peguen el prompt.  
@@ -337,18 +348,18 @@
 > Con las skills investigador-moe, moe-redactor y moe-auditor y el script scripts/depurar_base.py, créame un plugin llamado mi-casa-moe: un playbook con las reglas de la MOE (semáforo de datos, fuentes oficiales, neutralidad, revisión humana y trazabilidad), una skill por habitación, una habitación depurador-bases que use el script, y una puerta que recorra investigar, redactar, auditar y entregar, pidiendo autorización en cada paso. Muéstrame el plano antes de construir.  
 > Paso A: el chat se volvió skill. Paso B: las skills se pueden volver una casa que todo el equipo instala igual.  
 
-**Lo que dices:** Receta 6, y con esta cerramos el mundo Claude. En la receta 2 vimos el paso A: un chat se vuelve skill, y ya subieron varias. Ahora les dejo la idea del paso B: las skills se pueden empaquetar en un plugin, que es la casa, con sus reglas y sus scripts. Esta la hago yo en pantalla con Claude Code. Paso 1: el prompt. Paso 2: me muestra el plano; ningún maestro de obra serio pega un ladrillo sin que uno firme el plano. Paso 3: que lo valide. Y la idea para después: un plugin se comparte desde GitHub, el gato con superpoderes, donde guardo mi cerebro y cada cambio queda registrado, y el equipo lo instala en Cowork, en Personalizar, Plugins. Así todos trabajan con las mismas reglas. Hoy nos quedamos con la idea; lo importante es que ya saben subir skills.
+**Lo que dices:** Receta 7, y con esta cerramos el mundo Claude. En la receta 3 vimos el paso A: un chat se vuelve skill, y ya subieron varias. Ahora les dejo la idea del paso B: las skills se pueden empaquetar en un plugin, que es la casa, con sus reglas y sus scripts. Esta la hago yo en pantalla con Claude Code. Paso 1: el prompt. Paso 2: me muestra el plano; ningún maestro de obra serio pega un ladrillo sin que uno firme el plano. Paso 3: que lo valide. Y la idea para después: un plugin se comparte desde GitHub, el gato con superpoderes, donde guardo mi cerebro y cada cambio queda registrado, y el equipo lo instala en Cowork, en Personalizar, Plugins. Así todos trabajan con las mismas reglas. Hoy nos quedamos con la idea; lo importante es que ya saben subir skills.
 
 
 ---
 
-## RECETA 7 · CODEX · 10:32 – 10:38
+## RECETA 8 · CODEX · 10:32 – 10:38
 
-### Diapositiva 17 · Un tablero de la base de hechos · 10:32 (6 min)
+### Diapositiva 18 · Un tablero de la base de hechos · 10:32 (6 min)
 
 `[PANTALLA]`
 
-> Receta 7 · Codex · Artefacto con código · 6 minutos  
+> Receta 8 · Codex · Artefacto con código · 6 minutos  
 > Un tablero de la base de hechos  
 > 1  
 > Abran Codex (app de escritorio o extensión del editor) con la cuenta de ChatGPT.  
@@ -363,21 +374,21 @@
 > 6  
 > Comparen: ¿cómo trabajó Codex frente a Claude Code?  
 > Copien en Codex  
-> Con insumos/03_bases/salida/base_limpia.csv (la base que depuramos en la receta 5; si no existe, usa la base original), crea un tablero en un solo archivo, tablero/tablero_hechos.html: total de hechos, hechos por municipio, por tipo de hecho y por mes, con gráficos sencillos y la lista de registros marcados para revisión humana. Usa solo los datos del archivo, sin inventar. Agrega la nota «Datos ficticios para capacitación».  
+> Con insumos/03_bases/salida/base_limpia.csv (la base que depuramos en la receta 6; si no existe, usa la base original), crea un tablero en un solo archivo, tablero/tablero_hechos.html: total de hechos, hechos por municipio, por tipo de hecho y por mes, con gráficos sencillos y la lista de registros marcados para revisión humana. Usa solo los datos del archivo, sin inventar. Agrega la nota «Datos ficticios para capacitación».  
 > Un tablero que se abre en el navegador, hecho a partir de la base limpia.  
 
-**Lo que dices:** Receta 7: salimos del mundo Claude y vamos a Codex, el agente de OpenAI que trabaja sobre archivos y código. Paso 1: abran Codex con la cuenta de ChatGPT. Paso 2: la carpeta de práctica. Paso 3: el prompt; usa la base que limpiamos con Claude Code en la receta 5. Paso 4: Codex les dice qué va a hacer; apruébenlo. Paso 5: abran el tablero en el navegador. Paso 6: comparemos: ¿cómo pidió autorización, qué explicó, qué tan rápido fue frente a Claude Code? Dos herramientas, el mismo método. Quien no tenga Codex, siga en pantalla.
+**Lo que dices:** Receta 8: salimos del mundo Claude y vamos a Codex, el agente de OpenAI que trabaja sobre archivos y código. Paso 1: abran Codex con la cuenta de ChatGPT. Paso 2: la carpeta de práctica. Paso 3: el prompt; usa la base que limpiamos con Claude Code en la receta 6. Paso 4: Codex les dice qué va a hacer; apruébenlo. Paso 5: abran el tablero en el navegador. Paso 6: comparemos: ¿cómo pidió autorización, qué explicó, qué tan rápido fue frente a Claude Code? Dos herramientas, el mismo método. Quien no tenga Codex, siga en pantalla.
 
 
 ---
 
-## RECETA 8 · CHATGPT · 10:38 – 10:50
+## RECETA 9 · CHATGPT · 10:38 – 10:50
 
-### Diapositiva 18 · El mismo investigador, en otro mundo · 10:38 (6 min)
+### Diapositiva 19 · El mismo investigador, en otro mundo · 10:38 (6 min)
 
 `[PANTALLA]`
 
-> Receta 8 · ChatGPT · Agente · 6 minutos  
+> Receta 9 · ChatGPT · Agente · 6 minutos  
 > El mismo investigador, en otro mundo  
 > 1  
 > Abran chatgpt.com con la cuenta de trabajo.  
@@ -392,16 +403,16 @@
 > Copien en Instrucciones  
 > Eres el investigador de la Misión de Observación Electoral (MOE). MISIÓN: responder una pregunta por vez con fuentes oficiales colombianas. FUENTES: solo.gov.co, altas cortes, CNE y Registraduría; abre cada fuente y copia una cita breve; si no pudiste abrirla, dilo. FICHA DE INVESTIGACIÓN: una tabla con fuente, qué dice, enlace, fecha, ¿se abrió? y pertinencia; debajo, tres conclusiones en condicional y lo que no encontraste. ENTREGA LA FICHA EN TRES FORMATOS: como artefacto para verla en pantalla, como archivo Excel (.xlsx) y como archivo Word (.docx), los dos para descargar. REGLAS: no uses nombres de personas reales ni califiques a partidos o autoridades.  
 
-**Lo que dices:** Receta 8: ChatGPT. Vamos a hacer el mismo investigador de la receta 1, con las mismas instrucciones, pero en el mundo de OpenAI. Paso 1 y 2: chatgpt.com, Proyectos, Nuevo proyecto. Paso 3: las mismas instrucciones, que les dejo completas en el chat. Paso 4: la misma pregunta. Paso 5: descarguen el Excel y el Word que entrega ChatGPT.
+**Lo que dices:** Receta 9: ChatGPT. Vamos a hacer el mismo investigador de la receta 2, con las mismas instrucciones, pero en el mundo de OpenAI. Paso 1 y 2: chatgpt.com, Proyectos, Nuevo proyecto. Paso 3: las mismas instrucciones, que les dejo completas en el chat. Paso 4: la misma pregunta. Paso 5: descarguen el Excel y el Word que entrega ChatGPT.
 
-### Diapositiva 19 · Comparemos los dos mundos · 10:44 (6 min)
+### Diapositiva 20 · Comparemos los dos mundos · 10:44 (6 min)
 
 `[PANTALLA]`
 
-> Receta 8 · Continuación · 6 minutos  
+> Receta 9 · Continuación · 6 minutos  
 > Comparemos los dos mundos  
 > 1  
-> Abran la ficha que hizo Claude en la receta 1 y cópienla.  
+> Abran la ficha que hizo Claude en la receta 2 y cópienla.  
 > 2  
 > En el chat de ChatGPT, peguen el prompt de la derecha y, debajo, la ficha de Claude.  
 > 3  
@@ -410,18 +421,18 @@
 > Compara la ficha que acabas de hacer con la ficha que hizo Claude, que pego a continuación: qué fuentes coinciden, cuáles aparecen solo en una, cuáles no se pudieron abrir y qué conclusiones cambian. No agregues fuentes nuevas. Entrega la comparación como una tabla.  
 > El mismo agente en dos mundos: lo que importa es el método, no la herramienta.  
 
-**Lo que dices:** Ahora comparemos. Copien la ficha que hizo Claude en la receta 1 y péguenla en ChatGPT, debajo de este prompt. ¿Qué aprendemos? Que el agente es el método: las instrucciones viajan de un mundo a otro. Las herramientas cambian cada semana; el método se queda con ustedes.
+**Lo que dices:** Ahora comparemos. Copien la ficha que hizo Claude en la receta 2 y péguenla en ChatGPT, debajo de este prompt. ¿Qué aprendemos? Que el agente es el método: las instrucciones viajan de un mundo a otro. Las herramientas cambian cada semana; el método se queda con ustedes.
 
 
 ---
 
-## RECETA 9 · NOTEBOOKLM (SI DA EL TIEMPO) Y CIERRE · 10:50 – 11:00
+## RECETA 10 · NOTEBOOKLM (SI DA EL TIEMPO) Y CIERRE · 10:50 – 11:00
 
-### Diapositiva 20 · El cuaderno cerrado de la MOE · 10:50 (1 min)
+### Diapositiva 21 · El cuaderno cerrado de la MOE · 10:50 (1 min)
 
 `[PANTALLA]`
 
-> Receta 9 · NotebookLM · Si da el tiempo, o de tarea  
+> Receta 10 · NotebookLM · Si da el tiempo, o de tarea  
 > El cuaderno cerrado de la MOE  
 > 1  
 > Abran notebooklm.google.com con la cuenta de la MOE.  
@@ -436,12 +447,12 @@
 
 **Lo que dices:** Si nos da el tiempo, la última receta: NotebookLM, que ya conocen. La idea es cerrar el círculo: las fuentes que encontró el investigador se cargan en un cuaderno cerrado, y ahí se les pregunta solo a ellas. Si no da el tiempo, queda de tarea: está completa en el recetario.
 
-### Diapositiva 21 · Nueve piezas, cinco mundos, una casa · 10:51 (4 min)
+### Diapositiva 22 · Lo que construimos, mundo por mundo · 10:51 (4 min)
 
 `[PANTALLA]`
 
 > Lo que construimos hoy  
-> Nueve piezas, cinco mundos, una casa  
+> Lo que construimos, mundo por mundo  
 > Claude · Agente  
 > El investigador en un proyecto.  
 > Claude · Skill  
@@ -463,7 +474,7 @@
 
 **Lo que dices:** Recapitulemos con el mismo mapa del principio. En Claude: un agente, una skill, el redactor y el auditor. En Cowork: la casa corriendo y una tarea programada. En Claude Code: un script y su propia casa en GitHub. En Codex: un tablero. En ChatGPT: el mismo investigador para comparar. Y NotebookLM, de tarea si no alcanzó. Todo el paso a paso lo tienen en el recetario.
 
-### Diapositiva 22 · ¿Qué habitación le falta a la casa de la MOE? · 10:55 (5 min)
+### Diapositiva 23 · ¿Qué habitación le falta a la casa de la MOE? · 10:55 (5 min)
 
 `[PANTALLA]`
 

@@ -43,7 +43,7 @@ En dos sesiones, la MOE ve nacer su casa: de un chat a un agente, del agente a u
 
 ## 4. Sesión 2 · Lunes 30 · «Hoy se construye» (por recetas)
 
-Nueve recetas. Cada una dice qué abrir, dónde hacer clic y qué copiar, y termina convertida en una pieza de la casa. Primero el mundo Claude (chat, Cowork y Claude Code), después Codex y ChatGPT, y NotebookLM si da el tiempo. El detalle está en `guion-sesion-2.md` (para ti) y `recetario-sesion-2.md` (para los participantes), los dos sacados de la presentación https://claude.ai/artifact/NqoAvTsHTZak7JpQ51u4Gv.
+Diez recetas: la primera es la técnica de la voz (contarle el caso a Claude con el micrófono). Cada una dice qué abrir, dónde hacer clic y qué copiar, y termina convertida en una pieza de la casa. Primero el mundo Claude (chat, Cowork y Claude Code), después Codex y ChatGPT, y NotebookLM si da el tiempo. El detalle está en `guion-sesion-2.md` (para ti) y `recetario-sesion-2.md` (para los participantes), los dos sacados de la presentación https://claude.ai/artifact/NqoAvTsHTZak7JpQ51u4Gv.
 
 | Hora | Receta | Mundo | Qué se construye |
 |---|---|---|---|
