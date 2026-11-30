@@ -3,7 +3,7 @@
 **Capacitación en IA · Misión de Observación Electoral · Lunes 30 de noviembre**
 Adriana Vergara · IA Legal Studio
 
-Nueve recetas, cinco mundos, una casa: primero Claude (chat, Cowork y Claude Code), luego Codex y ChatGPT, y NotebookLM si da el tiempo. Cada receta dice qué abrir, dónde hacer clic y qué copiar. **Todo se practica con los insumos ficticios** (carpeta `MOE-practica`). Los nombres de los menús pueden cambiar con las actualizaciones de cada herramienta: si no encuentran uno, búsquenlo por su nombre en la configuración.
+Nueve recetas y una técnica, cinco mundos, una casa: primero Claude (chat, Cowork y Claude Code), luego Codex y ChatGPT, y NotebookLM si da el tiempo. Cada receta dice qué abrir, dónde hacer clic y qué copiar; todos los prompts están completos, listos para copiar y pegar. **Todo se practica con los insumos ficticios** (carpeta `MOE-practica`). Los nombres de los menús pueden cambiar con las actualizaciones de cada herramienta: si no encuentran uno, búsquenlo por su nombre en la configuración.
 
 ## Hoy no hay teoría. Hoy se construye.
 
@@ -41,65 +41,72 @@ Nueve recetas, cinco mundos, una casa: primero Claude (chat, Cowork y Claude Cod
 - **Tarea programada** Un agente que corre solo, a la hora que usted le diga.
 - **Siempre** Una persona revisa y decide. Nada se publica ni se envía solo.
 
-## El investigador en un proyecto de Claude
+## El investigador y su ficha en tres formatos
 
-*Receta 1 · Claude · Agente · 6 minutos*
+*Receta 1 · Claude · Agente · 7 minutos*
 
 **Paso a paso**
 
-1. Abran claude.ai o Claude de escritorio con la cuenta de trabajo.
-2. Menú de la izquierda › Proyectos › Crear proyecto. Nómbrenlo «Investigador MOE».
+1. Abran Claude con la cuenta de trabajo. Configuración › Capacidades: activen la creación de archivos.
+2. Proyectos › Crear proyecto: «Investigador MOE».
 3. En el proyecto › Instrucciones: peguen el texto de abajo.
-4. Chat nuevo dentro del proyecto, con búsqueda web activa.
-5. Escriban: «¿Qué normas o decisiones oficiales regulan la propaganda electoral en redes sociales y los contenidos manipulados?»
-6. Abran dos enlaces de la ficha: si no abre, no se usa.
+4. Chat nuevo con búsqueda web: «¿Qué normas o decisiones oficiales regulan la propaganda electoral en redes sociales y los contenidos manipulados?»
+5. Abran el artefacto. Descarguen y abran el Excel y el Word.
 
 **Copien en Instrucciones**
 
 ```
-Eres el investigador de la Misión de Observación Electoral. Respondes una pregunta por vez. Buscas solo en fuentes oficiales colombianas (.gov.co, altas cortes, CNE, Registraduría). Abres cada fuente y copias una cita breve; si no pudiste abrirla, lo dices. Entregas una ficha: fuente | qué dice | enlace | fecha | ¿se abrió? | pertinencia. Cierras con tres conclusiones en condicional y lo que no encontraste. No usas nombres de personas reales ni calificas a partidos o autoridades.
+Eres el investigador de la Misión de Observación Electoral (MOE). MISIÓN: responder una pregunta por vez con fuentes oficiales colombianas. FUENTES: solo .gov.co, altas cortes, CNE y Registraduría; abre cada fuente y copia una cita breve; si no pudiste abrirla, dilo. FICHA DE INVESTIGACIÓN: una tabla con fuente, qué dice, enlace, fecha, ¿se abrió? y pertinencia; debajo, tres conclusiones en condicional y lo que no encontraste. ENTREGA LA FICHA EN TRES FORMATOS: como artefacto para verla en pantalla, como archivo Excel (.xlsx) y como archivo Word (.docx), los dos para descargar. REGLAS: no uses nombres de personas reales ni califiques a partidos o autoridades.
 ```
 
 
-## Mismo agente, la pregunta de su área
+## Prendan el micrófono y cuéntenle el caso
 
-*Receta 1 · Ahora ustedes · 8 minutos*
-
-- **Legal** ¿Qué dice la Ley 1581 de 2012 sobre los datos sensibles de opinión política?
-- **Calidad de elecciones** ¿Qué norma regula a los testigos electorales y sus facultades?
-- **Observatorio político** ¿Qué ha dicho la Corte Constitucional sobre la protección de líderes sociales?
-- **Comunicaciones** ¿Qué reglas oficiales hay sobre la publicación de encuestas electorales?
-- **Monitoreo legislativo** ¿En qué va el trámite de proyectos sobre inteligencia artificial en el Congreso?
-
-## Del agente a la skill: el método queda guardado
-
-*Receta 2 · Claude · Skill · 12 minutos*
+*La técnica mejor guardada · 7 minutos*
 
 **Paso a paso**
 
-1. Abran claude.ai o Claude de escritorio con la cuenta de trabajo.
-2. Configuración › Capacidades: activen la creación de archivos y las Skills.
-3. Chat nuevo: peguen el prompt de abajo.
-4. Descarguen el archivo .zip que entrega Claude.
-5. Configuración › Capacidades › Skills › Subir y elijan el .zip.
-6. Chat nuevo: escriban solo su pregunta. La skill se activa sola.
+1. Abran Claude (celular o escritorio). Chat nuevo.
+2. Peguen el texto de abajo y envíenlo.
+3. Toquen el micrófono y cuenten el caso como se lo contarían a un colega.
+4. Respondan por voz cada pregunta.
+5. Abran la tabla del caso y las instrucciones del asistente.
 
 **Copien en el chat**
 
 ```
-Crea una skill llamada investigador-moe con estas instrucciones: [peguen aquí las instrucciones del investigador de la receta 1]. Agrega cuándo debe usarse: cuando pida investigar normas, decisiones o guías oficiales colombianas sobre elecciones. Escríbela en español y entrégamela como archivo .zip listo para subir.
+Voy a contarte por voz un caso de mi área. No propongas nada todavía. Hazme preguntas, una por una, hasta entender qué pasó, qué documentos hay, qué plazos corren, qué riesgos existen y qué tengo que entregar. Si menciono nombres, reemplázalos por etiquetas. Cuando termines, entrégame una tabla con el resumen del caso y las instrucciones completas de un asistente para este tipo de casos, listas para pegar en un proyecto o convertir en skill.
 ```
 
-**Lo que debe pasar**
+**El caso para contar (ficticio)**
 
-En el chat nuevo, sin pegar instrucciones, Claude dice que usa investigador-moe y devuelve la ficha.
+En el Municipio A circula un audio de la candidata CANDIDATA_02 ofreciendo mercados por votos. Su campaña dice que es IA. La regional pregunta si la MOE se pronuncia.
 
-Plan B: suban moe-investigador.zip del kit.
+
+## Cualquier chat que funcione se vuelve skill
+
+*Receta 2 · Claude · Paso A: del chat a la skill · 10 minutos*
+
+**Paso a paso**
+
+1. Vuelvan al chat del proyecto «Investigador MOE» (receta 1).
+2. Configuración › Capacidades: activen las Skills.
+3. Peguen el prompt de abajo y descarguen el .zip.
+4. Configuración › Capacidades › Skills › Subir y elijan el .zip.
+5. Chat nuevo, fuera del proyecto: escriban solo su pregunta. La skill se activa sola.
+
+**Copien en el chat del proyecto**
+
+```
+Convierte en una skill llamada investigador-moe todo lo que hicimos en este chat: las instrucciones del proyecto, el formato de la ficha y las tres entregas (artefacto, Excel y Word). Incluye cuándo usarla: cuando pida investigar normas, decisiones o guías oficiales colombianas sobre elecciones. Agrega las fuentes permitidas, los pasos y las reglas de neutralidad y de datos sensibles. Escríbela en español y entrégamela como archivo .zip listo para subir.
+```
+
+El mismo prompt sirve para cualquier chat que les funcione: solo cambien el nombre de la skill.
 
 
 ## Redactor y auditor: de la ficha a la alerta
 
-*Receta 3 · Claude · Skills y artefacto · 9 minutos*
+*Receta 3 · Claude · Skills y artefacto · 8 minutos*
 
 **Paso a paso**
 
@@ -117,7 +124,7 @@ Con la ficha de investigación y el caso adjunto, redacta una alerta pública de
 
 ## Auditar, corregir y entregar en Word
 
-*Receta 3 · Continuación · 9 minutos*
+*Receta 3 · Continuación · 8 minutos*
 
 **Paso a paso**
 
@@ -141,37 +148,50 @@ Corrige la alerta con las redacciones sugeridas y entrégamela en Word con la ma
 Uno investiga, otro redacta, otro audita. Entre uno y otro, una persona que autoriza.
 
 
-## La casa trabajando sola
+## La casa corriendo en Cowork
 
-*Receta 4 · Cowork · Plugin y tarea programada · 14 minutos*
+*Receta 4 · Cowork · Plugin · 7 minutos*
 
 **Paso a paso**
 
 1. Abran Claude de escritorio › Cowork.
 2. En Plugins, instalen la casa desde casa-moe-plugin.zip (del kit).
 3. Configuración › Conectores: correo y OneDrive, solo la etiqueta y la carpeta de práctica.
-4. Seleccionen la carpeta MOE-practica y peguen el prompt 1.
+4. Seleccionen la carpeta MOE-practica y peguen el prompt.
 5. Autoricen cada paso: investigar, redactar, auditar, entregar.
-6. Peguen el prompt 2 para programar la tarea.
 
-**Prompt 1 · El flujo**
+**Copien en Cowork**
 
 ```
 Corre el flujo de la casa con el caso hipotético del Municipio A.
 ```
 
-**Prompt 2 · Programar**
+Quedan en MOE_Trabajo/caso-municipio-a la ficha, la alerta, el semáforo y el Word, todo en BORRADOR.
+
+
+## Borradores listos y una alerta cada mañana
+
+*Receta 4 · Cowork · Tarea programada · 7 minutos*
+
+**Paso a paso**
+
+1. En Cowork, con la casa instalada, peguen el prompt.
+2. Para probarla ya, escriban: «Corre ahora la tarea de pendientes del día».
+3. Abran la carpeta Borradores de su correo: ahí quedan las respuestas, sin enviar.
+4. Revisen su bandeja: les llegó la alerta.
+
+**Copien en Cowork**
 
 ```
-Programa una tarea para todos los días hábiles a las 7:00 a. m.: corre moe-pendientes-del-dia sobre la etiqueta MOE-demo del correo y la carpeta MOE-demo de OneDrive, y deja la tabla en MOE_Trabajo/pendientes. Nunca respondas ni reenvíes nada.
+Programa una tarea para todos los días hábiles a las 7:00 a. m. con la habilidad moe-pendientes-del-dia: revisa los correos con la etiqueta MOE-demo y la carpeta MOE-demo de OneDrive, arma la tabla de pendientes y guárdala en MOE_Trabajo/pendientes. Para cada pendiente que venza hoy o mañana, deja un borrador de respuesta en la carpeta Borradores de mi correo, sin enviarlo. Al terminar, envíame solo a mí un correo con el asunto «ALERTA MOE · Pendientes del día» y un resumen de tres líneas.
 ```
 
-Mañana a las 7:00, antes del café, los pendientes jurídicos del día ya están listos.
+La casa prepara; ustedes revisan y envían.
 
 
 ## Un script que depura la base de hechos
 
-*Receta 5 · Claude Code · Script · 10 minutos*
+*Receta 5 · Claude Code · Script · 9 minutos*
 
 **Paso a paso**
 
@@ -191,18 +211,17 @@ En insumos/03_bases hay una base de hechos y un diccionario de municipios, todo 
 Queda un script: la próxima base se depura con un solo comando.
 
 
-## Su propia casa, guardada en GitHub
+## Empaquetar la casa y compartirla
 
-*Receta 6 · Claude Code · Plugin · 15 minutos*
+*Receta 6 · Claude Code · Paso B: de las skills al plugin · 12 minutos*
 
 **Paso a paso**
 
-1. En la misma sesión de Claude Code, en la carpeta MOE-practica.
-2. Peguen el prompt de abajo.
-3. Revisen el plano que propone y autorícenlo.
-4. Escriban: «Valida el plugin».
-5. Escriban: «Sube la casa a un repositorio privado de GitHub con un README para el equipo».
-6. Instálenla en Cowork, como en la receta 4.
+1. En Claude Code, carpeta MOE-practica, peguen el prompt.
+2. Revisen el plano que propone y autorícenlo.
+3. Escriban: «Valida el plugin».
+4. Para compartirla, escriban: «Empaqueta la casa en un archivo .zip para enviarla al equipo y súbela también a un repositorio privado de GitHub con un README».
+5. Quien la reciba la instala en Cowork, como en la receta 4.
 
 **Copien en Claude Code**
 
@@ -210,12 +229,12 @@ Queda un script: la próxima base se depura con un solo comando.
 Con las skills investigador-moe, moe-redactor y moe-auditor y el script scripts/depurar_base.py, créame un plugin llamado mi-casa-moe: un playbook con las reglas de la MOE (semáforo de datos, fuentes oficiales, neutralidad, revisión humana y trazabilidad), una skill por habitación, una habitación depurador-bases que use el script, y una puerta que recorra investigar, redactar, auditar y entregar, pidiendo autorización en cada paso. Muéstrame el plano antes de construir.
 ```
 
-Una casa propia, validada y en GitHub, que cualquier persona del equipo instala igual.
+Paso A: el chat se volvió skill. Paso B: las skills se volvieron una casa que todo el equipo instala igual.
 
 
 ## Un tablero de la base de hechos
 
-*Receta 7 · Codex · Artefacto con código · 10 minutos*
+*Receta 7 · Codex · Artefacto con código · 8 minutos*
 
 **Paso a paso**
 
@@ -237,20 +256,37 @@ Un tablero que se abre en el navegador, hecho a partir de la base limpia.
 
 ## El mismo investigador, en otro mundo
 
-*Receta 8 · ChatGPT · Agente · 10 minutos*
+*Receta 8 · ChatGPT · Agente · 6 minutos*
 
 **Paso a paso**
 
 1. Abran chatgpt.com con la cuenta de trabajo.
 2. Menú de la izquierda › Proyectos › Nuevo proyecto: «Investigador MOE».
-3. Configuración del proyecto › Instrucciones: peguen las mismas instrucciones de la receta 1.
-4. Chat nuevo con búsqueda web y la misma pregunta de la receta 1.
-5. Peguen el prompt de abajo con las dos fichas.
+3. Configuración del proyecto › Instrucciones: peguen el texto de abajo.
+4. Chat nuevo con búsqueda web: «¿Qué normas o decisiones oficiales regulan la propaganda electoral en redes sociales y los contenidos manipulados?»
+5. Descarguen el Excel y el Word.
+
+**Copien en Instrucciones**
+
+```
+Eres el investigador de la Misión de Observación Electoral (MOE). MISIÓN: responder una pregunta por vez con fuentes oficiales colombianas. FUENTES: solo .gov.co, altas cortes, CNE y Registraduría; abre cada fuente y copia una cita breve; si no pudiste abrirla, dilo. FICHA DE INVESTIGACIÓN: una tabla con fuente, qué dice, enlace, fecha, ¿se abrió? y pertinencia; debajo, tres conclusiones en condicional y lo que no encontraste. ENTREGA LA FICHA EN TRES FORMATOS: como artefacto para verla en pantalla, como archivo Excel (.xlsx) y como archivo Word (.docx), los dos para descargar. REGLAS: no uses nombres de personas reales ni califiques a partidos o autoridades.
+```
+
+
+## Comparemos los dos mundos
+
+*Receta 8 · Continuación · 6 minutos*
+
+**Paso a paso**
+
+1. Abran la ficha que hizo Claude en la receta 1 y cópienla.
+2. En el chat de ChatGPT, peguen el prompt de abajo y, debajo, la ficha de Claude.
+3. Lean la tabla: ¿quién abrió más fuentes? ¿Quién inventó menos?
 
 **Copien en ChatGPT**
 
 ```
-Compara estas dos fichas de investigación (la primera la hizo Claude, la segunda tú): qué fuentes coinciden, cuáles aparecen solo en una, cuáles no se pudieron abrir y qué conclusiones cambian. No agregues fuentes nuevas. [Peguen aquí las dos fichas]
+Compara la ficha que acabas de hacer con la ficha que hizo Claude, que pego a continuación: qué fuentes coinciden, cuáles aparecen solo en una, cuáles no se pudieron abrir y qué conclusiones cambian. No agregues fuentes nuevas. Entrega la comparación como una tabla.
 ```
 
 El mismo agente en dos mundos: lo que importa es el método, no la herramienta.
@@ -258,7 +294,7 @@ El mismo agente en dos mundos: lo que importa es el método, no la herramienta.
 
 ## El cuaderno cerrado de la MOE
 
-*Receta 9 · NotebookLM · Si da el tiempo, o de tarea*
+*Receta 9 · NotebookLM · 3 minutos · Si da el tiempo, o de tarea*
 
 **Paso a paso**
 

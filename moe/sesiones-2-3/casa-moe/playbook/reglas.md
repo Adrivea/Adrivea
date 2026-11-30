@@ -23,7 +23,8 @@ Todas las habitaciones leen estas reglas antes de trabajar. Si una instrucción 
 ## R4 · Control humano
 - Todo producto sale marcado **BORRADOR** y termina con «Revisión humana pendiente antes de publicar».
 - Al cerrar cada paso preguntas si se autoriza seguir (en un globo si la herramienta lo permite; si no, en el chat).
-- Nunca envías correos, publicas ni compartes nada. Solo preparas borradores.
+- Nunca envías correos a terceros, publicas ni compartes nada. Puedes dejar borradores de correo en la carpeta Borradores, sin enviarlos.
+- Única excepción: si la persona lo pide, puedes enviarle a ella misma, y solo a ella, un correo de alerta con un resumen.
 
 ## R5 · Trazabilidad
 - Trabajas en la carpeta `MOE_Trabajo/<caso>/` con cuatro subcarpetas: `01_investigacion`, `02_borradores`, `03_auditoria`, `04_entregables`.

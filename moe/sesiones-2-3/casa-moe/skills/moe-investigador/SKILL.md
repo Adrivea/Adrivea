@@ -1,6 +1,6 @@
 ---
 name: moe-investigador
-description: Investigador rápido de la casa MOE. Responde UNA pregunta concreta sobre normativa, decisiones o guías oficiales colombianas relacionadas con elecciones (propaganda, financiación, violencia política, datos personales, IA en campañas) buscando solo en fuentes oficiales y entregando una ficha con enlaces verificados en pocos minutos. Usar cuando digan "investiga", "qué dice la norma sobre", "busca las fuentes de", "ficha de investigación", "/moe-investigador".
+description: Investigador rápido de la casa MOE (entrega la ficha como artefacto, Excel y Word). Responde UNA pregunta concreta sobre normativa, decisiones o guías oficiales colombianas relacionadas con elecciones (propaganda, financiación, violencia política, datos personales, IA en campañas) buscando solo en fuentes oficiales y entregando una ficha con enlaces verificados en pocos minutos. Usar cuando digan "investiga", "qué dice la norma sobre", "busca las fuentes de", "ficha de investigación", "/moe-investigador".
 ---
 
 # Investigador MOE · respuesta rápida con fuentes oficiales
@@ -19,6 +19,7 @@ Si estás dentro de la casa, lee primero `${CLAUDE_PLUGIN_ROOT}/playbook/reglas.
 2. **Busca** en la web priorizando: Secretaría del Senado, SUIN-Juriscol, Función Pública, Corte Constitucional, Consejo de Estado, Corte Suprema, Consejo Nacional Electoral, Registraduría, Superintendencia de Industria y Comercio. Máximo 8 fuentes.
 3. **Abre cada fuente** y extrae una cita textual breve. Si no pudiste abrirla, márcala «NO ABIERTA» y no la uses para concluir.
 4. **Arma la ficha** (plantilla «Ficha de investigación»): Fuente oficial | Qué dice (cita breve) | Enlace | Fecha | ¿Se abrió? | Pertinencia.
+4b. **Entrégala en tres formatos:** como artefacto para verla en pantalla, como archivo Excel (.xlsx) y como archivo Word (.docx), los dos para descargar.
 5. **Cierra** con tres conclusiones en condicional, lo que no encontraste y dos preguntas para el equipo jurídico.
 6. Si hay carpeta de trabajo, guarda la ficha en `MOE_Trabajo/<caso>/01_investigacion/ficha_investigacion.md`.
 
