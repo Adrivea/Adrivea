@@ -226,7 +226,7 @@
 > 1  
 > Abran Claude de escritorio › Cowork.  
 > 2  
-> En Plugins, instalen la casa desde casa-moe-plugin.zip (del kit).  
+> Personalizar › Plugins › + › Agregar marketplace : escriban adrivea/casa-moe y toquen Instalar en casa-moe.  
 > 3  
 > Configuración › Conectores : correo y OneDrive, solo la etiqueta y la carpeta de práctica.  
 > 4  
@@ -237,7 +237,7 @@
 > Corre el flujo de la casa con el caso hipotético del Municipio A.  
 > Quedan en MOE_Trabajo/caso-municipio-a la ficha, la alerta, el semáforo y el Word, todo en BORRADOR.  
 
-**Lo que dices:** Receta 4, todavía en el mundo Claude, pero ahora en Cowork, donde Claude trabaja sobre sus carpetas y sus herramientas. Paso 1: Claude de escritorio, Cowork. Paso 2: instalen la casa de la MOE del kit; tiene las mismas habitaciones que hicimos a mano, y más. Paso 3: conecten el correo y OneDrive, solo la etiqueta y la carpeta de práctica: la IA ve lo que ustedes ven. Paso 4: el prompt. Paso 5: la casa investiga, redacta, audita y entrega, y en cada paso les pregunta si autorizan. Esto es la caja blanca: el proceso escrito, las mismas reglas para todos y el registro de quién autorizó. Plan B: si se demora, autorizo el primer paso en vivo y muestro el resto ya corrido.
+**Lo que dices:** Receta 4, todavía en el mundo Claude, pero ahora en Cowork, donde Claude trabaja sobre sus carpetas y sus herramientas. Paso 1: Claude de escritorio, Cowork. Paso 2: instalen la casa. En Cowork los plugins se instalan desde un marketplace, que es un repositorio de GitHub: Personalizar, Plugins, el botón más, Agregar marketplace, escriben adrivea/casa-moe y le dan Instalar a casa-moe. Tiene las mismas habitaciones que hicimos a mano, y más. Paso 3: conecten el correo y OneDrive, solo la etiqueta y la carpeta de práctica: la IA ve lo que ustedes ven. Paso 4: el prompt. Paso 5: la casa investiga, redacta, audita y entrega, y en cada paso les pregunta si autorizan. Esto es la caja blanca: el proceso escrito, las mismas reglas para todos y el registro de quién autorizó. Plan B: si se demora, autorizo el primer paso en vivo y muestro el resto ya corrido.
 
 ### Diapositiva 12 · Borradores listos y una alerta cada mañana · 10:00 (7 min)
 
@@ -301,14 +301,14 @@
 > 3  
 > Escriban: «Valida el plugin».  
 > 4  
-> Para compartirla, escriban: «Empaqueta la casa en un archivo.zip para enviarla al equipo y súbela también a un repositorio privado de GitHub con un README».  
+> Para compartirla, escriban: «Convierte esta carpeta en un marketplace con el archivo.claude-plugin/marketplace.json y súbela a un repositorio público de GitHub llamado mi-casa-moe, con un README que explique cómo instalarla».  
 > 5  
-> Quien la reciba la instala en Cowork, como en la receta 4.  
+> Compartan el nombre del repositorio: el equipo lo agrega en Cowork como marketplace e instala la casa, como en la receta 4.  
 > Copien en Claude Code  
 > Con las skills investigador-moe, moe-redactor y moe-auditor y el script scripts/depurar_base.py, créame un plugin llamado mi-casa-moe: un playbook con las reglas de la MOE (semáforo de datos, fuentes oficiales, neutralidad, revisión humana y trazabilidad), una skill por habitación, una habitación depurador-bases que use el script, y una puerta que recorra investigar, redactar, auditar y entregar, pidiendo autorización en cada paso. Muéstrame el plano antes de construir.  
 > Paso A: el chat se volvió skill. Paso B: las skills se volvieron una casa que todo el equipo instala igual.  
 
-**Lo que dices:** Receta 6, y con esta cerramos el mundo Claude y el segundo paso. En la receta 2 vimos el paso A: un chat se vuelve skill. Ahora el paso B: las skills se empaquetan en un plugin, que es la casa, y se comparte. Esta la hago yo en pantalla; quien tenga Claude Code puede seguirla. Paso 1: el prompt. Paso 2: me muestra el plano; ningún maestro de obra serio pega un ladrillo sin que uno firme el plano. Paso 3: que lo valide. Paso 4: que la empaquete en un zip para mandarla al equipo y la suba a GitHub, el gato con superpoderes, donde guardo mi cerebro y cada cambio queda registrado. Paso 5: quien la reciba la instala en Cowork igual que hicimos en la receta 4. Así se construyó la casa que corrimos hace un rato.
+**Lo que dices:** Receta 6, y con esta cerramos el mundo Claude y el segundo paso. En la receta 2 vimos el paso A: un chat se vuelve skill. Ahora el paso B: las skills se empaquetan en un plugin, que es la casa, y se comparte. Esta la hago yo en pantalla; quien tenga Claude Code puede seguirla. Paso 1: el prompt. Paso 2: me muestra el plano; ningún maestro de obra serio pega un ladrillo sin que uno firme el plano. Paso 3: que lo valide. Paso 4: que la convierta en un marketplace y la suba a GitHub, el gato con superpoderes, donde guardo mi cerebro y cada cambio queda registrado. Así se comparte: en Cowork los plugins se instalan desde un marketplace de GitHub, no desde un archivo suelto. Paso 5: le pasan al equipo el nombre del repositorio, y cada persona lo agrega en Cowork e instala la casa, igual que hicimos en la receta 4. Así se construyó la casa que corrimos hace un rato.
 
 
 ---

@@ -155,7 +155,7 @@ Uno investiga, otro redacta, otro audita. Entre uno y otro, una persona que auto
 **Paso a paso**
 
 1. Abran Claude de escritorio › Cowork.
-2. En Plugins, instalen la casa desde casa-moe-plugin.zip (del kit).
+2. Personalizar › Plugins › + › Agregar marketplace: escriban adrivea/casa-moe y toquen Instalar en casa-moe.
 3. Configuración › Conectores: correo y OneDrive, solo la etiqueta y la carpeta de práctica.
 4. Seleccionen la carpeta MOE-practica y peguen el prompt.
 5. Autoricen cada paso: investigar, redactar, auditar, entregar.
@@ -220,8 +220,8 @@ Queda un script: la próxima base se depura con un solo comando.
 1. En Claude Code, carpeta MOE-practica, peguen el prompt.
 2. Revisen el plano que propone y autorícenlo.
 3. Escriban: «Valida el plugin».
-4. Para compartirla, escriban: «Empaqueta la casa en un archivo .zip para enviarla al equipo y súbela también a un repositorio privado de GitHub con un README».
-5. Quien la reciba la instala en Cowork, como en la receta 4.
+4. Para compartirla, escriban: «Convierte esta carpeta en un marketplace con el archivo .claude-plugin/marketplace.json y súbela a un repositorio público de GitHub llamado mi-casa-moe, con un README que explique cómo instalarla».
+5. Compartan el nombre del repositorio: el equipo lo agrega en Cowork como marketplace e instala la casa, como en la receta 4.
 
 **Copien en Claude Code**
 

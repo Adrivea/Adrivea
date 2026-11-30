@@ -1,0 +1,7 @@
+{
+  "name": "casa-moe",
+  "version": "0.1.0",
+  "description": "Casa de práctica de la Misión de Observación Electoral (capacitación en IA): investigador, investigación profunda, redactor, auditor de semáforo, entregables, pendientes del día, monitor legislativo y depurador de bases. Todo en BORRADOR, con revisión humana y sin datos reales.",
+  "author": { "name": "IA Legal Studio · Adriana Vergara" },
+  "keywords": ["MOE", "observación electoral", "verificación", "monitoreo legislativo", "capacitación"]
+}
