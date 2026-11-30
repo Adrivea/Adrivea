@@ -4,6 +4,8 @@ DOCUMENTO FICTICIO PARA CAPACITACIÓN
 
 **Situación.** Desde el sábado circula en el Municipio A un audio en el que, supuestamente, la candidata CANDIDATA_02 ofrece mercados a cambio de votos. La campaña dice que fue hecho con inteligencia artificial. La regional pide saber, antes del miércoles, si la MOE se pronuncia y qué dice la normativa.
 
+**Relato completo (para contar por voz en la receta 1).** Soy analista de la regional de la MOE. El sábado por la noche empezó a circular por grupos de WhatsApp del Municipio A un audio de 40 segundos en el que, supuestamente, la candidata a la alcaldía CANDIDATA_02 les ofrece mercados a unos líderes comunales a cambio de votos. El domingo ya lo habían compartido varios concejales y un medio local lo publicó sin verificar. La campaña de la candidata dice que el audio es falso y que lo hicieron con inteligencia artificial; la campaña contraria dice que es auténtico y pide que la Fiscalía investigue. Dos observadores de nuestra red reportaron que el tema ya es conversación en las filas de los puestos de votación. La Registraduría no se ha pronunciado. Mi coordinadora necesita saber antes del miércoles qué dice la normativa sobre propaganda electoral y contenidos manipulados, si la MOE debería emitir una alerta pública, cómo redactarla sin tomar partido y qué riesgos tiene pronunciarnos o quedarnos callados. Tengo el enlace al audio, capturas de pantalla de los grupos, la nota del medio local y los dos reportes de los observadores.
+
 **Insumos disponibles.** Correo 01 (alerta), reportes R2 y R5, y las dos versiones del Proyecto de Ley 123 de 2026 Cámara (ficticio).
 
 **Lo que debe producir la casa.**

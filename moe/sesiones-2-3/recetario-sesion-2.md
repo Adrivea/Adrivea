@@ -3,15 +3,7 @@
 **Capacitación en IA · Misión de Observación Electoral · Lunes 30 de noviembre**
 Adriana Vergara · IA Legal Studio
 
-Diez recetas, cinco mundos, una casa: primero Claude (la técnica de la voz, el chat, Cowork y Claude Code), luego Codex y ChatGPT, y NotebookLM si da el tiempo. Cada receta dice qué abrir, dónde hacer clic y qué copiar; todos los prompts están completos, listos para copiar y pegar. **Todo se practica con los insumos ficticios** (carpeta `MOE-practica`). Los nombres de los menús pueden cambiar con las actualizaciones de cada herramienta: si no encuentran uno, búsquenlo por su nombre en la configuración.
-
-## Hoy no hay teoría. Hoy se construye.
-
-*Las reglas de hoy*
-
-- **1 · Todo es ficticio** Correos, proyecto de ley, base y caso son inventados. Ningún dato real de la MOE toca la máquina.
-- **2 · Cuenta de trabajo** La frontera de la semana pasada: nada de la MOE en cuentas personales.
-- **3 · Paso a paso** Cada receta dice qué abrir, dónde hacer clic y qué copiar. Lo tienen en el recetario.
+Diez recetas, cinco mundos, una casa: primero Claude (la técnica de la voz, el chat, Cowork y Claude Code), luego Codex y ChatGPT, y NotebookLM si da el tiempo. Cada receta dice qué abrir, dónde hacer clic y qué copiar; todos los prompts están completos, listos para copiar y pegar. **Todo se practica con los insumos ficticios.** Antes de empezar, descarguen de Drive la carpeta `02_Para_enviar_a_participantes` y dejen dentro de una carpeta llamada `MOE-practica` las carpetas `insumos_ficticios` y `skills_para_subir_a_Claude`. En cada receta, el recuadro **Archivos** dice exactamente qué carpeta y qué archivo usar. Los nombres de los menús pueden cambiar con las actualizaciones de cada herramienta: si no encuentran uno, búsquenlo por su nombre en la configuración.
 
 ## Lo que vamos a construir, mundo por mundo
 
@@ -43,7 +35,7 @@ Diez recetas, cinco mundos, una casa: primero Claude (la técnica de la voz, el 
 - **Tarea programada** Un agente que corre solo, a la hora que usted le diga.
 - **Siempre** Una persona revisa y decide. Nada se publica ni se envía solo.
 
-## Prendan el micrófono y cuéntenle el caso
+## Brainstorming: prendan el micrófono y cuéntenle el caso
 
 *Receta 1 · Claude · La técnica mejor guardada · 6 minutos*
 
@@ -55,13 +47,15 @@ Diez recetas, cinco mundos, una casa: primero Claude (la técnica de la voz, el 
 4. Respondan por voz cada pregunta que les haga.
 5. Abran la tabla del caso y las instrucciones del asistente.
 
+**Archivos**
+
+- nada que adjuntar: el caso se cuenta con la voz. Por escrito está en insumos_ficticios › 06_casos › caso_hipotetico_audio_municipio_A.md
+
 **Copien en el chat**
 
 ```
-Voy a contarte por voz un caso de mi área. No propongas nada todavía. Hazme preguntas, una por una, hasta entender qué pasó, qué documentos hay, qué plazos corren, qué riesgos existen y qué tengo que entregar. Si menciono nombres, reemplázalos por etiquetas. Cuando termines, entrégame una tabla con el resumen del caso y las instrucciones completas de un asistente para este tipo de casos, listas para pegar en un proyecto o convertir en skill.
+Voy a contarte por voz un caso de mi área. No propongas nada todavía. Hazme preguntas, una por una, hasta entender qué pasó, qué documentos hay, qué plazos corren, qué riesgos existen y qué tengo que entregar. Cuando termines, entrégame una tabla con el resumen del caso y la cadena de pasos, listas para pegar en un proyecto y convertir en skills.
 ```
-
-Los analistas escribimos mal los prompts, pero contamos muy bien los casos.
 
 
 ## El audio del Municipio A
@@ -85,6 +79,10 @@ Los analistas escribimos mal los prompts, pero contamos muy bien los casos.
 4. Chat nuevo con búsqueda web: «¿Qué normas o decisiones oficiales regulan la propaganda electoral en redes sociales y los contenidos manipulados?»
 5. Abran el artefacto. Descarguen y abran el Excel y el Word.
 
+**Archivos**
+
+- nada que adjuntar: el investigador busca en fuentes oficiales de la web.
+
 **Copien en Instrucciones**
 
 ```
@@ -104,6 +102,10 @@ Eres el investigador de la Misión de Observación Electoral (MOE). MISIÓN: res
 4. Configuración › Capacidades › Skills › Subir y elijan el .zip.
 5. Chat nuevo, fuera del proyecto: escriban solo su pregunta. La skill se activa sola.
 
+**Archivos**
+
+- nada que adjuntar. Sale investigador-moe.zip: guárdenlo en su carpeta MOE-practica.
+
 **Copien en el chat del proyecto**
 
 ```
@@ -120,9 +122,14 @@ El mismo prompt sirve para cualquier chat que les funcione: solo cambien el nomb
 **Paso a paso**
 
 1. Configuración › Capacidades › Skills › Subir: moe-redactor.zip y moe-auditor.zip (del kit).
-2. Chat nuevo: adjunten 06_casos/caso_hipotetico_audio_municipio_A.md y su ficha de la receta 2.
+2. Chat nuevo: adjunten los dos archivos del recuadro de abajo.
 3. Peguen el prompt 1. La alerta sale como artefacto.
 4. Lean la alerta: ¿dice si el audio es falso? No debería.
+
+**Archivos**
+
+- SUBAN · skills_para_subir_a_Claude › moe-redactor.zip y moe-auditor.zip
+- ADJUNTEN · insumos_ficticios › 06_casos › caso_hipotetico_audio_municipio_A.md + el Word de la ficha (receta 2)
 
 **Prompt 1 · Redactar**
 
@@ -141,6 +148,10 @@ Con la ficha de investigación y el caso adjunto, redacta una alerta pública de
 6. Revisen los rojos y amarillos: ¿tiene razón el auditor?
 7. Peguen el prompt 3 y descarguen el Word.
 8. Repitan con la pieza de su área: boletín, concepto breve o respuesta a prensa.
+
+**Archivos**
+
+- PASO 8 · ADJUNTEN · insumos_ficticios › 05_informe › guia_de_estilo_FICTICIA.md
 
 **Prompt 2 · Auditar**
 
@@ -163,16 +174,22 @@ Uno investiga, otro redacta, otro audita. Entre uno y otro, una persona que auto
 
 **Paso a paso**
 
-1. Configuración › Capacidades › Skills › Subir: suban del kit moe-flujo, moe-redactor, moe-auditor, moe-entregable y moe-pendientes-del-dia.
+1. Configuración › Capacidades › Skills › Subir: suban los cuatro .zip del recuadro (redactor y auditor ya los subieron).
 2. Abran Claude de escritorio › Cowork.
 3. Configuración › Conectores: correo y OneDrive, solo la etiqueta y la carpeta de práctica.
 4. Seleccionen la carpeta MOE-practica y peguen el prompt.
 5. Autoricen cada paso: investigar, redactar, auditar, entregar.
 
+**Archivos**
+
+- SUBAN · skills_para_subir_a_Claude › moe-flujo.zip, moe-investigador.zip, moe-entregable.zip y moe-pendientes-del-dia.zip
+- CARPETA · MOE-practica, con insumos_ficticios adentro
+- LEE · insumos_ficticios › 06_casos › caso_hipotetico_audio_municipio_A.md
+
 **Copien en Cowork**
 
 ```
-Usa la skill moe-flujo con el caso hipotético del Municipio A que está en la carpeta 06_casos.
+Usa la skill moe-flujo con el caso hipotético del Municipio A: insumos_ficticios/06_casos/caso_hipotetico_audio_municipio_A.md.
 ```
 
 Quedan en MOE_Trabajo/caso-municipio-a la ficha, la alerta, el semáforo y el Word, todo en BORRADOR.
@@ -189,10 +206,15 @@ Quedan en MOE_Trabajo/caso-municipio-a la ficha, la alerta, el semáforo y el Wo
 3. Abran la carpeta Borradores de su correo: ahí quedan las respuestas, sin enviar.
 4. Revisen su bandeja: les llegó la alerta.
 
+**Archivos**
+
+- LEE · insumos_ficticios › 01_correos › correo-01 a correo-05
+- DEJA · borradores en su correo y la tabla en MOE_Trabajo › pendientes
+
 **Copien en Cowork**
 
 ```
-Programa una tarea para todos los días hábiles a las 7:00 a. m. con la habilidad moe-pendientes-del-dia: revisa los correos con la etiqueta MOE-demo y la carpeta MOE-demo de OneDrive, arma la tabla de pendientes y guárdala en MOE_Trabajo/pendientes. Para cada pendiente que venza hoy o mañana, deja un borrador de respuesta en la carpeta Borradores de mi correo, sin enviarlo. Al terminar, envíame solo a mí un correo con el asunto «ALERTA MOE · Pendientes del día» y un resumen de tres líneas.
+Programa una tarea para todos los días hábiles a las 7:00 a. m. con la habilidad moe-pendientes-del-dia: revisa los correos de la carpeta MOE-practica/insumos_ficticios/01_correos (en el trabajo real, la etiqueta de correo y la carpeta de OneDrive que yo indique), arma la tabla de pendientes y guárdala en MOE_Trabajo/pendientes. Para cada pendiente que venza hoy o mañana, deja un borrador de respuesta en la carpeta Borradores de mi correo, sin enviarlo. Al terminar, envíame solo a mí un correo con el asunto «ALERTA MOE · Pendientes del día» y un resumen de tres líneas.
 ```
 
 La casa prepara; ustedes revisan y envían.
@@ -204,6 +226,10 @@ La casa prepara; ustedes revisan y envían.
 
 **Paso a paso**
 
+
+**Archivos**
+
+- nada que adjuntar: busca en la web y escribe a su correo.
 
 **Lo que hace cada mañana**
 
@@ -230,10 +256,15 @@ Abre cada enlace, quita repetidas, marca la relevancia para la MOE y les manda e
 5. Abran la carpeta salida: base limpia, informe y el script.
 6. ¿Encontró los 9 errores plantados?
 
+**Archivos**
+
+- CARPETA · MOE-practica
+- USA · insumos_ficticios › 03_bases › base_hechos_violencia_politica_FICTICIA.csv y diccionario_municipios_FICTICIO.csv
+
 **Copien en Claude Code**
 
 ```
-En insumos/03_bases hay una base de hechos y un diccionario de municipios, todo ficticio. Escribe un script en Python, scripts/depurar_base.py, que encuentre duplicados, deje las fechas en formato AAAA-MM-DD, corrija mayúsculas y espacios, verifique cada código DIVIPOLA contra el diccionario y marque campos vacíos. No inventes datos faltantes: márcalos para revisión humana. Córrelo y deja base_limpia.csv e informe_cambios.md en insumos/03_bases/salida. Explícame en tres líneas cómo volver a correrlo.
+En insumos_ficticios/03_bases hay una base de hechos y un diccionario de municipios, todo ficticio. Escribe un script en Python, scripts/depurar_base.py, que encuentre duplicados, deje las fechas en formato AAAA-MM-DD, corrija mayúsculas y espacios, verifique cada código DIVIPOLA contra el diccionario y marque campos vacíos. No inventes datos faltantes: márcalos para revisión humana. Córrelo y deja base_limpia.csv e informe_cambios.md en insumos_ficticios/03_bases/salida. Explícame en tres líneas cómo volver a correrlo.
 ```
 
 Queda un script: la próxima base se depura con un solo comando.
@@ -250,10 +281,15 @@ Queda un script: la próxima base se depura con un solo comando.
 3. Escriban: «Valida el plugin».
 4. La idea para después: un plugin se comparte desde GitHub y el equipo lo instala en Cowork, en Personalizar › Plugins, con las mismas reglas para todos.
 
+**Archivos**
+
+- CARPETA · MOE-practica, con la carpeta skills_para_subir_a_Claude copiada adentro
+- USA · moe-investigador.zip, moe-redactor.zip, moe-auditor.zip y scripts › depurar_base.py (receta 6)
+
 **Copien en Claude Code**
 
 ```
-Con las skills investigador-moe, moe-redactor y moe-auditor y el script scripts/depurar_base.py, créame un plugin llamado mi-casa-moe: un playbook con las reglas de la MOE (semáforo de datos, fuentes oficiales, neutralidad, revisión humana y trazabilidad), una skill por habitación, una habitación depurador-bases que use el script, y una puerta que recorra investigar, redactar, auditar y entregar, pidiendo autorización en cada paso. Muéstrame el plano antes de construir.
+Con las skills de la carpeta skills_para_subir_a_Claude (moe-investigador.zip, moe-redactor.zip y moe-auditor.zip) y el script scripts/depurar_base.py, créame un plugin llamado mi-casa-moe: un playbook con las reglas de la MOE (semáforo de datos, fuentes oficiales, neutralidad, revisión humana y trazabilidad), una skill por habitación, una habitación depurador-bases que use el script, y una puerta que recorra investigar, redactar, auditar y entregar, pidiendo autorización en cada paso. Muéstrame el plano antes de construir.
 ```
 
 Paso A: el chat se volvió skill. Paso B: las skills se pueden volver una casa que todo el equipo instala igual.
@@ -272,10 +308,15 @@ Paso A: el chat se volvió skill. Paso B: las skills se pueden volver una casa q
 5. Abran tablero_hechos.html en el navegador.
 6. Comparen: ¿cómo trabajó Codex frente a Claude Code?
 
+**Archivos**
+
+- CARPETA · MOE-practica
+- USA · insumos_ficticios › 03_bases › salida › base_limpia.csv (sale de la receta 6)
+
 **Copien en Codex**
 
 ```
-Con insumos/03_bases/salida/base_limpia.csv (la base que depuramos en la receta 6; si no existe, usa la base original), crea un tablero en un solo archivo, tablero/tablero_hechos.html: total de hechos, hechos por municipio, por tipo de hecho y por mes, con gráficos sencillos y la lista de registros marcados para revisión humana. Usa solo los datos del archivo, sin inventar. Agrega la nota «Datos ficticios para capacitación».
+Con insumos_ficticios/03_bases/salida/base_limpia.csv (la base que depuramos en la receta 6; si no existe, usa la base original), crea un tablero en un solo archivo, tablero/tablero_hechos.html: total de hechos, hechos por municipio, por tipo de hecho y por mes, con gráficos sencillos y la lista de registros marcados para revisión humana. Usa solo los datos del archivo, sin inventar. Agrega la nota «Datos ficticios para capacitación».
 ```
 
 Un tablero que se abre en el navegador, hecho a partir de la base limpia.
@@ -292,6 +333,10 @@ Un tablero que se abre en el navegador, hecho a partir de la base limpia.
 3. Configuración del proyecto › Instrucciones: peguen el texto de abajo.
 4. Chat nuevo con búsqueda web: «¿Qué normas o decisiones oficiales regulan la propaganda electoral en redes sociales y los contenidos manipulados?»
 5. Descarguen el Excel y el Word.
+
+**Archivos**
+
+- nada que adjuntar: el investigador busca en fuentes oficiales de la web.
 
 **Copien en Instrucciones**
 
@@ -310,6 +355,10 @@ Eres el investigador de la Misión de Observación Electoral (MOE). MISIÓN: res
 2. En el chat de ChatGPT, peguen el prompt de abajo y, debajo, la ficha de Claude.
 3. Lean la tabla: ¿quién abrió más fuentes? ¿Quién inventó menos?
 
+**Archivos**
+
+- USEN · el Word de la ficha que hizo Claude en la receta 2.
+
 **Copien en ChatGPT**
 
 ```
@@ -325,6 +374,10 @@ El mismo agente en dos mundos: lo que importa es el método, no la herramienta.
 
 **Paso a paso**
 
+
+**Archivos**
+
+- CARGUEN · insumos_ficticios › 02_proyecto_de_ley › PL-123-2026C_v1_texto_radicado.md y PL-123-2026C_v2_ponencia_primer_debate.md + el Word de la ficha (receta 2)
 
 **Copien en la configuración del chat**
 
