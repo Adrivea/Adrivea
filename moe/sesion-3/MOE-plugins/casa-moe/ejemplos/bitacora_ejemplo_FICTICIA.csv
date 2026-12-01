@@ -1,0 +1,69 @@
+fecha,persona,area,skill,caso,producto,estado_revision,minutos_ahorrados
+2026-11-09,Analista_06,Datos,moe-depurador-bases,radar-diario,Base limpia,aprobado,180
+2026-11-10,Analista_04,Datos,moe-depurador-bases,base-violencia-q4,Base limpia,devuelto,180
+2026-11-11,Analista_02,Jurídica,moe-entrevista-caso-electoral,caso-municipio-a,Ficha del caso,aprobado,30
+2026-11-11,Analista_02,Jurídica,moe-normativa-contenidos-manipulados,pl-123-2026c,Mapa normativo,aprobado,120
+2026-11-11,Analista_04,Datos,moe-entregable,boletin-semana-48,Word BORRADOR,aprobado,30
+2026-11-12,Analista_01,Jurídica,moe-normativa-contenidos-manipulados,pl-123-2026c,Mapa normativo,aprobado,120
+2026-11-12,Analista_03,Comunicaciones,moe-redactor,pl-123-2026c,Boletín,aprobado,60
+2026-11-12,Analista_06,Datos,moe-tablero-trazabilidad,pl-123-2026c,Tablero,aprobado,20
+2026-11-13,Analista_01,Jurídica,moe-monitor-legislativo,pl-123-2026c,Ficha legislativa,aprobado,150
+2026-11-13,Analista_02,Jurídica,moe-alerta-neutral,boletin-semana-48,Borrador de alerta,pendiente,90
+2026-11-13,Analista_04,Datos,moe-tablero-trazabilidad,radar-diario,Tablero,aprobado,20
+2026-11-13,Analista_05,Regionales,moe-radar-investigador,radar-diario,Radar diario,pendiente,60
+2026-11-14,Analista_01,Jurídica,moe-normativa-contenidos-manipulados,radar-diario,Mapa normativo,aprobado,120
+2026-11-14,Analista_03,Comunicaciones,moe-auditor,pl-123-2026c,Semáforo,aprobado,45
+2026-11-14,Analista_05,Regionales,moe-radar-investigador,pl-123-2026c,Radar diario,aprobado,60
+2026-11-14,Analista_06,Datos,moe-depurador-bases,caso-municipio-a,Base limpia,devuelto,180
+2026-11-15,Analista_02,Jurídica,moe-entrevista-caso-electoral,caso-municipio-a,Ficha del caso,aprobado,30
+2026-11-15,Analista_04,Datos,moe-depurador-bases,pl-123-2026c,Base limpia,aprobado,180
+2026-11-15,Analista_05,Regionales,moe-pendientes-del-dia,radar-diario,Tabla de pendientes,devuelto,40
+2026-11-16,Analista_05,Regionales,moe-pendientes-del-dia,pl-123-2026c,Tabla de pendientes,pendiente,40
+2026-11-18,Analista_01,Jurídica,moe-monitor-legislativo,base-violencia-q4,Ficha legislativa,aprobado,150
+2026-11-18,Analista_02,Jurídica,moe-alerta-neutral,boletin-semana-48,Borrador de alerta,aprobado,90
+2026-11-18,Analista_06,Datos,moe-entregable,caso-municipio-a,Word BORRADOR,aprobado,30
+2026-11-19,Analista_05,Regionales,moe-borrador-correo-coordinacion,base-violencia-q4,Borrador de correo,aprobado,15
+2026-11-20,Analista_03,Comunicaciones,moe-radar-investigador,boletin-semana-48,Radar diario,aprobado,60
+2026-11-20,Analista_05,Regionales,moe-pendientes-del-dia,caso-municipio-a,Tabla de pendientes,aprobado,40
+2026-11-20,Analista_05,Regionales,moe-pendientes-del-dia,radar-diario,Tabla de pendientes,aprobado,40
+2026-11-21,Analista_02,Jurídica,moe-monitor-legislativo,base-violencia-q4,Ficha legislativa,aprobado,150
+2026-11-21,Analista_03,Comunicaciones,moe-auditor,caso-municipio-a,Semáforo,aprobado,45
+2026-11-21,Analista_05,Regionales,moe-borrador-correo-coordinacion,pl-123-2026c,Borrador de correo,aprobado,15
+2026-11-21,Analista_06,Datos,moe-depurador-bases,pl-123-2026c,Base limpia,pendiente,180
+2026-11-22,Analista_01,Jurídica,moe-monitor-legislativo,base-violencia-q4,Ficha legislativa,aprobado,150
+2026-11-22,Analista_02,Jurídica,moe-auditor,caso-municipio-a,Semáforo,aprobado,45
+2026-11-22,Analista_04,Datos,moe-depurador-bases,base-violencia-q4,Base limpia,pendiente,180
+2026-11-23,Analista_01,Jurídica,moe-auditor,caso-municipio-a,Semáforo,aprobado,45
+2026-11-23,Analista_02,Jurídica,moe-monitor-legislativo,pl-123-2026c,Ficha legislativa,pendiente,150
+2026-11-23,Analista_05,Regionales,moe-pendientes-del-dia,radar-diario,Tabla de pendientes,pendiente,40
+2026-11-24,Analista_01,Jurídica,moe-alerta-neutral,caso-municipio-a,Borrador de alerta,aprobado,90
+2026-11-24,Analista_01,Jurídica,moe-alerta-neutral,radar-diario,Borrador de alerta,aprobado,90
+2026-11-24,Analista_02,Jurídica,moe-monitor-legislativo,caso-municipio-a,Ficha legislativa,aprobado,150
+2026-11-24,Analista_03,Comunicaciones,moe-auditor,radar-diario,Semáforo,aprobado,45
+2026-11-24,Analista_03,Comunicaciones,moe-entregable,boletin-semana-48,Word BORRADOR,aprobado,30
+2026-11-24,Analista_04,Datos,moe-depurador-bases,caso-municipio-a,Base limpia,aprobado,180
+2026-11-24,Analista_04,Datos,moe-entregable,pl-123-2026c,Word BORRADOR,aprobado,30
+2026-11-24,Analista_05,Regionales,moe-borrador-correo-coordinacion,base-violencia-q4,Borrador de correo,aprobado,15
+2026-11-24,Analista_05,Regionales,moe-pendientes-del-dia,boletin-semana-48,Tabla de pendientes,aprobado,40
+2026-11-25,Analista_05,Regionales,moe-borrador-correo-coordinacion,pl-123-2026c,Borrador de correo,aprobado,15
+2026-11-26,Analista_02,Jurídica,moe-entrevista-caso-electoral,radar-diario,Ficha del caso,aprobado,30
+2026-11-26,Analista_02,Jurídica,moe-monitor-legislativo,caso-municipio-a,Ficha legislativa,aprobado,150
+2026-11-26,Analista_04,Datos,moe-tablero-trazabilidad,boletin-semana-48,Tablero,aprobado,20
+2026-11-27,Analista_01,Jurídica,moe-monitor-legislativo,base-violencia-q4,Ficha legislativa,aprobado,150
+2026-11-27,Analista_03,Comunicaciones,moe-auditor,radar-diario,Semáforo,aprobado,45
+2026-11-27,Analista_03,Comunicaciones,moe-radar-investigador,base-violencia-q4,Radar diario,devuelto,60
+2026-11-27,Analista_04,Datos,moe-tablero-trazabilidad,radar-diario,Tablero,pendiente,20
+2026-11-27,Analista_05,Regionales,moe-pendientes-del-dia,pl-123-2026c,Tabla de pendientes,aprobado,40
+2026-11-27,Analista_05,Regionales,moe-radar-investigador,caso-municipio-a,Radar diario,pendiente,60
+2026-11-28,Analista_03,Comunicaciones,moe-auditor,caso-municipio-a,Semáforo,aprobado,45
+2026-11-28,Analista_05,Regionales,moe-radar-investigador,pl-123-2026c,Radar diario,aprobado,60
+2026-11-28,Analista_06,Datos,moe-tablero-trazabilidad,caso-municipio-a,Tablero,aprobado,20
+2026-11-29,Analista_01,Jurídica,moe-alerta-neutral,boletin-semana-48,Borrador de alerta,aprobado,90
+2026-11-29,Analista_01,Jurídica,moe-auditor,caso-municipio-a,Semáforo,aprobado,45
+2026-11-29,Analista_01,Jurídica,moe-normativa-contenidos-manipulados,caso-municipio-a,Mapa normativo,aprobado,120
+2026-11-29,Analista_05,Regionales,moe-radar-investigador,base-violencia-q4,Radar diario,pendiente,60
+2026-11-30,Analista_03,Comunicaciones,moe-radar-investigador,boletin-semana-48,Radar diario,aprobado,60
+2026-12-01,Analista_01,Jurídica,moe-monitor-legislativo,caso-municipio-a,Ficha legislativa,aprobado,150
+2026-12-01,Analista_03,Comunicaciones,moe-auditor,caso-municipio-a,Semáforo,aprobado,45
+2026-12-02,Analista_01,Jurídica,moe-alerta-neutral,pl-123-2026c,Borrador de alerta,aprobado,90
+2026-12-02,Analista_03,Comunicaciones,moe-radar-investigador,base-violencia-q4,Radar diario,devuelto,60

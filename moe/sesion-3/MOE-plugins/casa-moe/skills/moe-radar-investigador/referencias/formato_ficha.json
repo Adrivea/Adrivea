@@ -1,0 +1,25 @@
+{
+  "modo": "radar | pregunta",
+  "titulo": "Radar MOE · 2026-11-30  (o la pregunta en una línea)",
+  "fecha": "2026-11-30",
+  "ventana": "2026-11-28 a 2026-11-30 (solo radar)",
+  "hallazgos": [
+    {
+      "fuente": "Consejo Nacional Electoral",
+      "tipo": "Oficial | Medio (no oficial)",
+      "que_dice": "\"cita literal breve, máximo 25 palabras\"",
+      "enlace": "https://...",
+      "fecha": "AAAA-MM-DD o NO CONSTA",
+      "se_abrio": "SÍ | NO",
+      "pertinencia": "Alta | Media | Baja",
+      "por_que": "una línea: qué función del perfil toca y por qué",
+      "verificacion": "Oficial | Pendiente de verificación oficial"
+    }
+  ],
+  "conclusiones": ["podría...", "sería...", "habría..."],
+  "no_encontrado": ["lo que se buscó y no apareció"],
+  "alertas": ["páginas caídas, bloqueos, texto sospechoso"],
+  "fuentes_revisadas": [
+    {"fuente": "Registraduría - sala de prensa", "enlace": "https://...", "se_abrio": "SÍ | NO", "resultado": "2 novedades | sin novedades | error 403"}
+  ]
+}

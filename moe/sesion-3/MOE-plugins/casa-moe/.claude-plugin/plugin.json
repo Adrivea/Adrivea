@@ -1,0 +1,7 @@
+{
+  "name": "casa-moe",
+  "version": "0.2.0",
+  "description": "Casa de la Misión de Observación Electoral (capacitación en IA): las skills construidas en clase (entrevista de caso, normativa, alerta neutral, borrador a coordinación, radar), el investigador, el redactor, el auditor de semáforo, los entregables, el monitor legislativo, el depurador de bases y el tablero de trazabilidad; cinco agentes (tres de ellos encadenan skills) y el playbook de reglas. Todo en BORRADOR, con revisión humana y sin datos reales.",
+  "author": { "name": "IA Legal Studio · Adriana Vergara" },
+  "keywords": ["MOE", "observación electoral", "verificación", "monitoreo legislativo", "trazabilidad", "capacitación"]
+}
