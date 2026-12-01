@@ -1,6 +1,6 @@
 ---
 name: moe-entregable
-description: "Entregables de la casa MOE. Toma el borrador auditado y lo convierte en el formato final: Word con la marca BORRADOR, ficha de una página como artefacto visual, o presentación ejecutiva de 5 diapositivas, sin cambiar el contenido aprobado. Usar cuando digan \"prepara los entregables\", \"pásalo a Word\", \"hazlo artefacto\", \"presentación\", \"/moe-entregable\"."
+description: "Entregables de la casa MOE. Toma el borrador auditado y lo convierte en el formato final: Word con la marca BORRADOR y las observaciones del auditor como comentarios al margen, ficha de una página como artefacto visual, o presentación ejecutiva de 5 diapositivas, sin cambiar el contenido aprobado. Usar cuando digan \"prepara los entregables\", \"pásalo a Word\", \"hazlo artefacto\", \"presentación\", \"/moe-entregable\"."
 ---
 
 # Entregables MOE
@@ -17,7 +17,8 @@ Si estás dentro de la casa, lee primero `${CLAUDE_PLUGIN_ROOT}/playbook/reglas.
 2. **Pregunta el formato** (puede ser más de uno): Word · ficha de una página como artefacto · presentación ejecutiva de 5 diapositivas.
 3. **No cambies el contenido aprobado.** Solo forma: títulos, orden visual, tabla de fuentes al final.
 4. Todo lleva en el encabezado «BORRADOR · Revisión humana pendiente antes de publicar» y al final la tabla de fuentes.
-5. Guarda en `MOE_Trabajo/<caso>/04_entregables/` y muestra la lista de archivos.
+5. **Word con comentarios al margen.** Cuando haya semáforo, inserta cada observación amarilla o roja como comentario de Word anclado a la frase que comenta: qué dice, por qué es un riesgo y qué redacción se propone. El texto del documento no cambia; los comentarios guían la revisión humana.
+6. Guarda en `MOE_Trabajo/<caso>/04_entregables/` y muestra la lista de archivos.
 
 ## Al terminar
 Recuerda que nada se envía ni se publica desde aquí: la persona responsable revisa y decide.

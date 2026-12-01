@@ -1,7 +1,7 @@
 # MOE · Sesión 3 · Guion · «La casa se instala»
 
 **Miércoles 2 de diciembre · 9:00 a 11:00 (2 horas) · Capacitadora: Adriana Vergara · IA Legal Studio**
-**Presentación:** https://claude.ai/artifact/REU91AJxWcDuu2DLxBFKJN (20 diapositivas; estas mismas notas están como notas del orador)
+**Presentación:** https://claude.ai/artifact/REU91AJxWcDuu2DLxBFKJN (22 diapositivas; estas mismas notas están como notas del orador)
 **La casa:** `MOE-plugins/` (marketplace `moe` con el plugin `casa-moe` 0.2.0: 16 skills, 5 agentes, playbook y tablero de trazabilidad) · **Insumos ficticios:** los mismos de la sesión 2
 
 **Cómo leer este guion**
@@ -46,28 +46,28 @@
 > El mapa de hoy  
 > De la habitación a la casa  
 > Hora | Bloque | Qué hacemos  
-> 9:04 | Lo que ya tienen | Las skills del lunes, corriendo en dos casos en vivo  
-> 9:29 | El playbook | Las reglas de su área, escritas para la IA  
-> 9:39 | Agentes | Un agente que encadena skills  
-> 9:47 | El plugin | Skills + agentes + playbook en una carpeta, en OneDrive  
-> 9:53 | Todos igual | Cada uno lo instala en Claude Code y corre el mismo caso  
-> 10:10 | Trazabilidad | El tablero: quién usa qué y cuántas horas libera  
-> 10:16 | Navegador y volumen | Claude en Chrome, el agente de ChatGPT y Claude Code con Chrome  
-> 10:30 | Codex | La misma skill en otro mundo y el prompt que arma una casa entera  
+> 9:04 | La fórmula | Hablar, entrevista en globos, pasos, ejecución, revisión y skill; luego dos casos en vivo  
+> 9:33 | El playbook | Las reglas de su área, escritas para la IA  
+> 9:43 | Agentes | Un agente que encadena skills  
+> 9:51 | El plugin | Skills + agentes + playbook en una carpeta, en OneDrive  
+> 9:57 | Todos igual | Cada uno lo instala en Claude Code y corre el mismo caso  
+> 10:14 | Trazabilidad | El tablero: quién usa qué y cuántas horas libera  
+> 10:20 | Navegador y volumen | Claude en Chrome, el agente de ChatGPT y Claude Code con Chrome  
+> 10:32 | Codex | La misma skill en otro mundo y el prompt que arma una casa entera  
 > 10:48 | Hacia dónde vamos | El cerebro organizacional  
 
-**Lo que dices:** Este es el mapa de hoy. Primero lo que ya tienen: las skills del lunes, corriendo en vivo. Después las tres piezas que convierten skills sueltas en una casa: el playbook, que son las reglas; los agentes, que encadenan skills; y el plugin, que lo empaqueta todo. Lo guardamos en OneDrive y cada uno lo instala igual en Claude Code. Luego la trazabilidad, el navegador para cuando hay que trabajar en páginas web, Codex, y al final hacia dónde van las organizaciones.
+**Lo que dices:** Este es el mapa de hoy. Primero la fórmula de la técnica de la voz y las skills del lunes, corriendo solas en dos casos en vivo. Después las tres piezas que convierten skills sueltas en una casa: el playbook, que son las reglas; los agentes, que encadenan skills; y el plugin, que lo empaqueta todo. Lo guardamos en OneDrive y cada uno lo instala igual en Claude Code. Luego la trazabilidad, el navegador para cuando hay que trabajar en páginas web, Codex, y al final hacia dónde van las organizaciones.
 
 
 ---
 
-## LO QUE YA TIENEN · DOS CASOS EN VIVO · 9:04 – 9:29
+## LA FÓRMULA Y DOS CASOS EN VIVO · 9:04 – 9:33
 
-### Diapositiva 3 · Las habitaciones que construimos el lunes · 9:04 (5 min)
+### Diapositiva 3 · Las habitaciones que construimos el lunes · 9:04 (3 min)
 
 `[PANTALLA]`
 
-> Lo que ya tienen · 5 minutos  
+> Lo que ya tienen · 3 minutos  
 > Las habitaciones que construimos el lunes  
 > Construidas en clase  
 > moe-entrevista-caso-electoral · moe-normativa-contenidos-manipulados · moe-alerta-neutral · moe-borrador-correo-coordinacion · moe-radar-investigador  
@@ -79,41 +79,80 @@
 
 **Lo que dices:** Antes de construir, miremos lo que ya tienen. Abran Configuración, Capacidades, Skills. Las amarillas las construimos en clase, a partir de la técnica de la voz: la entrevista del caso, la normativa, la alerta neutral, el borrador del correo a la coordinadora y el radar. Las azules son las del kit: investigador, redactor, auditor y compañía. Y las verdes son las nuevas de hoy: la puerta que recorre todo, la que construye playbooks y la del tablero de trazabilidad. Dieciséis habitaciones. El problema: cada una está suelta, en la cuenta de cada quien. Hoy las volvemos una casa.
 
-### Diapositiva 4 · Tres skills, una detrás de otra · 9:09 (7 min)
+### Diapositiva 4 · La fórmula, en seis pasos · 9:07 (5 min)
 
 `[PANTALLA]`
 
-> Caso en vivo 1 · Claude · Skills en cadena · 7 minutos  
-> Tres skills, una detrás de otra  
-> 1  
-> Chat nuevo en Claude, con la cuenta de trabajo.  
-> 2  
-> Peguen el prompt de la derecha.  
-> 3  
-> Prendan el micrófono y cuenten el caso de la siguiente diapositiva.  
-> 4  
-> Respondan las preguntas de la entrevista.  
-> 5  
-> Autoricen cada skill: normativa y después alerta.  
-> Copien en el chat  
-> Tengo un caso nuevo. Usa la skill moe-entrevista-caso-electoral para entenderlo; cuando termine la entrevista, aplica moe-normativa-contenidos-manipulados y después moe-alerta-neutral. Antes de cada skill dime qué vas a hacer y pídeme autorización. No afirmes si el contenido es auténtico o falso y no nombres candidaturas.  
-> Una entrevista, un mapa normativo y una alerta neutral: tres habitaciones en fila.  
-> ARCHIVOS · nada que adjuntar: el caso se cuenta con la voz (siguiente diapositiva).  
+> La técnica mejor guardada · 5 minutos  
+> La fórmula, en seis pasos  
+> 1 · Hablen  
+> Cuenten el caso con el micrófono, como a un colega.  
+> 2 · Entrevista en globos  
+> Que la IA pregunte, una por una, con opciones para tocar.  
+> 3 · Diseño de pasos  
+> Que proponga la cadena de pasos (o de prompts) antes de hacer nada.  
+> 4 · Ejecución  
+> Que corra paso por paso y pida autorización en cada uno.  
+> 5 · Revisión  
+> Ustedes revisan cada entregable intermedio, no solo el final.  
+> 6 · Skill  
+> Cuando el resultado sale perfecto: «Convierte este chat en una skill».  
+> Sin skills: «Te voy a contar un caso por voz. Primero entrevístame en globos, una pregunta por vez. Después diseña la cadena de pasos para resolverlo y muéstramela. Cuando la apruebe, ejecútala paso a paso y muéstrame cada entregable antes de seguir».  
+> Con skills: solo cuenten el caso. El flujo corre solo.  
 
-**Lo que dices:** Caso en vivo 1. Lo que construimos el lunes, ahora encadenado. Chat nuevo, peguen el prompt: le pide a Claude que use tres skills en orden, entrevista, normativa y alerta, y que pida permiso antes de cada una. Prendan el micrófono y cuéntenle el caso de la siguiente diapositiva. Fíjense en dos cosas: Claude dice qué skill está usando, y se detiene a pedir autorización. Eso es caja blanca: el proceso escrito, no improvisado. *(Hazlo en vivo con el micrófono.)*
+**Lo que dices:** Antes de los casos, les dejo la fórmula, la que mejor me ha funcionado. Cuando todavía no tienen skills: uno, hablen; cuenten el caso con el micrófono. Dos, pídanle que los entreviste en globos, una pregunta por vez, con opciones para tocar. Tres, que diseñe la cadena de pasos, o de prompts, antes de hacer nada. Cuatro, que la ejecute paso por paso, pidiendo autorización. Cinco, ustedes revisan cada entregable intermedio, no solo el final. Y seis: cuando el resultado salga perfecto, le dicen «convierte este chat en una skill». Ese es el prompt del recuadro. Y cuando ya tienen las skills, como ustedes desde el lunes, ya no hay que hacer nada de eso: cuentan el caso y el flujo corre solo. Eso es lo que vamos a ver ahora.
 
-### Diapositiva 5 · El video de los formularios del Municipio B · 9:16 (5 min)
+### Diapositiva 5 · El video de los formularios del Municipio B · 9:12 (3 min)
 
 `[PANTALLA]`
 
-> Caso en vivo 1 · El caso para contar en voz alta (ficticio) · 5 minutos  
+> Caso en vivo 1 · El caso (ficticio) · 3 minutos  
 > El video de los formularios del Municipio B  
 > Soy analista de la regional de la MOE. Anoche, durante los escrutinios de una elección atípica en el Municipio B, empezó a circular un video de 25 segundos en el que, supuestamente, un jurado de votación tacha y reescribe cifras en un formulario E-14. El preconteo da una diferencia de 312 votos entre las dos primeras candidaturas. Una de las campañas dice que el video prueba un fraude y ya anunció reclamaciones; la otra dice que el video es de otra elección y que lo editaron con inteligencia artificial. Un perito contratado por una de las campañas dice que el video "no presenta signos de edición", pero no explica su método. Tres observadores de nuestra red estuvieron en esa comisión escrutadora y reportaron tensión, pero no vieron el momento del video.  
 > Mi coordinadora necesita antes de mañana a las 8:00 qué dice la norma sobre reclamaciones y escrutinios, si la MOE se pronuncia y cómo, sin tomar partido. Tengo el video, el informe del perito, las actas de la comisión y los reportes de los observadores.  
 
-**Lo que dices:** Este es el caso para contarle a Claude, y es más difícil que el del lunes: hay escrutinios en curso, una diferencia estrecha, un peritaje de parte sin método y observadores que no vieron el momento clave. Cuéntenlo con calma, con sus palabras. Fíjense en cómo la entrevista pregunta primero lo que más cambia los plazos: el momento del calendario y el estado del resultado. Y en que la alerta no puede usar el peritaje como si fuera concluyente. Todo es ficticio.
+**Lo que dices:** Este es el caso nuevo, y es más difícil que el del lunes: escrutinios en curso, una diferencia estrecha, un peritaje de parte sin método y observadores que no vieron el momento clave. Se los voy a contar a Claude por voz, tal cual, y ustedes lo pueden contar con sus palabras. Todo es ficticio.
 
-### Diapositiva 6 · Dos habitaciones más, con sus archivos · 9:21 (8 min)
+### Diapositiva 6 · Cuenten el caso y miren el flujo correr · 9:15 (7 min)
+
+`[PANTALLA]`
+
+> Caso en vivo 1 · Claude · Las skills se activan solas · 7 minutos  
+> Cuenten el caso y miren el flujo correr  
+> 1  
+> Chat nuevo en Claude, con las skills del kit activas.  
+> 2  
+> Peguen el prompt y cuenten por voz el caso del Municipio B.  
+> 3  
+> Miren qué skill anuncia Claude en cada paso: investigador, redactor, auditor, entregable.  
+> 4  
+> Revisen cada entregable intermedio antes de autorizar el siguiente.  
+> 5  
+> Descarguen el Word final y abran los comentarios al margen.  
+> Copien en el chat  
+> Te voy a contar por voz un caso de la regional. Necesito tres cosas para mi coordinadora: qué dicen las normas oficiales sobre reclamaciones y escrutinios, un borrador de pronunciamiento neutral de la MOE y la revisión de ese borrador afirmación por afirmación. Entrégame al final un Word marcado BORRADOR con las observaciones de la revisión como comentarios al margen. Muéstrame cada resultado intermedio y espera mi autorización antes de seguir.  
+> El prompt no nombra ninguna skill: Claude reconoce las tareas y las activa sola.  
+
+**Lo que dices:** Ahora sí, el caso nuevo. Fíjense en el prompt: no dice «usa tal skill». Dice lo que necesito: las normas, el borrador y la revisión, y un Word con comentarios al margen. Como ya tienen instaladas las skills del kit, Claude reconoce cada tarea y activa sola la que corresponde: el investigador para las normas, el redactor para el borrador, el auditor para el semáforo y el entregable para el Word. Les cuento el caso por voz y miramos el flujo correr. *(Hazlo en vivo con el micrófono; señala en pantalla cada vez que Claude anuncia una skill.)*
+
+### Diapositiva 7 · Los entregables intermedios se revisan, no solo el final · 9:22 (3 min)
+
+`[PANTALLA]`
+
+> Caso en vivo 1 · Lo que siempre se revisa · 3 minutos  
+> Los entregables intermedios se revisan, no solo el final  
+> 1 · Ficha de investigación  
+> ¿Abrió cada fuente? ¿Es oficial? ¿La norma está vigente? ¿Dice «propone» un proyecto de ley?  
+> 2 · Borrador  
+> ¿Es neutral? ¿Afirma autenticidad o fraude? ¿Nombra candidaturas o expone observadores?  
+> 3 · Semáforo  
+> ¿Quedan rojos? ¿Los amarillos tienen razón? ¿Coincide cada afirmación con su fuente?  
+> 4 · Word con comentarios  
+> Cada comentario al margen dice qué cambiar y por qué. BORRADOR hasta que una persona apruebe.  
+
+**Lo que dices:** Esto es lo que hay que revisar siempre, en cada paso, no solo al final. La ficha: que cada fuente se haya abierto, sea oficial y esté vigente. El borrador: que sea neutral, que no afirme fraude ni autenticidad y que no exponga a nadie. El semáforo: que no queden rojos y que los amarillos tengan razón. Y el Word: los comentarios al margen les dicen qué cambiar y por qué, como lo haría un revisor de la oficina. Nada sale sin que una persona lo apruebe. *(Abre el Word en vivo y muestra los comentarios al margen.)*
+
+### Diapositiva 8 · Dos habitaciones más, con sus archivos · 9:25 (8 min)
 
 `[PANTALLA]`
 
@@ -138,53 +177,45 @@
 
 ---
 
-## PLAYBOOK, AGENTES Y PLUGIN · 9:29 – 9:53
+## PLAYBOOK, AGENTES Y PLUGIN · 9:33 – 9:57
 
-### Diapositiva 7 · El reglamento de la casa, escrito para la IA · 9:29 (4 min)
+### Diapositiva 9 · El playbook dice cómo trabaja la entidad; la skill, cómo se hace una tarea · 9:33 (4 min)
 
 `[PANTALLA]`
 
 > El playbook · 4 minutos  
-> El reglamento de la casa, escrito para la IA  
-> R1 · Semáforo  
-> Qué datos nunca entran, cuáles solo seudonimizados y cuáles son verdes.  
-> R2 · Fuentes  
-> Solo oficiales, abiertas antes de citarlas; sin fuente, no se usa.  
-> R3 · Neutralidad  
-> No calificar, no atribuir, no afirmar autenticidad sin verificación.  
-> R4 · Control humano  
-> Todo en BORRADOR; nada se envía a terceros; solo borradores.  
-> R5 · Trazabilidad  
-> Carpeta por caso: investigación, borradores, auditoría, entregables.  
-> R6 · Bitácora  
-> Una línea por cada skill que corre: alimenta el tablero de uso.  
+> El playbook dice cómo trabaja la entidad; la skill, cómo se hace una tarea  
+> Playbook · uno por entidad o por área  
+> Quiénes somos, qué hacemos, cuántos somos, quién hace qué, cómo lo hacemos y las reglas que nunca se rompen. Todas las skills lo leen antes de trabajar; si una instrucción choca con él, gana el playbook.  
+> Skill · una por tarea  
+> Cómo se hace una tarea concreta, paso a paso: investigar, redactar, auditar, entregar. Se activa sola cuando reconoce la tarea. Una casa tiene muchas.  
+> Las reglas de la casa MOE: R1 Semáforo de datos · R2 Fuentes oficiales · R3 Neutralidad · R4 Control humano · R5 Carpeta por caso · R6 Bitácora de uso  
 
-**Lo que dices:** La pieza que más falta hace en las organizaciones: el playbook. Es el reglamento de la casa, escrito para la IA. Todas las skills lo leen antes de trabajar, y si una instrucción choca con una regla, gana la regla. El de la MOE tiene seis: el semáforo de datos de la sesión 1, las fuentes oficiales, la neutralidad, el control humano, la carpeta de cada caso y la bitácora que alimenta el tablero que veremos al final. Sin playbook, cada persona tiene su propia IA. Con playbook, la organización tiene un solo criterio.
+**Lo que dices:** ¿Para qué sirve el playbook? Es la diferencia entre una persona que sabe hacer una tarea y una organización que sabe cómo trabaja. La skill dice cómo se hace una tarea: investigar, redactar, auditar. El playbook dice cómo trabaja la entidad: quiénes somos, qué hacemos, cuántos somos, quién hace qué, cómo lo hacemos y qué reglas no se rompen nunca. Hay un playbook por entidad o por área, y muchas skills. Todas las skills lo leen antes de trabajar, y si una instrucción choca con una regla, gana la regla. El de la MOE tiene seis: semáforo, fuentes oficiales, neutralidad, control humano, carpeta por caso y bitácora. Sin playbook, cada persona tiene su propia IA. Con playbook, la organización tiene un solo criterio.
 
-### Diapositiva 8 · Construyan el playbook de su área · 9:33 (6 min)
+### Diapositiva 10 · Construyan el playbook de su área · 9:37 (6 min)
 
 `[PANTALLA]`
 
 > Receta · Claude · Playbook de su área · 6 minutos  
 > Construyan el playbook de su área  
 > 1  
-> Chat nuevo en Claude (la skill moe-construir-playbook ya está subida).  
+> Chat nuevo en Claude.  
 > 2  
 > Peguen el prompt de la derecha.  
 > 3  
-> Respondan la entrevista con la tarea que trajeron.  
+> Respondan la entrevista en globos; usen la tarea que trajeron.  
 > 4  
 > Revisen el borrador del playbook y autoricen.  
 > 5  
 > Descarguen el archivo: es el playbook de su área.  
 > Copien en el chat  
-> Usa la skill moe-construir-playbook para construir el playbook del área en la que trabajo; pregúntame primero cuál es. Usa como ejemplo la tarea que repito cada semana, que te voy a contar. Respeta las reglas de la casa MOE y entrégame el playbook como archivo.md listo para agregar al plugin.  
+> Ayúdame a construir el playbook de mi área en la MOE. Entrevístame en globos, una pregunta por vez: qué hace la entidad y qué hace mi área, cuántas personas trabajan en ella, qué hago yo y cómo lo hago paso a paso, qué producimos cada semana, quién revisa y autoriza, qué datos nunca pueden entrar y qué errores no se pueden repetir. Con eso escribe las reglas de la casa para mi área y entrégamelas como archivo.md, listo para agregar al plugin casa-moe.  
 > La tarea que trajeron hoy se vuelve una regla que la IA cumple siempre.  
-> SUBAN (si no la tienen) · MOE-plugins › casa-moe › skills › moe-construir-playbook  
 
-**Lo que dices:** Ahora cada área construye el suyo. ¿Se acuerdan de la tarea? Una tarea que repiten cada semana. Esa es la materia prima. Peguen el prompt: la skill les hace siete preguntas, una por una: qué produce el área, qué datos nunca entran, qué fuentes valen, qué palabras están prohibidas, cómo se entrega, quién autoriza y qué errores no se pueden repetir. Esa última es oro: es la memoria del área. Al final les entrega el playbook en un archivo, listo para meterlo en la casa.
+**Lo que dices:** Ahora cada área construye el suyo. El prompt le pide a Claude que los entreviste en globos, como en la fórmula: qué hace la entidad y qué hace su área, cuántos trabajan, qué hacen ustedes y cómo lo hacen, qué producen cada semana, quién revisa y autoriza, qué datos nunca entran y qué errores no se pueden repetir. Esa última es oro: es la memoria del área. Usen la tarea que trajeron. Al final les entrega el playbook en un archivo, listo para meterlo en la casa. Quien tenga instalada la casa verá que se activa sola la skill moe-construir-playbook.
 
-### Diapositiva 9 · Un agente que encadena skills · 9:39 (8 min)
+### Diapositiva 11 · Un agente que encadena skills · 9:43 (8 min)
 
 `[PANTALLA]`
 
@@ -208,7 +239,7 @@
 
 **Lo que dices:** Si la skill es una habitación, el agente es la persona que recorre varias habitaciones en orden. Miren el analista de alertas: tiene un nombre, una descripción que dice cuándo usarlo y una lista de skills. Entrevista, normativa, alerta y auditoría: el mismo recorrido del caso en vivo 1, pero ahora lo hace un solo agente, y en un contexto limpio. Peguen el prompt para crear el de comunicaciones: redacta el boletín, lo audita y lo entrega. Fíjense que yo no escribo código: le pido el plano, lo leo y lo autorizo.
 
-### Diapositiva 10 · Una carpeta que contiene la casa entera · 9:47 (6 min)
+### Diapositiva 12 · Una carpeta que contiene la casa entera · 9:51 (6 min)
 
 `[PANTALLA]`
 
@@ -224,9 +255,9 @@
 
 ---
 
-## LA MISMA CASA PARA TODOS · ONEDRIVE, CLAUDE CODE Y TRAZABILIDAD · 9:53 – 10:16
+## LA MISMA CASA PARA TODOS · ONEDRIVE, CLAUDE CODE Y TRAZABILIDAD · 9:57 – 10:20
 
-### Diapositiva 11 · Instalen la casa desde OneDrive · 9:53 (10 min)
+### Diapositiva 13 · Instalen la casa desde OneDrive · 9:57 (10 min)
 
 `[PANTALLA]`
 
@@ -249,7 +280,7 @@
 
 **Lo que dices:** La receta más importante de hoy. Paso 1: copien la carpeta MOE-plugins a su OneDrive. Esta es la clave: la casa vive en un lugar que el equipo ya usa y que la organización ya gobierna. Paso 2 y 3: en Claude Code peguen el prompt; Claude busca la carpeta en su OneDrive. Si no la encuentra, copian la ruta con clic derecho y se la pegan. Quien prefiera escribir los comandos, están en el recuadro: agregar el estante e instalar. Paso 4: reinicien y miren /plugin. Y paso 5, lo que hace que esto escale: cuando yo actualice la casa en OneDrive, cada uno escribe update y todos quedan con la misma versión. Nadie tiene una versión vieja del auditor en su computador.
 
-### Diapositiva 12 · Todos corren el mismo caso, con la misma casa · 10:03 (7 min)
+### Diapositiva 14 · Todos corren el mismo caso, con la misma casa · 10:07 (7 min)
 
 `[PANTALLA]`
 
@@ -270,7 +301,7 @@
 
 **Lo que dices:** Ahora la prueba de que es una casa y no un montón de chats. Todos, con el mismo plugin, le pasan el mismo caso al mismo agente. Al final comparen con la persona de al lado. El contenido puede variar, pero las reglas son las mismas: borrador, semáforo, fuentes oficiales, la misma carpeta y la misma estructura. Esa es la diferencia entre una organización que usa IA y un grupo de personas que usan IA.
 
-### Diapositiva 13 · El tablero: qué se usa, quién lo usa, cuánto libera · 10:10 (6 min)
+### Diapositiva 15 · El tablero: qué se usa, quién lo usa, cuánto libera · 10:14 (6 min)
 
 `[PANTALLA]`
 
@@ -286,13 +317,13 @@
 
 ---
 
-## NAVEGADOR, VOLUMEN Y CODEX · 10:16 – 10:48
+## NAVEGADOR, VOLUMEN Y CODEX · 10:20 – 10:48
 
-### Diapositiva 14 · Cuando el trabajo está en una página web · 10:16 (8 min)
+### Diapositiva 16 · Cuando el trabajo está en una página web · 10:20 (6 min)
 
 `[PANTALLA]`
 
-> Navegador · Claude en Chrome y ChatGPT · 8 minutos  
+> Navegador · Claude en Chrome y ChatGPT · 6 minutos  
 > Cuando el trabajo está en una página web  
 > 1  
 > Instalen la extensión Claude en Chrome (Chrome Web Store) e inicien sesión.  
@@ -312,7 +343,7 @@
 
 **Lo que dices:** Hay trabajo que no está en un archivo sino en una página web: un calendario, un buscador de proyectos de ley, una relatoría. Para eso está el navegador. Claude en Chrome es una extensión: lee la pestaña que tienen abierta y trabaja sobre ella. ChatGPT tiene su modo agente, que navega por su cuenta. Las reglas son las mismas: no inicia sesión, no llena formularios y ustedes lo pueden detener. Úsenlo para cosas puntuales, de una o pocas páginas.
 
-### Diapositiva 15 · Cuando son cien páginas, no una · 10:24 (6 min)
+### Diapositiva 17 · Cuando son cien páginas, no una · 10:26 (6 min)
 
 `[PANTALLA]`
 
@@ -333,7 +364,7 @@
 
 **Lo que dices:** Y cuando no es una página sino cien, abro Claude Code con Chrome. La diferencia: Claude Code trabaja en su carpeta, guarda el resultado en un Excel y puede recorrer muchas páginas sin que yo esté pegando enlaces. La regla para recordar: pocas páginas, la extensión; muchas páginas y un archivo de salida, Claude Code con Chrome. Quien no lo tenga, siga en pantalla.
 
-### Diapositiva 16 · Creen una skill en Codex y llévenla a la casa · 10:30 (10 min)
+### Diapositiva 18 · Creen una skill en Codex y llévenla a la casa · 10:32 (10 min)
 
 `[PANTALLA]`
 
@@ -356,11 +387,11 @@
 
 **Lo que dices:** Ahora algo de otro nivel. Vamos a Codex, el agente de OpenAI, y repetimos la creación de skills, pero con su propio creador: $skill-creator. Le pedimos el boletín semanal. Codex pregunta, construye la skill y la prueba con los insumos. Y aquí viene lo interesante: las skills son un estándar abierto. Copio esa carpeta a la casa MOE, subo la versión, y todo el equipo la recibe con un update. La herramienta da igual: el método es de ustedes.
 
-### Diapositiva 17 · Un prompt que construye una casa entera · 10:40 (8 min)
+### Diapositiva 19 · Un prompt que construye una casa entera · 10:42 (6 min)
 
 `[PANTALLA]`
 
-> El prompt completo · Claude Code · 8 minutos  
+> El prompt completo · Claude Code · 6 minutos  
 > Un prompt que construye una casa entera  
 > Vas a construir la casa de IA del área de comunicaciones de la MOE como un plugin de Claude Code llamado casa-comunicaciones. 1) Entrevístame con cinco preguntas, una por una, sobre lo que produce el área cada semana, quién revisa y qué errores no se pueden repetir. 2) Escribe el playbook en playbook/reglas.md con semáforo de datos, fuentes oficiales, neutralidad, control humano y bitácora de uso. 3) Crea cuatro skills: monitoreo de medios, boletín semanal, respuesta a prensa y auditor de semáforo. 4) Crea dos agentes: uno que encadene monitoreo y boletín, y otro que encadene respuesta a prensa y auditor. 5) Crea una puerta que recorra todo pidiendo autorización en cada paso. 6) Crea el marketplace.json para compartirlo desde OneDrive y valida el plugin. 7) Prueba el boletín con insumos_ficticios/04_reportes. Muéstrame el plano completo antes de crear cualquier archivo y no uses datos reales.  
 > Lo que hoy hicimos en dos horas, en un solo encargo: entrevista, playbook, skills, agentes, puerta y plugin.  
@@ -372,7 +403,7 @@
 
 ## HACIA DÓNDE VAMOS Y CIERRE · 10:48 – 11:00
 
-### Diapositiva 18 · Las organizaciones que perduran no usan IA aislada: construyen un cerebro · 10:48 (4 min)
+### Diapositiva 20 · Las organizaciones que perduran no usan IA aislada: construyen un cerebro · 10:48 (4 min)
 
 `[PANTALLA]`
 
@@ -387,7 +418,7 @@
 
 **Lo que dices:** Les quiero dejar una idea. Las organizaciones que van a perdurar no son las que usan IA de forma aislada, ni las que miden el retorno persona por persona. Son las que construyen un cerebro organizacional. El primer nivel es el uso aislado: cada quien con su chat, y cuando esa persona se va, el conocimiento se va con ella. El segundo es la casa, lo que hicimos hoy: un plugin con reglas, que todos instalan igual. Y el tercero es el cerebro: cada línea de trabajo de la organización migrada a su propia casa, conectadas entre sí, con versiones, con métricas y con gobierno.
 
-### Diapositiva 19 · Un repositorio donde todo queda, en tiempo real · 10:52 (3 min)
+### Diapositiva 21 · Un repositorio donde todo queda, en tiempo real · 10:52 (3 min)
 
 `[PANTALLA]`
 
@@ -405,7 +436,7 @@
 
 **Lo que dices:** Así se ve por dentro. *(Muestra tu GitHub en vivo.)* Este es mi cerebro: un repositorio en GitHub, el gato con superpoderes, donde vive cada casa, cada regla y cada skill, con su historia. Cuando alguien cambia una regla, el cambio le llega a todo el equipo y queda registrado quién lo hizo y por qué. Encima, las métricas: qué se usa, qué no y cuántas horas libera. Y la gobernanza: quién autorizó qué, que es justo la evidencia que pide la ISO 42001. Esto no se aprende en dos horas; se construye área por área, con cada equipo. Es lo que hacemos en IA Legal Studio.
 
-### Diapositiva 20 · ¿Qué línea de trabajo de la MOE migraría primero a su casa? · 10:55 (5 min)
+### Diapositiva 22 · ¿Qué línea de trabajo de la MOE migraría primero a su casa? · 10:55 (5 min)
 
 `[PANTALLA]`
 

@@ -11,58 +11,74 @@ Hoy las skills del lunes se vuelven una casa: el playbook (las reglas), los agen
 
 | Hora | Bloque | Qué hacemos |
 |---|---|---|
-| 9:04 | Lo que ya tienen | Las skills del lunes, corriendo en dos casos en vivo |
-| 9:29 | El playbook | Las reglas de su área, escritas para la IA |
-| 9:39 | Agentes | Un agente que encadena skills |
-| 9:47 | El plugin | Skills + agentes + playbook en una carpeta, en OneDrive |
-| 9:53 | Todos igual | Cada uno lo instala en Claude Code y corre el mismo caso |
-| 10:10 | Trazabilidad | El tablero: quién usa qué y cuántas horas libera |
-| 10:16 | Navegador y volumen | Claude en Chrome, el agente de ChatGPT y Claude Code con Chrome |
-| 10:30 | Codex | La misma skill en otro mundo y el prompt que arma una casa entera |
+| 9:04 | La fórmula | Hablar, entrevista en globos, pasos, ejecución, revisión y skill; luego dos casos en vivo |
+| 9:33 | El playbook | Las reglas de su área, escritas para la IA |
+| 9:43 | Agentes | Un agente que encadena skills |
+| 9:51 | El plugin | Skills + agentes + playbook en una carpeta, en OneDrive |
+| 9:57 | Todos igual | Cada uno lo instala en Claude Code y corre el mismo caso |
+| 10:14 | Trazabilidad | El tablero: quién usa qué y cuántas horas libera |
+| 10:20 | Navegador y volumen | Claude en Chrome, el agente de ChatGPT y Claude Code con Chrome |
+| 10:32 | Codex | La misma skill en otro mundo y el prompt que arma una casa entera |
 | 10:48 | Hacia dónde vamos | El cerebro organizacional |
 
 
 ## Las habitaciones que construimos el lunes
 
-*Lo que ya tienen · 5 minutos*
+*Lo que ya tienen · 3 minutos*
 
 - **Construidas en clase** moe-entrevista-caso-electoral · moe-normativa-contenidos-manipulados · moe-alerta-neutral · moe-borrador-correo-coordinacion · moe-radar-investigador
 - **Del kit** moe-investigador · moe-investigacion-profunda · moe-redactor · moe-auditor · moe-entregable · moe-pendientes-del-dia · moe-monitor-legislativo · moe-depurador-bases
 - **Nuevas hoy** moe-flujo (la puerta) · moe-construir-playbook · moe-tablero-trazabilidad · y cinco agentes que las encadenan
 
-## Tres skills, una detrás de otra
+## La fórmula, en seis pasos
 
-*Caso en vivo 1 · Claude · Skills en cadena · 7 minutos*
+*La técnica mejor guardada · 5 minutos*
 
-**Paso a paso**
-
-1. Chat nuevo en Claude, con la cuenta de trabajo.
-2. Peguen el prompt de abajo.
-3. Prendan el micrófono y cuenten el caso de la siguiente diapositiva.
-4. Respondan las preguntas de la entrevista.
-5. Autoricen cada skill: normativa y después alerta.
-
-**Archivos**
-
-- nada que adjuntar: el caso se cuenta con la voz (siguiente diapositiva).
-
-**Copien en el chat**
-
-```
-Tengo un caso nuevo. Usa la skill moe-entrevista-caso-electoral para entenderlo; cuando termine la entrevista, aplica moe-normativa-contenidos-manipulados y después moe-alerta-neutral. Antes de cada skill dime qué vas a hacer y pídeme autorización. No afirmes si el contenido es auténtico o falso y no nombres candidaturas.
-```
-
-Una entrevista, un mapa normativo y una alerta neutral: tres habitaciones en fila.
-
+- **1 · Hablen** Cuenten el caso con el micrófono, como a un colega.
+- **2 · Entrevista en globos** Que la IA pregunte, una por una, con opciones para tocar.
+- **3 · Diseño de pasos** Que proponga la cadena de pasos (o de prompts) antes de hacer nada.
+- **4 · Ejecución** Que corra paso por paso y pida autorización en cada uno.
+- **5 · Revisión** Ustedes revisan cada entregable intermedio, no solo el final.
+- **6 · Skill** Cuando el resultado sale perfecto: «Convierte este chat en una skill».
 
 ## El video de los formularios del Municipio B
 
-*Caso en vivo 1 · El caso para contar en voz alta (ficticio) · 5 minutos*
+*Caso en vivo 1 · El caso (ficticio) · 3 minutos*
 
 > Soy analista de la regional de la MOE. Anoche, durante los escrutinios de una elección atípica en el Municipio B, empezó a circular un video de 25 segundos en el que, supuestamente, un jurado de votación tacha y reescribe cifras en un formulario E-14. El preconteo da una diferencia de 312 votos entre las dos primeras candidaturas. Una de las campañas dice que el video prueba un fraude y ya anunció reclamaciones; la otra dice que el video es de otra elección y que lo editaron con inteligencia artificial. Un perito contratado por una de las campañas dice que el video "no presenta signos de edición", pero no explica su método. Tres observadores de nuestra red estuvieron en esa comisión escrutadora y reportaron tensión, pero no vieron el momento del video.
 >
 > Mi coordinadora necesita antes de mañana a las 8:00 qué dice la norma sobre reclamaciones y escrutinios, si la MOE se pronuncia y cómo, sin tomar partido. Tengo el video, el informe del perito, las actas de la comisión y los reportes de los observadores.
 >
+
+## Cuenten el caso y miren el flujo correr
+
+*Caso en vivo 1 · Claude · Las skills se activan solas · 7 minutos*
+
+**Paso a paso**
+
+1. Chat nuevo en Claude, con las skills del kit activas.
+2. Peguen el prompt y cuenten por voz el caso del Municipio B.
+3. Miren qué skill anuncia Claude en cada paso: investigador, redactor, auditor, entregable.
+4. Revisen cada entregable intermedio antes de autorizar el siguiente.
+5. Descarguen el Word final y abran los comentarios al margen.
+
+**Copien en el chat**
+
+```
+Te voy a contar por voz un caso de la regional. Necesito tres cosas para mi coordinadora: qué dicen las normas oficiales sobre reclamaciones y escrutinios, un borrador de pronunciamiento neutral de la MOE y la revisión de ese borrador afirmación por afirmación. Entrégame al final un Word marcado BORRADOR con las observaciones de la revisión como comentarios al margen. Muéstrame cada resultado intermedio y espera mi autorización antes de seguir.
+```
+
+El prompt no nombra ninguna skill: Claude reconoce las tareas y las activa sola.
+
+
+## Los entregables intermedios se revisan, no solo el final
+
+*Caso en vivo 1 · Lo que siempre se revisa · 3 minutos*
+
+- **1 · Ficha de investigación** ¿Abrió cada fuente? ¿Es oficial? ¿La norma está vigente? ¿Dice «propone» un proyecto de ley?
+- **2 · Borrador** ¿Es neutral? ¿Afirma autenticidad o fraude? ¿Nombra candidaturas o expone observadores?
+- **3 · Semáforo** ¿Quedan rojos? ¿Los amarillos tienen razón? ¿Coincide cada afirmación con su fuente?
+- **4 · Word con comentarios** Cada comentario al margen dice qué cambiar y por qué. BORRADOR hasta que una persona apruebe.
 
 ## Dos habitaciones más, con sus archivos
 
@@ -92,16 +108,12 @@ Usa la skill moe-monitor-legislativo para comparar las dos versiones adjuntas de
 ```
 
 
-## El reglamento de la casa, escrito para la IA
+## El playbook dice cómo trabaja la entidad; la skill, cómo se hace una tarea
 
 *El playbook · 4 minutos*
 
-- **R1 · Semáforo** Qué datos nunca entran, cuáles solo seudonimizados y cuáles son verdes.
-- **R2 · Fuentes** Solo oficiales, abiertas antes de citarlas; sin fuente, no se usa.
-- **R3 · Neutralidad** No calificar, no atribuir, no afirmar autenticidad sin verificación.
-- **R4 · Control humano** Todo en BORRADOR; nada se envía a terceros; solo borradores.
-- **R5 · Trazabilidad** Carpeta por caso: investigación, borradores, auditoría, entregables.
-- **R6 · Bitácora** Una línea por cada skill que corre: alimenta el tablero de uso.
+- **Playbook · uno por entidad o por área** Quiénes somos, qué hacemos, cuántos somos, quién hace qué, cómo lo hacemos y las reglas que nunca se rompen. Todas las skills lo leen antes de trabajar; si una instrucción choca con él, gana el playbook.
+- **Skill · una por tarea** Cómo se hace una tarea concreta, paso a paso: investigar, redactar, auditar, entregar. Se activa sola cuando reconoce la tarea. Una casa tiene muchas.
 
 ## Construyan el playbook de su área
 
@@ -109,20 +121,16 @@ Usa la skill moe-monitor-legislativo para comparar las dos versiones adjuntas de
 
 **Paso a paso**
 
-1. Chat nuevo en Claude (la skill moe-construir-playbook ya está subida).
+1. Chat nuevo en Claude.
 2. Peguen el prompt de abajo.
-3. Respondan la entrevista con la tarea que trajeron.
+3. Respondan la entrevista en globos; usen la tarea que trajeron.
 4. Revisen el borrador del playbook y autoricen.
 5. Descarguen el archivo: es el playbook de su área.
-
-**Archivos**
-
-- SUBAN (si no la tienen) · MOE-plugins › casa-moe › skills › moe-construir-playbook
 
 **Copien en el chat**
 
 ```
-Usa la skill moe-construir-playbook para construir el playbook del área en la que trabajo; pregúntame primero cuál es. Usa como ejemplo la tarea que repito cada semana, que te voy a contar. Respeta las reglas de la casa MOE y entrégame el playbook como archivo .md listo para agregar al plugin.
+Ayúdame a construir el playbook de mi área en la MOE. Entrevístame en globos, una pregunta por vez: qué hace la entidad y qué hace mi área, cuántas personas trabajan en ella, qué hago yo y cómo lo hago paso a paso, qué producimos cada semana, quién revisa y autoriza, qué datos nunca pueden entrar y qué errores no se pueden repetir. Con eso escribe las reglas de la casa para mi área y entrégamelas como archivo .md, listo para agregar al plugin casa-moe.
 ```
 
 La tarea que trajeron hoy se vuelve una regla que la IA cumple siempre.
@@ -245,7 +253,7 @@ La bitácora no guarda el contenido de los casos: solo quién, qué skill, cuán
 
 ## Cuando el trabajo está en una página web
 
-*Navegador · Claude en Chrome y ChatGPT · 8 minutos*
+*Navegador · Claude en Chrome y ChatGPT · 6 minutos*
 
 **Paso a paso**
 
@@ -321,7 +329,7 @@ Una skill es un estándar abierto: la que hace Codex la usa Claude, y viceversa.
 
 ## Un prompt que construye una casa entera
 
-*El prompt completo · Claude Code · 8 minutos*
+*El prompt completo · Claude Code · 6 minutos*
 
 
 ## Las organizaciones que perduran no usan IA aislada: construyen un cerebro
