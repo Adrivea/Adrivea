@@ -234,7 +234,7 @@ button.hero{background:var(--acc);border-color:var(--acc);color:#1a1408;font-siz
 <li>Dante Alighieri, <i>Commedia</i>, texto crítico de Giorgio Petrocchi.</li>
 <li>Traducciones al español de Bartolomé Mitre y de Ángel Crespo.</li>
 <li>Dante, <i>Vida nueva</i> (sobre Beatriz) y la <i>Epístola a Cangrande</i> (sobre el título y el sentido alegórico, de autoría discutida).</li>
-<li>Giovanni Boccaccio, <i>Trattatello in laude di Dante</i>.</li><li>Narración del modo película: voz sintética provisional generada con Piper (voz <i>es_mls_10246</i>, licencia CC BY 4.0, del corpus Multilingual LibriSpeech). Para el video final conviene una voz humana.</li></ul></div>
+<li>Giovanni Boccaccio, <i>Trattatello in laude di Dante</i>.</li><li>Narración del modo película: voz sintética generada con Kokoro (modelo abierto, licencia Apache 2.0), voz en español «Dora». Para el video final se puede reemplazar por una voz humana.</li></ul></div>
 <div class="card"><h3>La magia del número 3</h3><p>Dante construyó todo con el 3, número de la Trinidad: tres cánticas de 33 cantos, tercetos encadenados, tres fieras, tres guías, Lucifer con tres caras, nueve (3 × 3) círculos, terrazas más dos zonas, y nueve cielos. Y cada cántica termina con la misma palabra: <i>stelle</i>, estrellas.</p></div>
 </div>
 </section>
@@ -464,10 +464,10 @@ const cine=document.getElementById('cine'),stage=document.getElementById('stage'
 stage.innerHTML=[...deck.querySelectorAll('.fig svg')].map(s=>`<div class="layer"><div class="kbw">${s.outerHTML}</div></div>`).join('');
 prog.innerHTML=S.map(()=>'<i><b></b></i>').join('');
 const layers=[...stage.children],segs=[...prog.querySelectorAll('b')];
-const DUR=Object.values({"1": 24.88, "2": 23.72, "3": 25.38, "4": 23.62, "5": 31.86, "6": 30.67, "7": 35.6, "8": 35.35, "9": 41.72, "10": 44.32, "11": 31.21, "12": 31.97, "13": 51.19});
+const DUR=Object.values({"1": 15.99, "2": 17.84, "3": 14.32, "4": 14.37, "5": 16.09, "6": 17.97, "7": 26.67, "8": 17.87, "9": 23.85, "10": 24.24, "11": 20.04, "12": 18.63, "13": 26.12});
 const aud=document.getElementById('aud'),cmsg=document.getElementById('cmsg');
 const textOf=i=>(S[i].m||S[i].n)+(S[i].learn?' '+S[i].learn.join(' '):'');
-const durOf=i=>(DUR[i]+1.4)*1000;
+const durOf=i=>(DUR[i]+2.2)*1000;
 let ci=0,playing=false,sound=true,t0=0,el=0,dur=10000,raf=0,ended=false,anims=[],tickFx=null;
 const hush=()=>{try{aud.pause()}catch(e){}};
 const say=i=>{try{aud.muted=!sound;const pr=aud.play();if(pr&&pr.catch)pr.then(()=>{cmsg.textContent=''}).catch(()=>{if(sound)cmsg.textContent='Si no escuchas la voz, toca Pausa y luego Reproducir.'})}catch(e){}};
