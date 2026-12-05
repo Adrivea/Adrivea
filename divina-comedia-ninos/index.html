@@ -101,6 +101,35 @@ td:first-child{font-weight:800;width:9em}
 .sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:2px;vertical-align:-1px}
 @media (max-width:860px){.slide{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.fig{border-radius:14px}.n{font-size:18px}.top .tools{width:100%}.top .tools button{flex:1}}
+button.hero{background:var(--acc);border-color:var(--acc);color:#1a1408;font-size:16px}
+.playbig{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);min-height:56px;padding:0 26px;font-size:18px;background:#f0c04a;color:#1a1408;border:0;box-shadow:0 6px 24px #0007;white-space:nowrap}
+.playbig:hover{background:#ffd566}
+.cine{position:fixed;inset:0;z-index:50;background:#0d0c12;color:#f6f1e4;display:none;flex-direction:column}
+.cine.open{display:flex}
+.cbar{display:flex;align-items:center;gap:12px;padding:12px max(16px,3vw) 8px}
+.ct{flex:1}
+.ct span{font:600 14px Fredoka,sans-serif;color:#f0c04a}
+.cbar h2{font-size:clamp(20px,2.6vw,30px);line-height:1.1}
+.cstate{font-size:14px;font-weight:800;opacity:.85;white-space:nowrap}
+.cstate.live{color:#ff6b5a}
+.stagew{flex:1;min-height:0;display:grid;place-items:center;padding:0 16px}
+.stage{position:relative;width:min(100%,calc((100dvh - 290px)*16/9));aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000}
+.layer{position:absolute;inset:0;opacity:0;transition:opacity 1s}
+.layer.show{opacity:1}
+.kbw{width:100%;height:100%;transform-origin:50% 60%}
+.kbw svg{width:100%;height:100%;display:block}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.09)}}
+.stage.paused .kbw,.stage.paused *{animation-play-state:paused!important}
+.cap{max-width:920px;width:100%;margin:0 auto;padding:12px 18px 6px;font-size:clamp(17px,2vw,21px);line-height:1.5;min-height:5.6em}
+.cap.in{animation:capin .8s ease-out}
+@keyframes capin{from{opacity:0;transform:translateY(8px)}}
+.prog{display:flex;gap:4px;padding:4px 16px;max-width:920px;margin:0 auto;width:100%;cursor:pointer}
+.prog i{flex:1;height:6px;border-radius:3px;background:#ffffff2e;overflow:hidden}
+.prog b{display:block;height:100%;width:0;background:#f0c04a}
+.ctr{display:flex;justify-content:center;gap:10px;padding:10px 16px 18px;flex-wrap:wrap}
+.cine button{color:#f6f1e4;border-color:#ffffff40;background:#ffffff14}
+.cine button.big{background:#f0c04a;color:#1a1408;border-color:#f0c04a;min-width:150px;font-size:17px}
+@media (max-width:600px){.stagew{flex:none;padding-top:8px}.cap{flex:1}.cstate{display:none}.stage{border-radius:10px}.cap{font-size:16px}.ctr button{padding:0 12px}}
 </style>
 </head>
 <body data-ch="pro">
@@ -149,11 +178,19 @@ td:first-child{font-weight:800;width:9em}
 
 <header class="top">
 <div><h1>La Divina Comedia contada a los niños</h1><p>Primera entrega: un cuento ilustrado en 13 escenas, pensado como base del video.</p></div>
-<div class="tools"><button id="read" aria-pressed="false">Leer en voz alta</button><button id="movie" aria-pressed="false">Modo película</button></div>
+<div class="tools"><button id="watch" class="hero">▶ Ver la película</button><button id="story">Modo cuento</button></div>
 </header>
 <nav class="chips" id="chips" aria-label="Capítulos"></nav>
 <main class="deck" id="deck" tabindex="-1"></main>
 <div class="bar"><button id="prev" aria-label="Escena anterior">Anterior</button><div class="dots" id="dots"></div><span class="count" id="count">1 / 13</span><button id="next" aria-label="Escena siguiente">Siguiente</button></div>
+
+<div class="cine" id="cine" role="dialog" aria-modal="true" aria-label="Película de la Divina Comedia">
+<div class="cbar"><div class="ct"><span id="cnum">Escena 1 de 13</span><h2 id="ctit"></h2></div><span id="cstate" class="cstate"></span><button id="cclose" aria-label="Cerrar">✕ Cerrar</button></div>
+<div class="stagew"><div class="stage" id="stage"></div></div>
+<p class="cap" id="cap" aria-live="polite"></p>
+<div class="prog" id="prog" title="Toca una barra para saltar a esa escena"></div>
+<div class="ctr"><button id="cprev">◀ Anterior</button><button id="cplay" class="big">▶ Reproducir</button><button id="cnext">Siguiente ▶</button><button id="csound" aria-pressed="true">Voz: sí</button></div>
+</div>
 
 <section class="research" id="ficha">
 <h2>Ficha de investigación para quien hace el cuento</h2>
@@ -388,7 +425,7 @@ ${ch('virgilio',318,306,128)}${ch('dante',400,304,122,'bob')}${ch('beatriz',482,
 const deck=document.getElementById('deck'),dots=document.getElementById('dots'),chips=document.getElementById('chips');
 const selState={inf:0,pur:-1,par:3};
 const pickHTML=k=>{const L={inf:INF,pur:PUR,par:PAR}[k];return`${k=='pur'?`<div class="ps" id="ps">${'PPPPPPP'.split('').map(p=>`<span>${p}</span>`).join('')}<span style="border:0;width:auto;font:700 15px Nunito,sans-serif" id="pst">en la frente de Dante</span></div>`:''}<div class="pick" role="group">${L.map((x,i)=>`<button data-k="${k}" data-i="${i}" aria-pressed="false">${k=='par'?x[0]:(i+1)+'. '+x[1]}</button>`).join('')}</div><div class="det" id="det-${k}" aria-live="polite"></div>`};
-deck.innerHTML=S.map((s,i)=>`<article class="slide" id="esc-${i+1}" aria-label="Escena ${i+1}"><div class="fig"><svg viewBox="0 0 800 450" role="img" aria-label="${s.t}" ${s.list?`data-k="${s.list}"`:''}>${s.svg()}</svg></div><div class="txt"><p class="num">Escena ${i+1} de ${S.length}</p><h2>${s.t}</h2><p class="n">${s.n}</p>${s.learn?`<ul class="learn">${s.learn.map(l=>`<li>${l}</li>`).join('')}</ul>`:''}${s.list?pickHTML(s.list):''}<p class="a"><b>Para quien cuenta el cuento.</b> ${s.a}</p></div></article>`).join('');
+deck.innerHTML=S.map((s,i)=>`<article class="slide" id="esc-${i+1}" aria-label="Escena ${i+1}"><div class="fig"><svg viewBox="0 0 800 450" role="img" aria-label="${s.t}" ${s.list?`data-k="${s.list}"`:''}>${s.svg()}</svg>${i===0?'<button class="playbig">▶ Ver el cuento completo</button>':''}</div><div class="txt"><p class="num">Escena ${i+1} de ${S.length}</p><h2>${s.t}</h2><p class="n">${s.n}</p>${s.learn?`<ul class="learn">${s.learn.map(l=>`<li>${l}</li>`).join('')}</ul>`:''}${s.list?pickHTML(s.list):''}<p class="a"><b>Para quien cuenta el cuento.</b> ${s.a}</p></div></article>`).join('');
 dots.innerHTML=S.map((s,i)=>`<button data-i="${i}" aria-label="Ir a la escena ${i+1}: ${s.t}"></button>`).join('');
 const firsts=[[0,'Inicio'],[2,'El bosque'],[5,'Infierno'],[8,'Purgatorio'],[10,'Paraíso'],[12,'Lo aprendido']];
 chips.innerHTML=firsts.map(([i,l])=>`<button data-i="${i}">${l}</button>`).join('')+`<button data-ficha="1">Ficha para adultos</button>`;
@@ -404,8 +441,7 @@ if(k=='pur'){document.querySelectorAll('#ps span:not(#pst)').forEach((s,n)=>s.cl
 deck.addEventListener('click',e=>{const b=e.target.closest('.pick button');if(b){sel(b.dataset.k,+b.dataset.i);return}const g=e.target.closest('.hit');if(g){sel(g.closest('svg').dataset.k,+g.dataset.i)}});
 sel('inf',0);sel('pur',-1);sel('par',3);
 
-let cur=0,movie=false,timer=0;
-const syn=window.speechSynthesis;
+let cur=0;
 const update=()=>{const i=Math.max(0,Math.min(S.length-1,Math.round(deck.scrollLeft/Math.max(1,deck.clientWidth))));if(i===cur&&deck.dataset.ok)return;deck.dataset.ok=1;cur=i;
 document.body.dataset.ch=S[i].ch;deck.querySelectorAll('.slide').forEach((s,n)=>s.classList.toggle('cur',n===i));
 dots.querySelectorAll('button').forEach((b,n)=>b.setAttribute('aria-current',n===i));document.getElementById('count').textContent=`${i+1} / ${S.length}`;
@@ -413,19 +449,48 @@ document.getElementById('prev').disabled=i===0;document.getElementById('next').d
 let ci=0;firsts.forEach(([s],n)=>{if(i>=s)ci=n});chips.querySelectorAll('button[data-i]').forEach((b,n)=>b.setAttribute('aria-pressed',n===ci))};
 let st=0;deck.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(update,70)});
 const go=(i,instant)=>{i=Math.max(0,Math.min(S.length-1,i));deck.scrollTo({left:i*deck.clientWidth,behavior:instant?'auto':'smooth'});if(instant){deck.dataset.ok='';cur=-1;update()}};
-const plain=i=>{const s=S[i];return(s.t+'. '+s.n+' '+(s.learn||[]).join(' ')).replace(/[«»]/g,'')};
-const stopAll=()=>{clearTimeout(timer);try{syn&&syn.cancel()}catch(e){}};
-const speak=(i,done)=>{try{if(!syn)throw 0;syn.cancel();const u=new SpeechSynthesisUtterance(plain(i));u.lang='es-ES';const v=syn.getVoices().find(v=>/^es/i.test(v.lang));if(v)u.voice=v;u.rate=.95;u.onend=()=>{done&&done()};u.onerror=()=>{};syn.speak(u)}catch(e){if(done)timer=setTimeout(done,11000)}};
-const readBtn=document.getElementById('read'),movBtn=document.getElementById('movie');
-const step=()=>{if(!movie)return;if(cur>=S.length-1){setMovie(false);return}go(cur+1);timer=setTimeout(()=>speak(cur,()=>{timer=setTimeout(step,900)}),900)};
-const setMovie=on=>{movie=on;movBtn.setAttribute('aria-pressed',on);movBtn.textContent=on?'Pausar película':'Modo película';stopAll();if(on)speak(cur,()=>{timer=setTimeout(step,900)})};
-movBtn.onclick=()=>setMovie(!movie);
-readBtn.onclick=()=>{if(movie)setMovie(false);readBtn.setAttribute('aria-pressed','true');speak(cur,()=>readBtn.setAttribute('aria-pressed','false'));setTimeout(()=>{if(!syn)readBtn.setAttribute('aria-pressed','false')},50)};
-document.getElementById('prev').onclick=()=>{stopAll();setMovie(false);go(cur-1)};
-document.getElementById('next').onclick=()=>{stopAll();setMovie(false);go(cur+1)};
-dots.onclick=e=>{const b=e.target.closest('button');if(b){setMovie(false);go(+b.dataset.i)}};
-chips.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.ficha){document.getElementById('ficha').scrollIntoView({behavior:'smooth'});return}setMovie(false);go(+b.dataset.i)};
-document.addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('input,textarea'))return;if(e.key==='ArrowRight'){setMovie(false);go(cur+1)}if(e.key==='ArrowLeft'){setMovie(false);go(cur-1)}});
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+dots.onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)};
+chips.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.ficha){document.getElementById('ficha').scrollIntoView({behavior:'smooth'});return}go(+b.dataset.i)};
+
+/* ---- Cine: modo película (se reproduce solo) y modo cuento (pasas tú las páginas) ---- */
+const cine=document.getElementById('cine'),stage=document.getElementById('stage'),cap=document.getElementById('cap'),ctit=document.getElementById('ctit'),cnum=document.getElementById('cnum'),prog=document.getElementById('prog'),cplay=document.getElementById('cplay'),cstate=document.getElementById('cstate'),csound=document.getElementById('csound');
+stage.innerHTML=[...deck.querySelectorAll('.fig svg')].map(s=>`<div class="layer"><div class="kbw">${s.outerHTML}</div></div>`).join('');
+prog.innerHTML=S.map(()=>'<i><b></b></i>').join('');
+const layers=[...stage.children],segs=[...prog.querySelectorAll('b')];
+const syn=window.speechSynthesis;
+const textOf=i=>S[i].n+(S[i].learn?' '+S[i].learn.join(' '):'');
+const durOf=i=>Math.max(10000,(S[i].t+' '+textOf(i)).split(/\s+/).length/2.2*1000+3000);
+let ci=0,playing=false,sound=true,t0=0,el=0,dur=10000,raf=0,speaking=false,ended=false;
+const hush=()=>{try{syn&&syn.cancel()}catch(e){}speaking=false};
+const say=i=>{hush();if(!sound||!syn)return;try{const u=new SpeechSynthesisUtterance((S[i].t+'. '+textOf(i)).replace(/[«»]/g,''));u.lang='es-ES';const v=syn.getVoices().find(v=>/^es/i.test(v.lang));if(v)u.voice=v;u.rate=.95;u.onstart=()=>{speaking=true};u.onend=u.onerror=()=>{speaking=false};syn.speak(u)}catch(e){}};
+const paint=()=>{segs.forEach((b,n)=>b.style.width=n<ci?'100%':n>ci?'0%':Math.min(100,el/dur*100)+'%')};
+const setState=()=>{cplay.textContent=playing?'❚❚ Pausa':ended?'↻ Ver otra vez':'▶ Reproducir';cplay.setAttribute('aria-label',playing?'Pausar':'Reproducir');cstate.textContent=playing?'● Reproduciendo':ended?'Fin del cuento':'Modo cuento: pasa tú las páginas';cstate.classList.toggle('live',playing);stage.classList.toggle('paused',!playing)};
+const show=i=>{ci=Math.max(0,Math.min(S.length-1,i));el=0;dur=durOf(ci);
+layers.forEach((l,n)=>l.classList.toggle('show',n===ci));const k=layers[ci].firstElementChild;k.style.animation='none';void k.offsetWidth;k.style.animation=`kb ${dur}ms linear forwards`;
+ctit.textContent=S[ci].t;cnum.textContent=`Escena ${ci+1} de ${S.length}`;cap.classList.remove('in');void cap.offsetWidth;cap.textContent=textOf(ci);cap.classList.add('in');
+document.getElementById('cprev').disabled=ci===0;paint()};
+const startScene=i=>{ended=false;show(i);t0=performance.now();if(playing)say(ci);setState()};
+const tick=now=>{if(!playing)return;el=now-t0;paint();
+if(el>=dur&&!(speaking&&el<dur+12000)){if(ci>=S.length-1){playing=false;ended=true;el=dur;paint();hush();setState();return}startScene(ci+1)}
+raf=requestAnimationFrame(tick)};
+const play=()=>{if(ended){ended=false;playing=true;startScene(0)}else{playing=true;t0=performance.now()-el;if(el<300)say(ci);else{try{syn&&syn.resume()}catch(e){}}}setState();cancelAnimationFrame(raf);raf=requestAnimationFrame(tick)};
+const pause=()=>{playing=false;cancelAnimationFrame(raf);try{syn&&syn.pause()}catch(e){}setState()};
+const openCine=(i,auto)=>{cine.classList.add('open');document.documentElement.style.overflow='hidden';try{cine.requestFullscreen&&cine.requestFullscreen().catch(()=>{})}catch(e){}playing=!!auto;startScene(i);cancelAnimationFrame(raf);if(playing)raf=requestAnimationFrame(tick);cplay.focus()};
+const closeCine=()=>{playing=false;cancelAnimationFrame(raf);hush();cine.classList.remove('open');document.documentElement.style.overflow='';try{document.fullscreenElement&&document.exitFullscreen()}catch(e){}go(ci,true)};
+const jump=d=>{const n=ci+d;if(n<0||n>=S.length)return;hush();startScene(n);cancelAnimationFrame(raf);if(playing)raf=requestAnimationFrame(tick)};
+cplay.onclick=()=>playing?pause():play();
+document.getElementById('cprev').onclick=()=>jump(-1);
+document.getElementById('cnext').onclick=()=>{if(ci>=S.length-1){pause();ended=true;setState();return}jump(1)};
+document.getElementById('cclose').onclick=closeCine;
+csound.onclick=()=>{sound=!sound;csound.setAttribute('aria-pressed',sound);csound.textContent=sound?'Voz: sí':'Voz: no';if(!sound)hush();else if(playing)say(ci)};
+prog.onclick=e=>{const i=[...prog.children].indexOf(e.target.closest('i'));if(i>=0){hush();startScene(i);cancelAnimationFrame(raf);if(playing)raf=requestAnimationFrame(tick)}};
+document.getElementById('watch').onclick=()=>openCine(0,true);
+document.getElementById('story').onclick=()=>openCine(Math.max(0,cur),false);
+deck.querySelector('.playbig').onclick=()=>openCine(0,true);
+document.addEventListener('keydown',e=>{if(cine.classList.contains('open')){if(e.key==='ArrowRight'){e.preventDefault();jump(1)}if(e.key==='ArrowLeft'){e.preventDefault();jump(-1)}if(e.key===' '){e.preventDefault();playing?pause():play()}if(e.key==='Escape')closeCine();return}
+if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
 const ro=new ResizeObserver(()=>{deck.scrollLeft=Math.max(0,cur)*deck.clientWidth});ro.observe(deck);
 const start=d=>{go((d&&d.cur)||0,true)};
 window.claude?.hot?.snapshot?.(()=>({cur}));
