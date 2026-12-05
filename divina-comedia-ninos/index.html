@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divina Comedia para niños</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a picture book for children of 6 to 10, warm and full of wonder
+   IDEA an illustrated storybook whose paper changes colour as the trip climbs from night to light
+   PICTURE every page is a large animated 16:9 scene; three pages are maps you can tap (funnel, mountain, heavens)
+   COLOUR forest-night green, ember red, dawn sea-green, paradise gold; one accent per world
+   TYPE Fredoka for titles, Nunito for reading aloud
+   LAYOUT laptop: scene 60% left, words right; phone: title, scene, words, controls */
+:root{--bg:#10241b;--ink:#f4efe1;--acc:#f0c04a;--soft:color-mix(in srgb,var(--ink) 9%,transparent);--line:color-mix(in srgb,var(--ink) 24%,transparent)}
+body[data-ch=inf]{--bg:#2a0c0e;--ink:#fbe8da;--acc:#ff8a3d}
+body[data-ch=pur]{--bg:#dcefe8;--ink:#0e2f35;--acc:#c24a2e}
+body[data-ch=par]{--bg:#fff3d2;--ink:#3a2b05;--acc:#a86f00}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;transition:background-color .9s,color .9s}
+h1,h2,h3{font-family:Fredoka,Nunito,system-ui,sans-serif;font-weight:600;letter-spacing:-.01em;margin:0}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:18px max(4vw,16px) 10px}
+.top h1{font-size:clamp(24px,3vw,32px);line-height:1.05}
+.top p{margin:2px 0 0;font-size:15px;opacity:.85}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+button{font:700 15px/1 Nunito,system-ui,sans-serif;min-height:44px;border-radius:999px;border:2px solid var(--line);background:var(--soft);color:var(--ink);padding:0 16px;cursor:pointer;transition:background-color .2s,border-color .2s}
+button:hover{border-color:var(--acc)}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+button:disabled{opacity:.35;cursor:default}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px max(4vw,16px) 12px;scrollbar-width:none}
+.chips button{flex:none}
+.deck{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.deck::-webkit-scrollbar{display:none}
+.slide{scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start;padding:6px max(4vw,16px,calc((100% - 1300px)/2)) 10px}
+.fig{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;box-shadow:0 0 0 2px var(--line);background:#0002}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.txt h2{font-size:clamp(30px,3.4vw,44px);line-height:1.05;text-wrap:balance;margin-bottom:12px}
+.num{font:600 15px Fredoka,sans-serif;color:var(--acc);margin:0 0 6px}
+.n{font-size:19px;line-height:1.5;margin:0 0 14px;max-width:34em}
+.a{font-size:15px;line-height:1.5;border-top:1px solid var(--line);padding-top:12px;margin:14px 0 0}
+.a b{color:var(--acc)}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.2em,1fr));gap:6px;margin:4px 0 10px}
+.pick button{border-radius:12px;text-align:left;min-height:40px;padding:6px 10px;font-size:14px;line-height:1.2}
+.det{background:var(--soft);border-radius:16px;padding:12px 14px;min-height:118px}
+.det h3{font-size:20px;line-height:1.1;margin-bottom:4px}
+.det p{margin:0;font-size:16px}
+.ps{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px;align-items:center;font-size:15px}
+.ps span{font:600 18px Fredoka,sans-serif;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;border:2px solid var(--acc);color:var(--acc);transition:opacity .4s}
+.ps span.gone{opacity:.18;text-decoration:line-through}
+ul.learn{margin:0 0 6px;padding-left:1.1em;font-size:18px}
+ul.learn li{margin-bottom:6px}
+.bar{display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 16px 26px;flex-wrap:wrap}
+.dots{display:flex;flex-wrap:wrap;justify-content:center}
+.dots button{width:26px;min-height:44px;padding:0;border:0;background:none;display:grid;place-items:center}
+.dots button::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--line);transition:transform .2s,background-color .2s}
+.dots button[aria-current=true]::before{background:var(--acc);transform:scale(1.5)}
+.count{font:600 16px Fredoka,sans-serif;min-width:4.5em;text-align:center;white-space:nowrap}
+.hit{cursor:pointer;transition:opacity .35s}
+svg.sel .hit{opacity:.42}
+svg.sel .hit.on{opacity:1}
+g.hit.on path.b{stroke:#fff;stroke-width:3.5}
+g.pt.on path.b{fill:#f6c64f}
+g.pa.on .arc{stroke-width:7}
+@keyframes bob{50%{transform:translateY(-4px)}}
+@keyframes tw{50%{opacity:.2}}
+@keyframes fl{50%{transform:scaleY(.8)}}
+@keyframes fall{from{transform:translateY(-40px) rotate(0)}to{transform:translateY(500px) rotate(300deg)}}
+@keyframes fade{50%{opacity:.08}}
+@keyframes pulse{50%{opacity:.5}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-8px)}}
+.bob{animation:bob 2.6s ease-in-out infinite;transform-box:fill-box}
+.float{animation:float 4s ease-in-out infinite;transform-box:fill-box}
+.tw{animation:tw 3s ease-in-out infinite}
+.fl{animation:fl .9s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.pet{animation:fall 8s linear infinite;transform-box:fill-box}
+.fade{animation:fade 6s ease-in-out infinite}
+.pulse{animation:pulse 3.4s ease-in-out infinite}
+.spin{animation:spin 120s linear infinite;transform-origin:400px 215px}
+.slide:not(.cur) *{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.research{color-scheme:light dark;background:light-dark(#fffaf0,#17140f);color:light-dark(#1f1a10,#f1e9d8);padding:clamp(28px,4vw,60px) max(4vw,16px,calc((100% - 1240px)/2))}
+:root[data-theme=light] .research{color-scheme:light}
+:root[data-theme=dark] .research{color-scheme:dark}
+.research h2{font-size:clamp(30px,3.4vw,42px);line-height:1.05;margin-bottom:8px}
+.research>p{max-width:62ch;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px}
+.card h3{font-size:22px;margin:0 0 8px}
+.card p,.card li{font-size:16px}
+.card ul,.card ol{padding-left:1.2em;margin:0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td{border-top:1px solid light-dark(#e6dcc6,#3a3326);padding:7px 6px;vertical-align:top}
+td:first-child{font-weight:800;width:9em}
+.cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center}
+.cast svg{width:100%;height:120px}
+.cast b{display:block;font-family:Fredoka,sans-serif;font-size:18px}
+.cast small{font-size:14px;display:block;line-height:1.35}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:2px;vertical-align:-1px}
+@media (max-width:860px){.slide{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.fig{border-radius:14px}.n{font-size:18px}.top .tools{width:100%}.top .tools button{flex:1}}
+</style>
+</head>
+<body data-ch="pro">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="dante" viewBox="0 0 60 110">
+<ellipse cx="30" cy="106" rx="17" ry="3" fill="#000" opacity=".22"/>
+<path d="M15 104 Q17 64 30 54 Q43 64 45 104Z" fill="#c8213a"/>
+<path d="M30 54 Q43 64 45 104 H37 Q37 72 30 54Z" fill="#951429"/>
+<path d="M20 81 H40" stroke="#5c0a18" stroke-width="3"/>
+<rect x="34" y="70" width="11" height="14" rx="1.5" fill="#f4e6c4" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(-12 39 77)"/>
+<circle cx="30" cy="36" r="14" fill="#f7cfa8"/>
+<path d="M14 45 Q9 13 30 11 Q51 13 46 45 Q45 30 39 25 Q30 21 21 25 Q15 30 14 45Z" fill="#c8213a"/>
+<path d="M14 42 Q15 52 22 56 L23 46Z M46 42 Q45 52 38 56 L37 46Z" fill="#a91a31"/>
+<g fill="#4c9a3f"><ellipse cx="17" cy="24" rx="4.5" ry="2" transform="rotate(-50 17 24)"/><ellipse cx="22" cy="18" rx="4.5" ry="2" transform="rotate(-25 22 18)"/><ellipse cx="30" cy="16" rx="4.5" ry="2"/><ellipse cx="38" cy="18" rx="4.5" ry="2" transform="rotate(25 38 18)"/><ellipse cx="43" cy="24" rx="4.5" ry="2" transform="rotate(50 43 24)"/></g>
+<circle cx="24.5" cy="36" r="1.9" fill="#2a1a12"/><circle cx="35.5" cy="36" r="1.9" fill="#2a1a12"/>
+<path d="M30 35 Q35 41 30.5 43" stroke="#c98a66" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+<path d="M26 46 Q30 48.5 34 46" stroke="#9b5a44" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<circle cx="21.5" cy="41" r="2.4" fill="#f2a08a" opacity=".6"/><circle cx="38.5" cy="41" r="2.4" fill="#f2a08a" opacity=".6"/>
+</symbol>
+<symbol id="virgilio" viewBox="0 0 60 110">
+<ellipse cx="30" cy="106" rx="17" ry="3" fill="#000" opacity=".22"/>
+<path d="M14 104 Q16 62 30 52 Q44 62 46 104Z" fill="#4f6db0"/>
+<path d="M30 52 Q44 62 46 104 H38 Q38 70 30 52Z" fill="#364f88"/>
+<path d="M20 60 Q32 74 42 100 L36 102 Q28 78 18 66Z" fill="#eef0f4"/>
+<circle cx="30" cy="35" r="14" fill="#f1c39c"/>
+<path d="M16 34 Q15 18 30 17 Q45 18 44 34 Q40 24 30 24 Q20 24 16 34Z" fill="#c9ccd3"/>
+<path d="M18 38 Q19 57 30 59 Q41 57 42 38 Q37 46 30 46 Q23 46 18 38Z" fill="#f4f5f7"/>
+<g fill="#4c9a3f"><ellipse cx="17" cy="25" rx="4.5" ry="2" transform="rotate(-50 17 25)"/><ellipse cx="22" cy="19" rx="4.5" ry="2" transform="rotate(-25 22 19)"/><ellipse cx="30" cy="17" rx="4.5" ry="2"/><ellipse cx="38" cy="19" rx="4.5" ry="2" transform="rotate(25 38 19)"/><ellipse cx="43" cy="25" rx="4.5" ry="2" transform="rotate(50 43 25)"/></g>
+<circle cx="24.5" cy="34" r="1.9" fill="#2a1a12"/><circle cx="35.5" cy="34" r="1.9" fill="#2a1a12"/>
+<path d="M22 30 h5 M33 30 h5" stroke="#b4b8c2" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M26 45 Q30 47.5 34 45" stroke="#9b5a44" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+</symbol>
+<symbol id="beatriz" viewBox="0 0 60 110">
+<ellipse cx="30" cy="106" rx="17" ry="3" fill="#000" opacity=".2"/>
+<path d="M16 104 Q18 64 30 54 Q42 64 44 104Z" fill="#e2452f"/>
+<path d="M11 104 Q12 60 30 50 Q20 66 21 104Z M49 104 Q48 60 30 50 Q40 66 39 104Z" fill="#2e8b57"/>
+<path d="M14 50 Q10 14 30 13 Q50 14 46 50 Q47 30 40 25 Q30 21 20 25 Q13 30 14 50Z" fill="#fbfbf6"/>
+<circle cx="30" cy="36" r="13.5" fill="#f7d2b0"/>
+<path d="M18 30 Q22 22 30 22 Q38 22 42 30 Q36 26 30 27 Q24 26 18 30Z" fill="#b5652c"/>
+<g fill="#9bbf5a"><ellipse cx="19" cy="22" rx="4" ry="1.8" transform="rotate(-40 19 22)"/><ellipse cx="25" cy="18" rx="4" ry="1.8" transform="rotate(-15 25 18)"/><ellipse cx="32" cy="17" rx="4" ry="1.8" transform="rotate(10 32 17)"/><ellipse cx="39" cy="19" rx="4" ry="1.8" transform="rotate(35 39 19)"/></g>
+<circle cx="25" cy="36" r="1.8" fill="#2a1a12"/><circle cx="35" cy="36" r="1.8" fill="#2a1a12"/>
+<path d="M26 43 Q30 46 34 43" stroke="#b0504a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<circle cx="22" cy="40.5" r="2.3" fill="#f2a08a" opacity=".6"/><circle cx="38" cy="40.5" r="2.3" fill="#f2a08a" opacity=".6"/>
+</symbol>
+</defs></svg>
+
+<header class="top">
+<div><h1>La Divina Comedia contada a los niños</h1><p>Primera entrega: un cuento ilustrado en 13 escenas, pensado como base del video.</p></div>
+<div class="tools"><button id="read" aria-pressed="false">Leer en voz alta</button><button id="movie" aria-pressed="false">Modo película</button></div>
+</header>
+<nav class="chips" id="chips" aria-label="Capítulos"></nav>
+<main class="deck" id="deck" tabindex="-1"></main>
+<div class="bar"><button id="prev" aria-label="Escena anterior">Anterior</button><div class="dots" id="dots"></div><span class="count" id="count">1 / 13</span><button id="next" aria-label="Escena siguiente">Siguiente</button></div>
+
+<section class="research" id="ficha">
+<h2>Ficha de investigación para quien hace el cuento</h2>
+<p>Lo esencial de la obra, qué decidimos suavizar para niños y cómo pasar de este cuento a un video. Las notas “Para quien cuenta el cuento” de cada escena amplían cada punto.</p>
+<div class="grid">
+<div class="card"><h3>Datos clave de la obra</h3><table><tbody>
+<tr><td>Autor</td><td>Dante Alighieri (Florencia 1265, Rávena 1321)</td></tr>
+<tr><td>Escrita</td><td>Hacia 1304–1308 a 1321, durante su exilio</td></tr>
+<tr><td>Título</td><td>Dante la llamó <i>Comedia</i>: empieza mal y termina bien, y está escrita en lengua del pueblo. Boccaccio la llamó “divina”; el adjetivo entra al título en la edición de Venecia de 1555</td></tr>
+<tr><td>Idioma</td><td>Italiano florentino, no latín: ayudó a crear el italiano moderno</td></tr>
+<tr><td>Estructura</td><td>3 cánticas (Infierno, Purgatorio, Paraíso), 1 + 33 + 33 + 33 = 100 cantos, 14.233 versos</td></tr>
+<tr><td>Métrica</td><td>Terza rima, tercetos encadenados ABA BCB CDC, inventados por Dante</td></tr>
+<tr><td>Cuándo ocurre</td><td>Semana Santa del año 1300, el año del primer Jubileo; Dante tiene 35 años. El viaje dura cerca de una semana</td></tr>
+<tr><td>Sentido</td><td>Alegoría del alma que pasa del error (selva) a la luz (Dios) guiada por la razón (Virgilio), la fe (Beatriz) y la contemplación (San Bernardo)</td></tr>
+</tbody></table></div>
+<div class="card"><h3>Personajes para el video</h3>
+<div class="cast">
+<div><svg viewBox="0 0 60 110"><use href="#dante"/></svg><b>Dante</b><small><span class="sw" style="background:#c8213a"></span>Capucha y túnica rojas, corona de laurel y nariz de perfil famosa. El que aprende.</small></div>
+<div><svg viewBox="0 0 60 110"><use href="#virgilio"/></svg><b>Virgilio</b><small><span class="sw" style="background:#4f6db0"></span>Poeta romano de la <i>Eneida</i>, barba blanca. La razón, el maestro paciente.</small></div>
+<div><svg viewBox="0 0 60 110"><use href="#beatriz"/></svg><b>Beatriz</b><small><span class="sw" style="background:#2e8b57"></span>Velo blanco, manto verde, vestido rojo y corona de olivo, como la describe Dante.</small></div>
+</div>
+<p>Otros: Caronte el barquero, Cerbero, Lucifer (dibujarlo más triste que terrorífico), Catón, el ángel de las siete P, San Bernardo y la Virgen María.</p></div>
+<div class="card"><h3>Qué suavizamos para niños de 6 a 10 años</h3><ul>
+<li>Sin sangre ni torturas detalladas: los castigos se cuentan como imágenes-espejo (viento, lluvia, capas pesadas, hielo).</li>
+<li>Fuera los pasajes más duros: el conde Ugolino, los demonios con garfios, Lucifer masticando a Judas, Bruto y Casio.</li>
+<li>Sin nombres de papas y políticos de la época: para un niño son ruido; se pueden reservar para una versión juvenil.</li>
+<li>El Purgatorio se presenta como “un gimnasio para el corazón”: nadie está ahí para siempre.</li>
+<li>El tono religioso se mantiene fiel a la obra, pero la enseñanza final se dice en lenguaje universal: el amor mueve todo.</li></ul></div>
+<div class="card"><h3>Del cuento al video</h3><ol>
+<li>Cada escena es una toma: el dibujo ya está compuesto en 16:9 y la narración escrita cabe en 30 a 50 segundos de voz.</li>
+<li>Duración estimada: unos 8 a 10 minutos con las 13 escenas; o 3 episodios cortos, uno por mundo.</li>
+<li>Las tres escenas interactivas se convierten en recorridos de cámara: bajar el embudo, subir la montaña, atravesar los cielos.</li>
+<li>Siguientes pasos: fijar edad exacta del público, elegir voz narradora, definir música por mundo y pasar los personajes a ilustración final o animación 2D.</li></ol>
+<p>Usa “Modo película” arriba para ver el cuento pasar solo con voz: es el primer animatic.</p></div>
+<div class="card"><h3>Fuentes</h3><ul>
+<li>Dante Alighieri, <i>Commedia</i>, texto crítico de Giorgio Petrocchi.</li>
+<li>Traducciones al español de Bartolomé Mitre y de Ángel Crespo.</li>
+<li>Dante, <i>Vida nueva</i> (sobre Beatriz) y la <i>Epístola a Cangrande</i> (sobre el título y el sentido alegórico, de autoría discutida).</li>
+<li>Giovanni Boccaccio, <i>Trattatello in laude di Dante</i>.</li></ul></div>
+<div class="card"><h3>La magia del número 3</h3><p>Dante construyó todo con el 3, número de la Trinidad: tres cánticas de 33 cantos, tercetos encadenados, tres fieras, tres guías, Lucifer con tres caras, nueve (3 × 3) círculos, terrazas más dos zonas, y nueve cielos. Y cada cántica termina con la misma palabra: <i>stelle</i>, estrellas.</p></div>
+</div>
+</section>
+
+<script>
+{
+const R=seed=>{let s=seed;return()=>(s=s*16807%2147483647)/2147483647};
+const f=n=>n.toFixed(1);
+const ch=(id,x,y,h,c='',st='')=>`<use href="#${id}" x="${f(x-h*.2727)}" y="${f(y-h)}" width="${f(h*.5454)}" height="${h}" class="${c}" ${st}/>`;
+const stars=(n,seed,w,h,col='#fff')=>{const r=R(seed);let o='';for(let i=0;i<n;i++){o+=`<circle cx="${f(r()*w)}" cy="${f(r()*h)}" r="${(r()*1.6+.5).toFixed(2)}" fill="${col}" class="tw" style="animation-delay:${(r()*3).toFixed(2)}s"/>`}return o};
+const tree=(x,y,s,c,t)=>`<g transform="translate(${f(x)} ${y}) scale(${s})"><rect x="-5" y="-60" width="10" height="60" fill="${t}"/><circle cx="0" cy="-80" r="26" fill="${c}"/><circle cx="-19" cy="-62" r="19" fill="${c}"/><circle cx="19" cy="-62" r="19" fill="${c}"/></g>`;
+const forest=(seed,y,s,c,t,n,skip)=>{const r=R(seed);let o='';for(let i=0;i<n;i++){const x=i*(800/n)+r()*40;if(skip&&x>skip[0]&&x<skip[1])continue;o+=tree(x,y+r()*10,s*(.85+r()*.3),c,t)}return o};
+const lg=(id,a,b,x2=0,y2=1)=>`<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
+const rg=(id,a,op=1)=>`<radialGradient id="${id}"><stop offset="0" stop-color="${a}" stop-opacity="${op}"/><stop offset="1" stop-color="${a}" stop-opacity="0"/></radialGradient>`;
+
+const beast=k=>{const c={lonza:'#e9a63c',leone:'#d8a243',lupa:'#8d939c'}[k],d={lonza:'#7a4a12',leone:'#7a4a12',lupa:'#4b5058'}[k],w=k=='lupa';
+let o=`<ellipse cx="0" cy="-1" rx="36" ry="4" fill="#000" opacity=".25"/><path d="M-30 -30 Q-48 -44 -44 -60" stroke="${c}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+if(k=='leone')o+=`<circle cx="-44" cy="-61" r="5" fill="#9a541b"/>`;
+o+=[-24,-13,13,23].map(x=>`<rect x="${x-3}" y="-22" width="7" height="22" rx="3" fill="${c}"/>`).join('');
+o+=`<ellipse cx="0" cy="-30" rx="33" ry="${w?11:15}" fill="${c}"/><path d="M-30 -26 Q0 -14 30 -26" stroke="${d}" stroke-width="2" fill="none" opacity=".35"/>`;
+if(w)o+=`<path d="M-8 -36 v9 M-1 -37 v10 M6 -36 v9" stroke="${d}" stroke-width="1.6" opacity=".6"/>`;
+if(k=='lonza')o+=[[-18,-32],[-6,-37],[8,-30],[20,-35],[-12,-24],[14,-24],[0,-26]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="${d}"/>`).join('');
+if(k=='leone')o+=`<circle cx="32" cy="-44" r="19" fill="#a85a1e"/>`;
+o+=w?`<path d="M26 -52 L28 -67 L35 -54Z M35 -54 L41 -68 L43 -51Z" fill="${c}"/>`:`<circle cx="27" cy="-54" r="4.5" fill="${c}"/><circle cx="41" cy="-55" r="4.5" fill="${c}"/>`;
+o+=`<circle cx="34" cy="-44" r="12" fill="${c}"/><ellipse cx="${w?47:44}" cy="-40" rx="${w?10:6.5}" ry="4.5" fill="${c}"/><circle cx="${w?56:49.5}" cy="-41" r="2.2" fill="#222"/><circle cx="38" cy="-47" r="2.2" fill="#222"/><circle cx="38.7" cy="-47.7" r=".7" fill="#fff"/>`;
+return o};
+
+const INF=[
+['Limbo','Los sabios antiguos','Personas buenas que vivieron antes de Jesús, como Virgilio, Homero y otros sabios. No tienen castigo: solo suspiran, porque extrañan algo que no conocieron.','#f6b04a'],
+['Segundo círculo','Los que se dejaron llevar','Un viento que nunca para los lleva de un lado a otro, igual que en vida los arrastraron sus impulsos. Aquí Dante escucha la historia de Francesca y Paolo.','#f29a3f'],
+['Tercer círculo','Los glotones','Comieron sin medida. Ahora cae sobre ellos una lluvia fría que no se acaba, y los vigila Cerbero, un perro de tres cabezas.','#ec8136'],
+['Cuarto círculo','Tacaños y derrochadores','Unos lo guardaban todo y otros lo gastaban todo. Empujan rocas enormes, chocan y se gritan, sin entenderse nunca.','#e2672f'],
+['Quinto círculo','Los enojados','Se pelean dentro del pantano Estigia. Su propio enojo los dejó atrapados en el barro.','#d44d28'],
+['Sexto círculo','Los que no creían en el alma','Descansan en tumbas encendidas dentro de Dite, una ciudad con murallas que los demonios no querían abrir. Un ángel abre la puerta para Dante.','#c03524'],
+['Séptimo círculo','Los violentos','Hicieron daño a otros, a sí mismos o a la naturaleza. Hay un río hirviente vigilado por centauros, un bosque triste y un desierto donde llueven chispas.','#9e2220'],
+['Octavo círculo','Los tramposos','Diez fosas para los que engañaron. Los hipócritas llevan capas doradas por fuera y de plomo por dentro: brillan, pero pesan muchísimo.','#6e1620'],
+['Noveno círculo','Los traidores','Abajo del todo no hay fuego, sino un lago congelado: el Cocito. En el centro está Lucifer, un gigante con tres caras que, al mover sus alas, lo congela todo.','#a9d8ee']];
+const PUR=[
+['Primera terraza','Los orgullosos','Caminan cargando piedras pesadas que los obligan a mirar hacia abajo. Así aprenden a ser humildes.'],
+['Segunda terraza','Los envidiosos','Tienen los ojos cerrados y se apoyan unos en otros. Aprenden a no mirar con malos ojos lo que tienen los demás.'],
+['Tercera terraza','Los enojados','Caminan dentro de un humo espeso. El enojo nubla la vista; aquí aprenden a calmarse.'],
+['Cuarta terraza','Los perezosos','¡Corren sin parar! Los que no hacían nada practican tener ganas y energía.'],
+['Quinta terraza','Los avaros','Están acostados mirando al suelo, porque solo miraban el dinero. Aprenden a mirar hacia arriba.'],
+['Sexta terraza','Los glotones','Pasan junto a árboles llenos de frutas que no pueden alcanzar. Aprenden a controlarse.'],
+['Séptima terraza','Los que amaron mal','Atraviesan un muro de fuego que limpia. Hasta Dante tiene que cruzarlo, y se anima pensando en Beatriz.']];
+const PAR=[
+['Luna','Promesas a medias','Almas que no cumplieron del todo sus promesas. Brillan suavecito, como la Luna.','#aab4c7'],
+['Mercurio','Buenos, pero con ganas de fama','Hicieron el bien, aunque también querían ser recordados. Aquí habla el emperador Justiniano.','#8aa3bb'],
+['Venus','Los que amaron mucho','Almas que amaron con fuerza y aprendieron a amar bien.','#e88fb2'],
+['Sol','Los sabios','Santo Tomás de Aquino y otros sabios bailan formando coronas de luz.','#f0a800'],
+['Marte','Los valientes','Forman una cruz de luz. Aquí Dante conoce a su tatarabuelo Cacciaguida, que le anuncia el exilio.','#d9482c'],
+['Júpiter','Los justos','Miles de luces forman un águila gigante que habla con una sola voz.','#d99a52'],
+['Saturno','Los que rezaban en silencio','Una escalera de oro sube tan alto que no se le ve el final.','#b48a46'],
+['Estrellas fijas','El gran examen','Pedro, Santiago y Juan le preguntan a Dante sobre la fe, la esperanza y el amor. ¡Y aprueba!','#5f6fb0'],
+['Primer Móvil','El cielo que hace girar a todos','Dante ve un punto de luz finísimo rodeado por nueve coros de ángeles que giran.','#3fa6c7'],
+['Empíreo','Pura luz','Fuera del espacio y del tiempo. Todas las almas felices forman juntas una rosa blanca gigante.','#c9a227']];
+
+const S=[
+{ch:'pro',c:'Inicio',t:'Un viaje por tres mundos',
+n:'Hace más de setecientos años, un poeta llamado Dante escribió la historia de un viaje increíble. Bajó al mundo más oscuro, subió una montaña altísima y voló hasta las estrellas. ¿Lo acompañamos?',
+a:'La <i>Divina Comedia</i> tiene tres partes, Infierno, Purgatorio y Paraíso, que son un viaje del alma: de la oscuridad del error a la luz del amor. Esta adaptación cuenta las ideas y suaviza los castigos.',
+svg:()=>`<defs>${lg('c1','#0d2c44','#f0b860')}${lg('c2','#ff9a3d','#6d0d14')}${rg('c3','#fff8d8')}</defs>
+<rect width="800" height="262" fill="url(#c1)"/>${stars(46,7,800,160)}
+<circle cx="400" cy="60" r="80" fill="url(#c3)" class="pulse"/>
+${[0,1,2,3,4].map(i=>`<circle cx="400" cy="262" r="${120+i*26}" fill="none" stroke="#fff3c4" stroke-opacity="${(.55-i*.08).toFixed(2)}" stroke-width="2"/>`).join('')}
+<rect y="252" width="800" height="198" fill="#4a3324"/><rect y="252" width="800" height="14" fill="#3f7a3d"/>
+<path d="M285 266 H515 L418 440 H382Z" fill="url(#c2)"/>
+${[1,2,3,4,5,6,7].map(k=>{const y=266+k*22,t=k*22/174;return`<path d="M${f(285+t*97)} ${y} Q400 ${y+6} ${f(515-t*97)} ${y}" stroke="#4a0a10" stroke-opacity=".45" fill="none" stroke-width="2"/>`}).join('')}
+<path d="M580 260 L680 118 L780 260Z" fill="#d6c39b"/><path d="M680 118 L780 260 H700Z" fill="#b29d74"/>
+${[0,1,2,3,4].map(k=>{const y=232-k*26,h=(y-118)/142*100;return`<path d="M${f(680-h)} ${y} H${f(680+h)}" stroke="#f5ead0" stroke-width="2.5"/>`}).join('')}
+<ellipse cx="680" cy="122" rx="15" ry="6" fill="#5aa24a"/>
+${forest(3,262,.75,'#0f2a1d','#0a1a12',6)}
+${ch('dante',236,264,80,'bob')}${ch('virgilio',276,264,86)}`},
+{ch:'pro',c:'Dante',t:'¿Quién era Dante?',
+n:'Dante Alighieri nació en Florencia, Italia, en 1265. A los nueve años conoció a una niña llamada Beatriz y nunca la olvidó. Ya grande tuvo que irse de su ciudad para siempre, y lejos de casa escribió su gran poema.',
+a:'Dante fue poeta y político. En 1302 lo condenaron al exilio por las peleas entre bandos de Florencia (güelfos blancos y negros) y murió en Rávena en 1321. Beatriz, a quien la tradición identifica con Beatrice Portinari, murió en 1290; él la convirtió en guía de su viaje. Escribió en el italiano que hablaba la gente y no en latín, para que muchos pudieran entenderlo.',
+svg:()=>{const r=R(11);let h='';for(let i=0;i<14;i++){const x=232+i*38,ht=40+r()*46,y=354-ht;h+=`<rect x="${x}" y="${f(y)}" width="34" height="${f(ht)}" fill="${i%2?'#f2dfb8':'#e8c590'}"/><path d="M${x-3} ${f(y)} L${x+17} ${f(y-14)} L${x+37} ${f(y)}Z" fill="#c4572e"/><rect x="${x+12}" y="${f(y+12)}" width="9" height="13" rx="4" fill="#6b4a2c"/>`}
+const tw=[[300,120],[468,182],[575,130],[690,105]].map(([x,ht])=>`<rect x="${x}" y="${354-ht}" width="24" height="${ht}" fill="#e2bf86"/><path d="M${x-4} ${354-ht} h32 v-12 h-6 v6 h-5 v-6 h-6 v6 h-4 v-6 h-5 v6 h-6Z" fill="#c9a26a"/><rect x="${x+8}" y="${374-ht}" width="8" height="12" rx="4" fill="#6b4a2c"/>`).join('');
+return`<defs>${lg('f1','#f6b866','#fde9bd')}</defs><rect width="800" height="450" fill="url(#f1)"/><circle cx="650" cy="88" r="40" fill="#fff4cf"/>
+<path d="M0 300 Q150 214 300 282 Q450 196 600 268 Q720 226 800 258 V450 H0Z" fill="#a7c47a"/><path d="M0 330 Q200 280 420 320 Q620 290 800 315 V450 H0Z" fill="#8cb35f"/>
+${tw}${h}<rect y="352" width="800" height="98" fill="#7fa653"/>
+<path d="M0 378 Q200 362 400 384 T800 376 V404 Q600 414 400 408 T0 402Z" fill="#5fa6c9"/><path d="M60 390 h40 M300 392 h50 M560 392 h40" stroke="#d8f0fa" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M210 450 Q430 422 800 430 V442 Q430 434 270 450Z" fill="#dcc391"/>
+${ch('dante',150,442,128,'bob')}`}},
+{ch:'pro',c:'El bosque',t:'Perdido en el bosque oscuro',
+n:'Una noche, Dante se dio cuenta de que estaba perdido en un bosque muy oscuro. No sabía cómo había llegado allí. A lo lejos vio una colina iluminada por el sol y quiso subir.',
+a:'El primer verso dice: «A mitad del camino de nuestra vida me encontré en una selva oscura». Dante tiene 35 años, la mitad de los 70 que la Biblia da a una vida, y es la Semana Santa de 1300. La selva es estar confundido o haber perdido el rumbo; la colina con sol, el deseo de ser mejor.',
+svg:()=>`<defs>${lg('b1','#0b1913','#1c3a2c')}${rg('b2','#ffd36b',.7)}</defs><rect width="800" height="450" fill="url(#b1)"/>${stars(30,5,800,140)}
+<circle cx="150" cy="70" r="24" fill="#e9efe0"/><circle cx="160" cy="64" r="22" fill="#132b21"/>
+<circle cx="610" cy="215" r="90" fill="url(#b2)" class="pulse"/><circle cx="610" cy="215" r="24" fill="#ffd36b"/>
+<path d="M470 305 Q610 170 770 305Z" fill="#2c4a33"/>
+${forest(21,330,.75,'#1f4030','#173226',11)}<rect y="330" width="800" height="120" fill="#0f2119"/>${forest(9,372,1,'#132a20','#0e1f18',9,[300,500])}
+${[[120,300],[700,340],[540,262]].map(([x,y],i)=>`<g class="tw" style="animation-delay:${i}s"><ellipse cx="${x}" cy="${y}" rx="3.2" ry="2" fill="#ffd54a"/><ellipse cx="${x+11}" cy="${y}" rx="3.2" ry="2" fill="#ffd54a"/></g>`).join('')}
+${ch('dante',400,412,112,'bob')}${forest(4,470,1.45,'#08130e','#060e0a',7,[240,560])}`},
+{ch:'pro',c:'Las fieras',t:'Tres fieras cierran el paso',
+n:'Pero tres animales le cerraron el camino: un leopardo muy ágil, un león hambriento y una loba flaquísima. Dante se asustó tanto que retrocedió hacia la oscuridad.',
+a:'La lonza (leopardo), el león y la loba suelen leerse como tres defectos que no dejan avanzar: la lujuria o la vanidad, la soberbia y la avaricia. Con niños funciona decir «las cosas que nos cuesta controlar».',
+svg:()=>`<defs>${lg('w1','#22404a','#f2b46a')}${rg('w2','#ffe08a',.8)}</defs><rect width="800" height="450" fill="url(#w1)"/>${stars(18,9,800,90)}
+<circle cx="400" cy="150" r="110" fill="url(#w2)" class="pulse"/><circle cx="400" cy="150" r="32" fill="#ffd97a"/>
+<path d="M170 340 Q400 120 640 340Z" fill="#41603d"/><path d="M400 175 Q520 230 640 340 H470Z" fill="#35502f"/>
+<rect y="330" width="800" height="120" fill="#1d3527"/>${forest(2,340,.7,'#16301f','#10241a',4,[150,720])}
+<g transform="translate(250 404) scale(-1.5 1.5)">${beast('lonza')}</g><g transform="translate(445 410) scale(-1.85 1.85)">${beast('leone')}</g><g transform="translate(640 404) scale(-1.5 1.5)">${beast('lupa')}</g>
+${ch('dante',90,428,104)}`},
+{ch:'pro',c:'Virgilio',t:'Llega un guía: Virgilio',
+n:'Entonces apareció Virgilio, un poeta antiguo que Dante admiraba muchísimo. Le dijo: «No tengas miedo. Beatriz me envió desde el cielo para ayudarte. Conozco otro camino.»',
+a:'Virgilio (70–19 a. C.), autor de la <i>Eneida</i>, representa la razón y la sabiduría humana. Lo envía Beatriz, a pedido de la Virgen María y de Santa Lucía (Infierno II). Mensaje para niños: cuando estamos perdidos, pedir ayuda es de valientes.',
+svg:()=>`<defs>${lg('v1','#0e2219','#1f3d2e')}${rg('v2','#fff1b8',.75)}</defs><rect width="800" height="450" fill="url(#v1)"/>
+<path d="M560 0 H780 L660 450 H420Z" fill="#fff3c2" opacity=".1"/><path d="M640 0 H700 L560 450 H500Z" fill="#fff3c2" opacity=".1"/>
+<circle cx="545" cy="320" r="190" fill="url(#v2)" class="pulse"/>
+${forest(31,380,.95,'#132a20','#0d1d16',8,[400,700])}<rect y="380" width="800" height="70" fill="#14281e"/>
+${ch('virgilio',545,420,152,'float')}${ch('dante',330,420,116)}
+${forest(6,470,1.4,'#08130e','#060e0a',5,[200,700])}`},
+{ch:'inf',c:'La puerta',t:'La puerta y el barquero',
+n:'Llegaron a una gran puerta de piedra con un letrero que decía: «Abandonen toda esperanza los que entran aquí». Dante tembló, pero Virgilio le tomó la mano. Un barquero de barba blanca, Caronte, cruzaba a las almas por un río oscuro.',
+a:'La inscripción (Infierno III) dice en italiano: «Lasciate ogne speranza, voi ch’intrate». Antes del río Aqueronte quedan los indiferentes, que nunca eligieron ni el bien ni el mal y corren detrás de una bandera. Caronte viene de la mitología griega y romana: Dante mezcla mundos.',
+svg:()=>`<defs>${lg('p0','#1a0809','#3b1012')}<radialGradient id="p1" cx=".5" cy=".85" r=".8"><stop offset="0" stop-color="#ffb14a"/><stop offset=".5" stop-color="#d23a1c"/><stop offset="1" stop-color="#3b0a0c"/></radialGradient></defs><rect width="800" height="450" fill="url(#p0)"/>
+<path d="M210 410 V140 Q210 46 400 46 Q590 46 590 140 V410Z" fill="#5d4b45"/><path d="M400 46 Q590 46 590 140 V410 H520 V170 Z" fill="#4a3b36"/>
+<path d="M280 410 V170 Q280 112 400 112 Q520 112 520 170 V410Z" fill="url(#p1)"/>
+${[0,1,2,3,4,5,6].map(i=>`<path d="M${300+i*32} 410 Q${310+i*32} ${360-(i%3)*18} ${318+i*32} 410Z" fill="#ffcf5a" class="fl" style="animation-delay:${i*.13}s"/>`).join('')}
+${[170,230,290,350].map(y=>`<path d="M210 ${y} H280 M520 ${y} H590" stroke="#3a2d29" stroke-width="2"/>`).join('')}
+<text x="400" y="88" text-anchor="middle" font-family="Fredoka,sans-serif" font-size="21" font-weight="600" fill="#f3d9a4" letter-spacing="1">LASCIATE OGNE SPERANZA</text>
+<path d="M0 396 Q200 380 400 396 T800 390 V450 H0Z" fill="#0f2c30"/><path d="M40 420 h50 M260 430 h60 M470 418 h40" stroke="#2f5c60" stroke-width="2.5" stroke-linecap="round"/>
+<g class="bob"><path d="M60 410 Q150 438 250 410 L236 426 Q150 448 74 426Z" fill="#5a3a22"/><path d="M138 412 L150 352 L162 412Z" fill="#6b6e78"/><circle cx="150" cy="346" r="11" fill="#e8c7a6"/><path d="M141 350 Q150 372 159 350Z" fill="#f4f4f4"/><path d="M170 412 L196 330" stroke="#3a2516" stroke-width="3"/><circle cx="197" cy="330" r="16" fill="#ffd36b" opacity=".35" class="pulse"/><circle cx="197" cy="330" r="6" fill="#ffd36b"/></g>
+<path d="M570 450 Q610 400 800 400 V450Z" fill="#3a2a24"/>${ch('dante',640,438,100)}${ch('virgilio',700,440,108)}`},
+{ch:'inf',c:'El Infierno',t:'El Infierno: un embudo de nueve círculos',list:'inf',
+n:'El Infierno es como un embudo gigante debajo de la tierra. Tiene nueve círculos: cada uno más pequeño y más profundo. Toca un círculo para ver quién vive ahí.',
+a:'<b>La idea clave es el contrapaso:</b> cada castigo se parece a la falta, como un espejo. Cuanto más grave la falta, más abajo; y en el fondo no hay fuego sino hielo, porque la traición enfría el corazón.',
+svg:()=>{let o=`<defs>${lg('i0','#3a1210','#120405')}</defs><rect width="800" height="450" fill="url(#i0)"/><rect width="800" height="78" fill="#4a3324"/><rect y="66" width="800" height="12" fill="#3f7a3d"/>`;
+const y0=80,H=36;for(let i=0;i<9;i++){const a=y0+i*H,b=a+H,w0=330-i*33,w1=330-(i+1)*33;
+o+=`<g class="hit pi" data-i="${i}"><path class="b" d="M${400-w0} ${a} Q400 ${a+14} ${400+w0} ${a} L${400+w1} ${b} Q400 ${b+14} ${400-w1} ${b}Z" fill="${INF[i][3]}" stroke="#2a0607" stroke-width="1.5"/>`;
+o+=`<text x="400" y="${a+H/2+11}" text-anchor="middle" font-family="Fredoka,sans-serif" font-size="17" font-weight="600" fill="${i==8?'#1b3a4a':'#fff'}">${i+1}</text></g>`;}
+o+=[5,6].map(i=>{const a=y0+i*H+28,w=330-i*33-24;return[-1,1].map(s=>[0,1,2].map(k=>`<path d="M${400+s*(w-k*26)} ${a} q5 -16 10 0Z" fill="#ffd36b" class="fl" style="animation-delay:${k*.2}s"/>`).join('')).join('')}).join('');
+o+=`<path d="M150 116 q20 -10 40 0 q20 10 40 0 M570 116 q20 -10 40 0 q20 10 40 0" stroke="#fff" stroke-opacity=".5" fill="none" stroke-width="2"/>`;
+o+=`<g transform="translate(400 412)"><path d="M-30 -2 Q-18 -24 -4 -8Z M30 -2 Q18 -24 4 -8Z" fill="#3a2a3e"/><circle cx="0" cy="-6" r="9" fill="#a23434"/><circle cx="-9" cy="-4" r="6" fill="#d9c25a"/><circle cx="9" cy="-4" r="6" fill="#2c2c34"/></g>`;
+return o+ch('dante',120,74,46)+ch('virgilio',146,74,50)}},
+{ch:'inf',c:'La salida',t:'¡Volvimos a ver las estrellas!',
+n:'Para salir, Dante y Virgilio bajaron agarrados al pelo de Lucifer, ¡y de pronto todo se dio la vuelta! Habían pasado el centro de la Tierra. Subieron por un túnel larguísimo hasta que vieron otra vez el cielo lleno de estrellas.',
+a:'Último verso del Infierno: «E quindi uscimmo a riveder le stelle» (y salimos a ver de nuevo las estrellas). Las tres partes terminan con la palabra «estrellas». Salen al otro lado del mundo, al amanecer del Domingo de Pascua; a lo lejos ya se ve la montaña del Purgatorio.',
+svg:()=>`<defs>${lg('s1','#0b2346','#3b6c8c')}${rg('s2','#ffd9a0',.8)}</defs><rect width="800" height="450" fill="url(#s1)"/>${stars(70,13,800,260)}
+<ellipse cx="560" cy="300" rx="200" ry="40" fill="url(#s2)"/><rect y="300" width="800" height="150" fill="#1d3a5a"/><path d="M520 300 L560 246 L600 300Z" fill="#2c4a5e"/>
+<path d="M170 380 Q400 330 630 380 V450 H170Z" fill="#3a2b26"/>
+${ch('dante',372,372,104,'bob')}${ch('virgilio',438,372,112)}
+<path fill-rule="evenodd" d="M0 0H800V450H0Z M400 38 C560 38 642 138 642 230 C642 330 560 384 400 384 C240 384 158 330 158 230 C158 138 240 38 400 38Z" fill="#2b1e1b"/>
+${(()=>{const r=R(17);let o='';for(let i=0;i<40;i++){const x=r()*800,y=r()*450;if(((x-400)/250)**2+((y-211)/180)**2<1)continue;o+=`<ellipse cx="${f(x)}" cy="${f(y)}" rx="${f(8+r()*18)}" ry="${f(4+r()*8)}" fill="#3a2924"/>`}return o})()}`},
+{ch:'pur',c:'El Purgatorio',t:'El Purgatorio: la montaña para mejorar',list:'pur',
+n:'En medio del mar había una montaña altísima. Aquí nadie se queda para siempre: las almas practican para ser mejores. En la puerta, un ángel le dibujó a Dante siete letras P en la frente. Toca las terrazas, de abajo hacia arriba, y ayúdale a borrarlas.',
+a:'Las siete P son por <i>peccatum</i> (pecado, en latín), una por cada pecado capital. Aquí el castigo es medicina: se practica lo contrario de lo que se hizo mal, y en cada terraza un ángel borra una P. Al pie, Catón cuida la playa y esperan los que se arrepintieron tarde. Las almas cantan y se ayudan: todas saben que llegarán arriba.',
+svg:()=>{let o=`<defs>${lg('m1','#9fd0d6','#ffdcb4')}${lg('m2','#2f8394','#174c59')}</defs><rect width="800" height="450" fill="url(#m1)"/>
+<circle cx="120" cy="352" r="34" fill="#ffd58a"/>${[[150,90],[620,70],[700,150]].map(([x,y])=>`<g fill="#fff" opacity=".8"><ellipse cx="${x}" cy="${y}" rx="40" ry="12"/><ellipse cx="${x+20}" cy="${y-8}" rx="24" ry="12"/></g>`).join('')}
+<rect y="360" width="800" height="90" fill="url(#m2)"/>${[0,1,2,3,4,5].map(i=>`<path d="M${30+i*130} ${395+(i%2)*25} q14 -8 28 0" stroke="#bfe6ec" stroke-width="2.5" fill="none" stroke-linecap="round"/>`).join('')}
+<ellipse cx="400" cy="374" rx="330" ry="14" fill="#e9d6a6"/>`;
+const W=y=>70+(y-132)/240*230;
+for(let j=0;j<8;j++){const b=372-j*30,a=b-30;const p=`<path class="b" d="M${f(400-W(b))} ${b} L${f(400-W(a))} ${a} H${f(400+W(a))} L${f(400+W(b))} ${b}Z" fill="${j==0?'#a99a7e':j%2?'#d8c7a4':'#cbb994'}"/><path d="M${f(400-W(a))} ${a} H${f(400+W(a))}" stroke="#f6ecd2" stroke-width="3"/><path d="M400 ${a} H${f(400+W(a))} L${f(400+W(b))} ${b} H400Z" fill="#000" opacity=".08"/>`;
+o+=j==0?p+`<rect x="388" y="348" width="24" height="24" rx="11" fill="#e9c35a"/>`:`<g class="hit pt" data-i="${j-1}">${p}<text x="400" y="${a+22}" text-anchor="middle" font-family="Fredoka,sans-serif" font-size="17" font-weight="600" fill="#4a3b22">${j}</text></g>`}
+o+=`<path d="M330 132 Q400 84 470 132Z" fill="#5aa24a"/>${[372,400,428].map((x,i)=>`<circle cx="${x}" cy="${112-(i%2)*8}" r="9" fill="#3f8a3a"/>`).join('')}<circle cx="400" cy="102" r="30" fill="#fff3b0" opacity=".35" class="pulse"/>`;
+return o+ch('dante',300,372,60,'bob')+ch('virgilio',326,372,64)}},
+{ch:'pur',c:'Beatriz',t:'El jardín y Beatriz',
+n:'En la cima había un jardín precioso, el Paraíso Terrenal. Entre una lluvia de flores apareció Beatriz, con velo blanco, manto verde y vestido rojo como el fuego. Virgilio desapareció en silencio: su trabajo había terminado. Dante bebió de dos ríos: uno para olvidar lo malo y otro para recordar lo bueno.',
+a:'Purgatorio XXX: «sobre velo blanco, ceñida de olivo, bajo manto verde, vestida del color de la llama viva». Son los colores de la fe (blanco), la esperanza (verde) y el amor (rojo). Los ríos son el Leteo y el Eunoé. Virgilio no puede seguir: la razón sola no alcanza para el último tramo.',
+svg:()=>{const r=R(23);let pet='';for(let i=0;i<16;i++)pet+=`<ellipse cx="${f(r()*800)}" cy="${f(r()*80-40)}" rx="5" ry="3" fill="${i%3?'#f7a9c0':'#fff'}" class="pet" style="animation-delay:${f(-r()*8)}s"/>`;let fl='';for(let i=0;i<50;i++){const x=r()*800,y=310+r()*140;fl+=`<circle cx="${f(x)}" cy="${f(y)}" r="${f(2+r()*2.5)}" fill="${['#fff','#ffd84d','#f7a9c0'][i%3]}"/>`}
+return`<defs>${lg('j1','#bfe6d6','#fff6dc')}${rg('j2','#fff8c9',.9)}</defs><rect width="800" height="450" fill="url(#j1)"/>${forest(41,305,.6,'#78b36a','#5a8a4a',12)}
+<path d="M0 300 Q400 270 800 300 V450 H0Z" fill="#8cc56a"/>
+<path d="M300 298 Q262 380 110 450 H200 Q300 380 336 298Z" fill="#7cc3e6"/><path d="M470 298 Q540 380 690 450 H770 Q570 370 504 298Z" fill="#9ad9c8"/>${fl}
+<circle cx="400" cy="300" r="110" fill="url(#j2)" class="pulse"/><g fill="#fbe1ea"><ellipse cx="400" cy="380" rx="56" ry="14"/><circle cx="370" cy="374" r="14"/><circle cx="430" cy="374" r="14"/><circle cx="400" cy="370" r="16"/></g>
+${ch('beatriz',400,376,150,'float')}${ch('dante',248,430,108)}${ch('virgilio',650,430,112,'fade')}${pet}`}},
+{ch:'par',c:'El Paraíso',t:'El Paraíso: nueve cielos de luz',list:'par',
+n:'Beatriz y Dante volaron hacia arriba, cada vez más rápido, de planeta en planeta. En cada cielo había almas felices que brillaban como estrellas. Toca un cielo para visitarlo.',
+a:'Dante usa la astronomía de su época (Ptolomeo): la Tierra en el centro y nueve esferas que giran a su alrededor. Arriba de todas está el Empíreo, fuera del espacio y del tiempo. Todas las almas viven en el Empíreo; se le aparecen a Dante en los distintos cielos para que pueda entender.',
+svg:()=>{let o=`<defs>${lg('q1','#fffaf0','#ffe2a0')}<radialGradient id="q2" cx=".5" cy="0" r=".7"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="800" height="450" fill="url(#q1)"/>
+<g class="hit pa" data-i="9"><rect width="800" height="96" fill="url(#q2)"/><rect width="800" height="90" fill="#fff" opacity=".01"/>${stars(14,3,800,70,'#e0a800')}</g>`;
+for(let i=8;i>=0;i--){const r=75+i*36,c=PAR[i][3],th=(200+i*16)*Math.PI/180,x=400+r*Math.cos(th),y=470+r*Math.sin(th);
+let pl=i==3?`<circle cx="${f(x)}" cy="${f(y)}" r="16" fill="#f5b700"/><circle cx="${f(x)}" cy="${f(y)}" r="24" fill="#f5b700" opacity=".3" class="pulse"/>`:i==7?'':i==8?'':`<circle cx="${f(x)}" cy="${f(y)}" r="${i==5?11:9}" fill="${c}"/>`;
+if(i==6)pl+=`<ellipse cx="${f(x)}" cy="${f(y)}" rx="16" ry="4" fill="none" stroke="${c}" stroke-width="2"/>`;
+if(i==7)for(let d=190;d<=350;d+=7){const t=d*Math.PI/180;pl+=`<circle cx="${f(400+r*Math.cos(t))}" cy="${f(470+r*Math.sin(t))}" r="2.2" fill="${c}" class="tw" style="animation-delay:${(d%5)*.4}s"/>`}
+o+=`<g class="hit pa" data-i="${i}"><path class="arc" d="M${400-r} 470 A${r} ${r} 0 0 1 ${400+r} 470" fill="none" stroke="${c}" stroke-width="3" ${i==8?'stroke-dasharray="6 6"':''}/><path d="M${400-r} 470 A${r} ${r} 0 0 1 ${400+r} 470" fill="none" stroke="#000" stroke-opacity="0" stroke-width="30"/>${pl}</g>`}
+return o+`<circle cx="400" cy="470" r="58" fill="#4f9bd0"/><path d="M360 430 q20 -14 36 4 q10 14 30 -6 l14 18 q-30 6 -50 2Z" fill="#6fbf6a"/>${ch('dante',386,416,54,'bob')}${ch('beatriz',414,416,58,'float')}`}},
+{ch:'par',c:'La rosa',t:'La rosa de luz',
+n:'Al final, Beatriz volvió a su lugar en la gran rosa, y un nuevo guía, San Bernardo, le pidió a la Virgen María que ayudara a Dante a mirar. Dante vio una luz tan hermosa que no encontró palabras para contarla. Solo supo que todo se mueve gracias al amor.',
+a:'Último verso de la obra: «l’amor che move il sole e l’altre stelle» (el amor que mueve el sol y las demás estrellas). Tres guías llevan a Dante: Virgilio (la razón), Beatriz (la fe) y San Bernardo (la contemplación).',
+svg:()=>{let o=`<defs><radialGradient id="r1" cx=".5" cy=".47" r=".75"><stop offset="0" stop-color="#fffdf2"/><stop offset=".5" stop-color="#f8dc84"/><stop offset="1" stop-color="#e3a832"/></radialGradient>${rg('r2','#fff',1)}</defs><rect width="800" height="450" fill="url(#r1)"/>`;
+o+=`<g opacity=".45">${Array.from({length:24},(_,i)=>`<path d="M400 215 L${f(400+600*Math.cos(i*Math.PI/12))} ${f(215+600*Math.sin(i*Math.PI/12))}" stroke="#fff" stroke-width="${i%2?2:5}"/>`).join('')}</g><g class="spin">`;
+for(let k=5;k>=0;k--){const r=36+k*28,n=10+k*4;for(let p=0;p<n;p++)o+=`<ellipse cx="400" cy="${215-r}" rx="${f(10+k*2.5)}" ry="${18+k*3}" fill="#fff" stroke="#e6b94a" stroke-width="1.5" opacity="${(.97-k*.08).toFixed(2)}" transform="rotate(${f(p*360/n+k*7)} 400 215)"/>`}
+return o+`</g><circle cx="400" cy="215" r="70" fill="url(#r2)" class="pulse"/><circle cx="400" cy="215" r="22" fill="#fff"/>${ch('dante',96,444,74)}${ch('beatriz',140,444,80)}`}},
+{ch:'par',c:'Aprendimos',t:'Lo que nos enseña el viaje',learn:['Todos nos perdemos a veces, y pedir ayuda es de valientes.','Lo que hacemos vuelve a nosotros, como en un espejo.','Siempre podemos mejorar, paso a paso, como en la montaña.','Y lo más importante: el amor es lo que mueve todo.'],
+n:'Dante empezó perdido en un bosque oscuro y terminó mirando la luz más brillante. Su viaje nos deja cuatro ideas:',
+a:'<b>La magia del 3:</b> tres partes de 33 cantos más uno de entrada (100 en total), versos en grupos de tres, tres fieras, tres guías, Lucifer con tres caras. Para Dante el 3 era el número de la Trinidad, y lo usó como la estructura de toda la obra.',
+svg:()=>`<defs>${lg('z1','#8fd0ee','#ffe3a3')}${rg('z2','#ffd166',.9)}</defs><rect width="800" height="450" fill="url(#z1)"/>${stars(14,2,300,100)}
+<circle cx="400" cy="270" r="190" fill="url(#z2)" class="pulse"/><circle cx="400" cy="262" r="84" fill="#ffd166"/>
+<path d="M0 360 Q400 240 800 360 V450 H0Z" fill="#6fb35a"/><path d="M0 400 Q400 320 800 400 V450 H0Z" fill="#5ea24c"/>
+${(()=>{const r=R(31);let o='';for(let i=0;i<40;i++)o+=`<circle cx="${f(r()*800)}" cy="${f(350+r()*100)}" r="${f(2+r()*2)}" fill="${['#fff','#ffd84d','#f7a9c0'][i%3]}"/>`;return o})()}
+${ch('virgilio',318,306,128)}${ch('dante',400,304,122,'bob')}${ch('beatriz',482,306,130)}`}];
+
+const deck=document.getElementById('deck'),dots=document.getElementById('dots'),chips=document.getElementById('chips');
+const selState={inf:0,pur:-1,par:3};
+const pickHTML=k=>{const L={inf:INF,pur:PUR,par:PAR}[k];return`${k=='pur'?`<div class="ps" id="ps">${'PPPPPPP'.split('').map(p=>`<span>${p}</span>`).join('')}<span style="border:0;width:auto;font:700 15px Nunito,sans-serif" id="pst">en la frente de Dante</span></div>`:''}<div class="pick" role="group">${L.map((x,i)=>`<button data-k="${k}" data-i="${i}" aria-pressed="false">${k=='par'?x[0]:(i+1)+'. '+x[1]}</button>`).join('')}</div><div class="det" id="det-${k}" aria-live="polite"></div>`};
+deck.innerHTML=S.map((s,i)=>`<article class="slide" id="esc-${i+1}" aria-label="Escena ${i+1}"><div class="fig"><svg viewBox="0 0 800 450" role="img" aria-label="${s.t}" ${s.list?`data-k="${s.list}"`:''}>${s.svg()}</svg></div><div class="txt"><p class="num">Escena ${i+1} de ${S.length}</p><h2>${s.t}</h2><p class="n">${s.n}</p>${s.learn?`<ul class="learn">${s.learn.map(l=>`<li>${l}</li>`).join('')}</ul>`:''}${s.list?pickHTML(s.list):''}<p class="a"><b>Para quien cuenta el cuento.</b> ${s.a}</p></div></article>`).join('');
+dots.innerHTML=S.map((s,i)=>`<button data-i="${i}" aria-label="Ir a la escena ${i+1}: ${s.t}"></button>`).join('');
+const firsts=[[0,'Inicio'],[2,'El bosque'],[5,'Infierno'],[8,'Purgatorio'],[10,'Paraíso'],[12,'Lo aprendido']];
+chips.innerHTML=firsts.map(([i,l])=>`<button data-i="${i}">${l}</button>`).join('')+`<button data-ficha="1">Ficha para adultos</button>`;
+
+function sel(k,i){selState[k]=i;const svg=deck.querySelector(`svg[data-k="${k}"]`);svg.classList.toggle('sel',i>=0);svg.querySelectorAll('.hit').forEach(g=>g.classList.toggle('on',+g.dataset.i===i));
+deck.querySelectorAll(`.pick button[data-k="${k}"]`).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i));
+const L={inf:INF,pur:PUR,par:PAR}[k],d=document.getElementById('det-'+k);
+if(i<0){d.innerHTML='<h3>La puerta del ángel</h3><p>Dante tiene siete P en la frente. Empieza por la primera terraza, abajo.</p>'}
+else{const x=L[i],h=document.createElement('h3'),p=document.createElement('p');h.textContent=k=='par'?`${x[0]}: ${x[1]}`:`${x[0]}: ${x[1]}`;p.textContent=x[2];d.replaceChildren(h,p);
+if(k=='pur'&&i==6){const q=document.createElement('p');q.style.marginTop='8px';q.style.fontWeight='800';q.textContent='¡Ya no queda ninguna P! Arriba espera el jardín.';d.append(q)}}
+if(k=='pur'){document.querySelectorAll('#ps span:not(#pst)').forEach((s,n)=>s.classList.toggle('gone',n<=i));document.getElementById('pst').textContent=`${6-i} en la frente de Dante`;}
+}
+deck.addEventListener('click',e=>{const b=e.target.closest('.pick button');if(b){sel(b.dataset.k,+b.dataset.i);return}const g=e.target.closest('.hit');if(g){sel(g.closest('svg').dataset.k,+g.dataset.i)}});
+sel('inf',0);sel('pur',-1);sel('par',3);
+
+let cur=0,movie=false,timer=0;
+const syn=window.speechSynthesis;
+const update=()=>{const i=Math.max(0,Math.min(S.length-1,Math.round(deck.scrollLeft/Math.max(1,deck.clientWidth))));if(i===cur&&deck.dataset.ok)return;deck.dataset.ok=1;cur=i;
+document.body.dataset.ch=S[i].ch;deck.querySelectorAll('.slide').forEach((s,n)=>s.classList.toggle('cur',n===i));
+dots.querySelectorAll('button').forEach((b,n)=>b.setAttribute('aria-current',n===i));document.getElementById('count').textContent=`${i+1} / ${S.length}`;
+document.getElementById('prev').disabled=i===0;document.getElementById('next').disabled=i===S.length-1;
+let ci=0;firsts.forEach(([s],n)=>{if(i>=s)ci=n});chips.querySelectorAll('button[data-i]').forEach((b,n)=>b.setAttribute('aria-pressed',n===ci))};
+let st=0;deck.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(update,70)});
+const go=(i,instant)=>{i=Math.max(0,Math.min(S.length-1,i));deck.scrollTo({left:i*deck.clientWidth,behavior:instant?'auto':'smooth'});if(instant){deck.dataset.ok='';cur=-1;update()}};
+const plain=i=>{const s=S[i];return(s.t+'. '+s.n+' '+(s.learn||[]).join(' ')).replace(/[«»]/g,'')};
+const stopAll=()=>{clearTimeout(timer);try{syn&&syn.cancel()}catch(e){}};
+const speak=(i,done)=>{try{if(!syn)throw 0;syn.cancel();const u=new SpeechSynthesisUtterance(plain(i));u.lang='es-ES';const v=syn.getVoices().find(v=>/^es/i.test(v.lang));if(v)u.voice=v;u.rate=.95;u.onend=()=>{done&&done()};u.onerror=()=>{};syn.speak(u)}catch(e){if(done)timer=setTimeout(done,11000)}};
+const readBtn=document.getElementById('read'),movBtn=document.getElementById('movie');
+const step=()=>{if(!movie)return;if(cur>=S.length-1){setMovie(false);return}go(cur+1);timer=setTimeout(()=>speak(cur,()=>{timer=setTimeout(step,900)}),900)};
+const setMovie=on=>{movie=on;movBtn.setAttribute('aria-pressed',on);movBtn.textContent=on?'Pausar película':'Modo película';stopAll();if(on)speak(cur,()=>{timer=setTimeout(step,900)})};
+movBtn.onclick=()=>setMovie(!movie);
+readBtn.onclick=()=>{if(movie)setMovie(false);readBtn.setAttribute('aria-pressed','true');speak(cur,()=>readBtn.setAttribute('aria-pressed','false'));setTimeout(()=>{if(!syn)readBtn.setAttribute('aria-pressed','false')},50)};
+document.getElementById('prev').onclick=()=>{stopAll();setMovie(false);go(cur-1)};
+document.getElementById('next').onclick=()=>{stopAll();setMovie(false);go(cur+1)};
+dots.onclick=e=>{const b=e.target.closest('button');if(b){setMovie(false);go(+b.dataset.i)}};
+chips.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.ficha){document.getElementById('ficha').scrollIntoView({behavior:'smooth'});return}setMovie(false);go(+b.dataset.i)};
+document.addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('input,textarea'))return;if(e.key==='ArrowRight'){setMovie(false);go(cur+1)}if(e.key==='ArrowLeft'){setMovie(false);go(cur-1)}});
+const ro=new ResizeObserver(()=>{deck.scrollLeft=Math.max(0,cur)*deck.clientWidth});ro.observe(deck);
+const start=d=>{go((d&&d.cur)||0,true)};
+window.claude?.hot?.snapshot?.(()=>({cur}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
